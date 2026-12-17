@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Status{% endblock %}
+{% block content %}
+<h1>System status</h1>
+<section class="card"><table>
+{% for name, value in figures %}<tr><td>{{ name }}</td><td>{{ value }}</td></tr>{% endfor %}
+</table></section>
+{% if tail %}<section class="card"><h2>Recent log (no ticket text is logged)</h2><pre>{{ tail|join("\n") }}</pre></section>{% endif %}
+<p><small>Monitoring tools can call <code>/health</code>.</small></p>
+{% endblock %}

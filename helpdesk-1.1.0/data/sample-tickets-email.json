@@ -1,0 +1,4202 @@
+[
+ {
+  "from": "customer001@example.com",
+  "name": "Customer 001",
+  "subject": "I was charged twice for this month.",
+  "body": "Hello, I was charged twice for this month. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer002@example.com",
+  "name": "Customer 002",
+  "subject": "I was charged twice for this month.",
+  "body": "Hi team, I was charged twice for this month. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer003@example.com",
+  "name": "Customer 003",
+  "subject": "My invoice shows the wrong amount.",
+  "body": "Hello, My invoice shows the wrong amount. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer004@example.com",
+  "name": "Customer 004",
+  "subject": "My invoice shows the wrong amount.",
+  "body": "Hi team, My invoice shows the wrong amount. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer005@example.com",
+  "name": "Customer 005",
+  "subject": "I have not received my refund yet.",
+  "body": "Hello, I have not received my refund yet. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer006@example.com",
+  "name": "Customer 006",
+  "subject": "I have not received my refund yet.",
+  "body": "Hi team, I have not received my refund yet. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer007@example.com",
+  "name": "Customer 007",
+  "subject": "Can you send me last month's invoice?",
+  "body": "Hello, Can you send me last month's invoice? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer008@example.com",
+  "name": "Customer 008",
+  "subject": "Can you send me last month's invoice?",
+  "body": "Hi team, Can you send me last month's invoice? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer009@example.com",
+  "name": "Customer 009",
+  "subject": "Money was deducted but my payment shows as failed.",
+  "body": "Hello, Money was deducted but my payment shows as failed. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer010@example.com",
+  "name": "Customer 010",
+  "subject": "Money was deducted but my payment shows as failed.",
+  "body": "Hi team, Money was deducted but my payment shows as failed. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer011@example.com",
+  "name": "Customer 011",
+  "subject": "How do I change my billing address?",
+  "body": "Hello, How do I change my billing address? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer012@example.com",
+  "name": "Customer 012",
+  "subject": "How do I change my billing address?",
+  "body": "Hi team, How do I change my billing address? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer013@example.com",
+  "name": "Customer 013",
+  "subject": "I was charged after I cancelled my subscription.",
+  "body": "Hello, I was charged after I cancelled my subscription. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer014@example.com",
+  "name": "Customer 014",
+  "subject": "I was charged after I cancelled my subscription.",
+  "body": "Hi team, I was charged after I cancelled my subscription. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer015@example.com",
+  "name": "Customer 015",
+  "subject": "The discount code was not applied to my bill.",
+  "body": "Hello, The discount code was not applied to my bill. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer016@example.com",
+  "name": "Customer 016",
+  "subject": "The discount code was not applied to my bill.",
+  "body": "Hi team, The discount code was not applied to my bill. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer017@example.com",
+  "name": "Customer 017",
+  "subject": "Please send the GST invoice for last quarter.",
+  "body": "Hello, Please send the GST invoice for last quarter. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer018@example.com",
+  "name": "Customer 018",
+  "subject": "Please send the GST invoice for last quarter.",
+  "body": "Hi team, Please send the GST invoice for last quarter. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer019@example.com",
+  "name": "Customer 019",
+  "subject": "My payment has been pending for two days.",
+  "body": "Hello, My payment has been pending for two days. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer020@example.com",
+  "name": "Customer 020",
+  "subject": "My payment has been pending for two days.",
+  "body": "Hi team, My payment has been pending for two days. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer021@example.com",
+  "name": "Customer 021",
+  "subject": "I paid the wrong amount by mistake, please adjust it.",
+  "body": "Hello, I paid the wrong amount by mistake, please adjust it. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer022@example.com",
+  "name": "Customer 022",
+  "subject": "I paid the wrong amount by mistake, please adjust it.",
+  "body": "Hi team, I paid the wrong amount by mistake, please adjust it. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer023@example.com",
+  "name": "Customer 023",
+  "subject": "I want to change my plan to a cheaper one.",
+  "body": "Hello, I want to change my plan to a cheaper one. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer024@example.com",
+  "name": "Customer 024",
+  "subject": "I want to change my plan to a cheaper one.",
+  "body": "Hi team, I want to change my plan to a cheaper one. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer025@example.com",
+  "name": "Customer 025",
+  "subject": "The website is down for our whole office.",
+  "body": "Hello, The website is down for our whole office. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer026@example.com",
+  "name": "Customer 026",
+  "subject": "The website is down for our whole office.",
+  "body": "Hi team, The website is down for our whole office. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer027@example.com",
+  "name": "Customer 027",
+  "subject": "The app crashes every time I open it.",
+  "body": "Hello, The app crashes every time I open it. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer028@example.com",
+  "name": "Customer 028",
+  "subject": "The app crashes every time I open it.",
+  "body": "Hi team, The app crashes every time I open it. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer029@example.com",
+  "name": "Customer 029",
+  "subject": "File upload is not working.",
+  "body": "Hello, File upload is not working. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer030@example.com",
+  "name": "Customer 030",
+  "subject": "File upload is not working.",
+  "body": "Hi team, File upload is not working. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer031@example.com",
+  "name": "Customer 031",
+  "subject": "The dashboard is loading very slowly.",
+  "body": "Hello, The dashboard is loading very slowly. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer032@example.com",
+  "name": "Customer 032",
+  "subject": "The dashboard is loading very slowly.",
+  "body": "Hi team, The dashboard is loading very slowly. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer033@example.com",
+  "name": "Customer 033",
+  "subject": "The font on the report page looks too small.",
+  "body": "Hello, The font on the report page looks too small. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer034@example.com",
+  "name": "Customer 034",
+  "subject": "The font on the report page looks too small.",
+  "body": "Hi team, The font on the report page looks too small. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer035@example.com",
+  "name": "Customer 035",
+  "subject": "None of our staff can connect to the server.",
+  "body": "Hello, None of our staff can connect to the server. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer036@example.com",
+  "name": "Customer 036",
+  "subject": "None of our staff can connect to the server.",
+  "body": "Hi team, None of our staff can connect to the server. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer037@example.com",
+  "name": "Customer 037",
+  "subject": "Emails from your system are not reaching our inbox.",
+  "body": "Hello, Emails from your system are not reaching our inbox. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer038@example.com",
+  "name": "Customer 038",
+  "subject": "Emails from your system are not reaching our inbox.",
+  "body": "Hi team, Emails from your system are not reaching our inbox. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer039@example.com",
+  "name": "Customer 039",
+  "subject": "The search box shows an error after I type.",
+  "body": "Hello, The search box shows an error after I type. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer040@example.com",
+  "name": "Customer 040",
+  "subject": "The search box shows an error after I type.",
+  "body": "Hi team, The search box shows an error after I type. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer041@example.com",
+  "name": "Customer 041",
+  "subject": "The report download gives a blank file.",
+  "body": "Hello, The report download gives a blank file. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer042@example.com",
+  "name": "Customer 042",
+  "subject": "The report download gives a blank file.",
+  "body": "Hi team, The report download gives a blank file. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer043@example.com",
+  "name": "Customer 043",
+  "subject": "Our users see a blank page after the update.",
+  "body": "Hello, Our users see a blank page after the update. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer044@example.com",
+  "name": "Customer 044",
+  "subject": "Our users see a blank page after the update.",
+  "body": "Hi team, Our users see a blank page after the update. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer045@example.com",
+  "name": "Customer 045",
+  "subject": "The mobile layout is broken on my phone.",
+  "body": "Hello, The mobile layout is broken on my phone. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer046@example.com",
+  "name": "Customer 046",
+  "subject": "The mobile layout is broken on my phone.",
+  "body": "Hi team, The mobile layout is broken on my phone. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer047@example.com",
+  "name": "Customer 047",
+  "subject": "Sync with our other software has stopped working.",
+  "body": "Hello, Sync with our other software has stopped working. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer048@example.com",
+  "name": "Customer 048",
+  "subject": "Sync with our other software has stopped working.",
+  "body": "Hi team, Sync with our other software has stopped working. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer049@example.com",
+  "name": "Customer 049",
+  "subject": "My account has been hacked.",
+  "body": "Hello, My account has been hacked. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer050@example.com",
+  "name": "Customer 050",
+  "subject": "My account has been hacked.",
+  "body": "Hi team, My account has been hacked. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer051@example.com",
+  "name": "Customer 051",
+  "subject": "Ransomware has locked all our files.",
+  "body": "Hello, Ransomware has locked all our files. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer052@example.com",
+  "name": "Customer 052",
+  "subject": "Ransomware has locked all our files.",
+  "body": "Hi team, Ransomware has locked all our files. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer053@example.com",
+  "name": "Customer 053",
+  "subject": "I clicked a phishing link and entered my password.",
+  "body": "Hello, I clicked a phishing link and entered my password. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer054@example.com",
+  "name": "Customer 054",
+  "subject": "I clicked a phishing link and entered my password.",
+  "body": "Hi team, I clicked a phishing link and entered my password. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer055@example.com",
+  "name": "Customer 055",
+  "subject": "Someone logged in from an unknown country.",
+  "body": "Hello, Someone logged in from an unknown country. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer056@example.com",
+  "name": "Customer 056",
+  "subject": "Someone logged in from an unknown country.",
+  "body": "Hi team, Someone logged in from an unknown country. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer057@example.com",
+  "name": "Customer 057",
+  "subject": "Our customer data appears to have been leaked.",
+  "body": "Hello, Our customer data appears to have been leaked. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer058@example.com",
+  "name": "Customer 058",
+  "subject": "Our customer data appears to have been leaked.",
+  "body": "Hi team, Our customer data appears to have been leaked. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer059@example.com",
+  "name": "Customer 059",
+  "subject": "A virus is sending emails from my computer.",
+  "body": "Hello, A virus is sending emails from my computer. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer060@example.com",
+  "name": "Customer 060",
+  "subject": "A virus is sending emails from my computer.",
+  "body": "Hi team, A virus is sending emails from my computer. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer061@example.com",
+  "name": "Customer 061",
+  "subject": "I got an alert about a password change that I did not make.",
+  "body": "Hello, I got an alert about a password change that I did not make. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer062@example.com",
+  "name": "Customer 062",
+  "subject": "I got an alert about a password change that I did not make.",
+  "body": "Hi team, I got an alert about a password change that I did not make. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer063@example.com",
+  "name": "Customer 063",
+  "subject": "My email was used to send spam to my customers.",
+  "body": "Hello, My email was used to send spam to my customers. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer064@example.com",
+  "name": "Customer 064",
+  "subject": "My email was used to send spam to my customers.",
+  "body": "Hi team, My email was used to send spam to my customers. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer065@example.com",
+  "name": "Customer 065",
+  "subject": "A stranger called pretending to be from your company and ask",
+  "body": "Hello, A stranger called pretending to be from your company and asked for my OTP. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer066@example.com",
+  "name": "Customer 066",
+  "subject": "A stranger called pretending to be from your company and ask",
+  "body": "Hi team, A stranger called pretending to be from your company and asked for my OTP. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer067@example.com",
+  "name": "Customer 067",
+  "subject": "Our website shows a strange page that we did not create.",
+  "body": "Hello, Our website shows a strange page that we did not create. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer068@example.com",
+  "name": "Customer 068",
+  "subject": "Our website shows a strange page that we did not create.",
+  "body": "Hi team, Our website shows a strange page that we did not create. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer069@example.com",
+  "name": "Customer 069",
+  "subject": "I think malware came with a file downloaded from the portal.",
+  "body": "Hello, I think malware came with a file downloaded from the portal. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer070@example.com",
+  "name": "Customer 070",
+  "subject": "I think malware came with a file downloaded from the portal.",
+  "body": "Hi team, I think malware came with a file downloaded from the portal. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer071@example.com",
+  "name": "Customer 071",
+  "subject": "Money was transferred from my account to an unknown person.",
+  "body": "Hello, Money was transferred from my account to an unknown person. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer072@example.com",
+  "name": "Customer 072",
+  "subject": "Money was transferred from my account to an unknown person.",
+  "body": "Hi team, Money was transferred from my account to an unknown person. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer073@example.com",
+  "name": "Customer 073",
+  "subject": "I cannot log in to my account.",
+  "body": "Hello, I cannot log in to my account. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer074@example.com",
+  "name": "Customer 074",
+  "subject": "I cannot log in to my account.",
+  "body": "Hi team, I cannot log in to my account. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer075@example.com",
+  "name": "Customer 075",
+  "subject": "I forgot my password.",
+  "body": "Hello, I forgot my password. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer076@example.com",
+  "name": "Customer 076",
+  "subject": "I forgot my password.",
+  "body": "Hi team, I forgot my password. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer077@example.com",
+  "name": "Customer 077",
+  "subject": "I want to change my registered email address.",
+  "body": "Hello, I want to change my registered email address. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer078@example.com",
+  "name": "Customer 078",
+  "subject": "I want to change my registered email address.",
+  "body": "Hi team, I want to change my registered email address. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer079@example.com",
+  "name": "Customer 079",
+  "subject": "Please add a new user to our account.",
+  "body": "Hello, Please add a new user to our account. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer080@example.com",
+  "name": "Customer 080",
+  "subject": "Please add a new user to our account.",
+  "body": "Hi team, Please add a new user to our account. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer081@example.com",
+  "name": "Customer 081",
+  "subject": "How do I update my profile photo?",
+  "body": "Hello, How do I update my profile photo? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer082@example.com",
+  "name": "Customer 082",
+  "subject": "How do I update my profile photo?",
+  "body": "Hi team, How do I update my profile photo? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer083@example.com",
+  "name": "Customer 083",
+  "subject": "My account is locked after several attempts.",
+  "body": "Hello, My account is locked after several attempts. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer084@example.com",
+  "name": "Customer 084",
+  "subject": "My account is locked after several attempts.",
+  "body": "Hi team, My account is locked after several attempts. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer085@example.com",
+  "name": "Customer 085",
+  "subject": "I did not get the verification code.",
+  "body": "Hello, I did not get the verification code. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer086@example.com",
+  "name": "Customer 086",
+  "subject": "I did not get the verification code.",
+  "body": "Hi team, I did not get the verification code. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer087@example.com",
+  "name": "Customer 087",
+  "subject": "Please close my account permanently.",
+  "body": "Hello, Please close my account permanently. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer088@example.com",
+  "name": "Customer 088",
+  "subject": "Please close my account permanently.",
+  "body": "Hi team, Please close my account permanently. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer089@example.com",
+  "name": "Customer 089",
+  "subject": "My name is spelled wrong in my profile.",
+  "body": "Hello, My name is spelled wrong in my profile. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer090@example.com",
+  "name": "Customer 090",
+  "subject": "My name is spelled wrong in my profile.",
+  "body": "Hi team, My name is spelled wrong in my profile. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer091@example.com",
+  "name": "Customer 091",
+  "subject": "How do I enable two-step login?",
+  "body": "Hello, How do I enable two-step login? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer092@example.com",
+  "name": "Customer 092",
+  "subject": "How do I enable two-step login?",
+  "body": "Hi team, How do I enable two-step login? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer093@example.com",
+  "name": "Customer 093",
+  "subject": "I cannot see the option to add a new team member.",
+  "body": "Hello, I cannot see the option to add a new team member. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer094@example.com",
+  "name": "Customer 094",
+  "subject": "I cannot see the option to add a new team member.",
+  "body": "Hi team, I cannot see the option to add a new team member. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer095@example.com",
+  "name": "Customer 095",
+  "subject": "The link to reset my password has expired.",
+  "body": "Hello, The link to reset my password has expired. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer096@example.com",
+  "name": "Customer 096",
+  "subject": "The link to reset my password has expired.",
+  "body": "Hi team, The link to reset my password has expired. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer097@example.com",
+  "name": "Customer 097",
+  "subject": "What are your office hours?",
+  "body": "Hello, What are your office hours? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer098@example.com",
+  "name": "Customer 098",
+  "subject": "What are your office hours?",
+  "body": "Hi team, What are your office hours? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer099@example.com",
+  "name": "Customer 099",
+  "subject": "Do you offer training for new staff?",
+  "body": "Hello, Do you offer training for new staff? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer100@example.com",
+  "name": "Customer 100",
+  "subject": "Do you offer training for new staff?",
+  "body": "Hi team, Do you offer training for new staff? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer101@example.com",
+  "name": "Customer 101",
+  "subject": "I want to give feedback about your service.",
+  "body": "Hello, I want to give feedback about your service. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer102@example.com",
+  "name": "Customer 102",
+  "subject": "I want to give feedback about your service.",
+  "body": "Hi team, I want to give feedback about your service. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer103@example.com",
+  "name": "Customer 103",
+  "subject": "Can I get a quotation for a new project?",
+  "body": "Hello, Can I get a quotation for a new project? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer104@example.com",
+  "name": "Customer 104",
+  "subject": "Can I get a quotation for a new project?",
+  "body": "Hi team, Can I get a quotation for a new project? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer105@example.com",
+  "name": "Customer 105",
+  "subject": "Do you have an office in Kolkata?",
+  "body": "Hello, Do you have an office in Kolkata? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer106@example.com",
+  "name": "Customer 106",
+  "subject": "Do you have an office in Kolkata?",
+  "body": "Hi team, Do you have an office in Kolkata? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer107@example.com",
+  "name": "Customer 107",
+  "subject": "Thank you for the quick support last week.",
+  "body": "Hello, Thank you for the quick support last week. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer108@example.com",
+  "name": "Customer 108",
+  "subject": "Thank you for the quick support last week.",
+  "body": "Hi team, Thank you for the quick support last week. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer109@example.com",
+  "name": "Customer 109",
+  "subject": "Where can I read your privacy policy?",
+  "body": "Hello, Where can I read your privacy policy? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer110@example.com",
+  "name": "Customer 110",
+  "subject": "Where can I read your privacy policy?",
+  "body": "Hi team, Where can I read your privacy policy? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer111@example.com",
+  "name": "Customer 111",
+  "subject": "I would like to know if you have an app for iPhone.",
+  "body": "Hello, I would like to know if you have an app for iPhone. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer112@example.com",
+  "name": "Customer 112",
+  "subject": "I would like to know if you have an app for iPhone.",
+  "body": "Hi team, I would like to know if you have an app for iPhone. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer113@example.com",
+  "name": "Customer 113",
+  "subject": "Can someone call me to explain your services?",
+  "body": "Hello, Can someone call me to explain your services? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer114@example.com",
+  "name": "Customer 114",
+  "subject": "Can someone call me to explain your services?",
+  "body": "Hi team, Can someone call me to explain your services? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer115@example.com",
+  "name": "Customer 115",
+  "subject": "Your team was very helpful, thank you.",
+  "body": "Hello, Your team was very helpful, thank you. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer116@example.com",
+  "name": "Customer 116",
+  "subject": "Your team was very helpful, thank you.",
+  "body": "Hi team, Your team was very helpful, thank you. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer117@example.com",
+  "name": "Customer 117",
+  "subject": "Are you hiring interns this year?",
+  "body": "Hello, Are you hiring interns this year? Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer118@example.com",
+  "name": "Customer 118",
+  "subject": "Are you hiring interns this year?",
+  "body": "Hi team, Are you hiring interns this year? Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer119@example.com",
+  "name": "Customer 119",
+  "subject": "Please tell me about discounts for schools.",
+  "body": "Hello, Please tell me about discounts for schools. Kindly check this.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer120@example.com",
+  "name": "Customer 120",
+  "subject": "Please tell me about discounts for schools.",
+  "body": "Hi team, Please tell me about discounts for schools. Please help.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer121@example.com",
+  "name": "Customer 121",
+  "subject": "इस महीने मुझसे दो बार पैसे लिए गए हैं।",
+  "body": "नमस्ते, इस महीने मुझसे दो बार पैसे लिए गए हैं। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer122@example.com",
+  "name": "Customer 122",
+  "subject": "इस महीने मुझसे दो बार पैसे लिए गए हैं।",
+  "body": "सर, इस महीने मुझसे दो बार पैसे लिए गए हैं। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer123@example.com",
+  "name": "Customer 123",
+  "subject": "मेरे बिल में गलत रकम दिख रही है।",
+  "body": "नमस्ते, मेरे बिल में गलत रकम दिख रही है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer124@example.com",
+  "name": "Customer 124",
+  "subject": "मेरे बिल में गलत रकम दिख रही है।",
+  "body": "सर, मेरे बिल में गलत रकम दिख रही है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer125@example.com",
+  "name": "Customer 125",
+  "subject": "मुझे अभी तक रिफंड नहीं मिला है।",
+  "body": "नमस्ते, मुझे अभी तक रिफंड नहीं मिला है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer126@example.com",
+  "name": "Customer 126",
+  "subject": "मुझे अभी तक रिफंड नहीं मिला है।",
+  "body": "सर, मुझे अभी तक रिफंड नहीं मिला है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer127@example.com",
+  "name": "Customer 127",
+  "subject": "क्या आप पिछले महीने का बिल भेज सकते हैं?",
+  "body": "नमस्ते, क्या आप पिछले महीने का बिल भेज सकते हैं? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer128@example.com",
+  "name": "Customer 128",
+  "subject": "क्या आप पिछले महीने का बिल भेज सकते हैं?",
+  "body": "सर, क्या आप पिछले महीने का बिल भेज सकते हैं? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer129@example.com",
+  "name": "Customer 129",
+  "subject": "पैसे कट गए लेकिन भुगतान असफल दिख रहा है।",
+  "body": "नमस्ते, पैसे कट गए लेकिन भुगतान असफल दिख रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer130@example.com",
+  "name": "Customer 130",
+  "subject": "पैसे कट गए लेकिन भुगतान असफल दिख रहा है।",
+  "body": "सर, पैसे कट गए लेकिन भुगतान असफल दिख रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer131@example.com",
+  "name": "Customer 131",
+  "subject": "बिल पर लिखा पता कैसे बदलें?",
+  "body": "नमस्ते, बिल पर लिखा पता कैसे बदलें? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer132@example.com",
+  "name": "Customer 132",
+  "subject": "बिल पर लिखा पता कैसे बदलें?",
+  "body": "सर, बिल पर लिखा पता कैसे बदलें? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer133@example.com",
+  "name": "Customer 133",
+  "subject": "सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं।",
+  "body": "नमस्ते, सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer134@example.com",
+  "name": "Customer 134",
+  "subject": "सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं।",
+  "body": "सर, सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer135@example.com",
+  "name": "Customer 135",
+  "subject": "मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ।",
+  "body": "नमस्ते, मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer136@example.com",
+  "name": "Customer 136",
+  "subject": "मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ।",
+  "body": "सर, मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer137@example.com",
+  "name": "Customer 137",
+  "subject": "कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए।",
+  "body": "नमस्ते, कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer138@example.com",
+  "name": "Customer 138",
+  "subject": "कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए।",
+  "body": "सर, कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer139@example.com",
+  "name": "Customer 139",
+  "subject": "मेरा भुगतान दो दिन से पेंडिंग दिख रहा है।",
+  "body": "नमस्ते, मेरा भुगतान दो दिन से पेंडिंग दिख रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer140@example.com",
+  "name": "Customer 140",
+  "subject": "मेरा भुगतान दो दिन से पेंडिंग दिख रहा है।",
+  "body": "सर, मेरा भुगतान दो दिन से पेंडिंग दिख रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer141@example.com",
+  "name": "Customer 141",
+  "subject": "गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें।",
+  "body": "नमस्ते, गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer142@example.com",
+  "name": "Customer 142",
+  "subject": "गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें।",
+  "body": "सर, गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer143@example.com",
+  "name": "Customer 143",
+  "subject": "मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ।",
+  "body": "नमस्ते, मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer144@example.com",
+  "name": "Customer 144",
+  "subject": "मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ।",
+  "body": "सर, मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer145@example.com",
+  "name": "Customer 145",
+  "subject": "हमारे पूरे ऑफिस के लिए वेबसाइट बंद है।",
+  "body": "नमस्ते, हमारे पूरे ऑफिस के लिए वेबसाइट बंद है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer146@example.com",
+  "name": "Customer 146",
+  "subject": "हमारे पूरे ऑफिस के लिए वेबसाइट बंद है।",
+  "body": "सर, हमारे पूरे ऑफिस के लिए वेबसाइट बंद है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer147@example.com",
+  "name": "Customer 147",
+  "subject": "ऐप खोलते ही बंद हो जाता है।",
+  "body": "नमस्ते, ऐप खोलते ही बंद हो जाता है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer148@example.com",
+  "name": "Customer 148",
+  "subject": "ऐप खोलते ही बंद हो जाता है।",
+  "body": "सर, ऐप खोलते ही बंद हो जाता है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer149@example.com",
+  "name": "Customer 149",
+  "subject": "फाइल अपलोड नहीं हो रही है।",
+  "body": "नमस्ते, फाइल अपलोड नहीं हो रही है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer150@example.com",
+  "name": "Customer 150",
+  "subject": "फाइल अपलोड नहीं हो रही है।",
+  "body": "सर, फाइल अपलोड नहीं हो रही है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer151@example.com",
+  "name": "Customer 151",
+  "subject": "डैशबोर्ड बहुत धीरे खुल रहा है।",
+  "body": "नमस्ते, डैशबोर्ड बहुत धीरे खुल रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer152@example.com",
+  "name": "Customer 152",
+  "subject": "डैशबोर्ड बहुत धीरे खुल रहा है।",
+  "body": "सर, डैशबोर्ड बहुत धीरे खुल रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer153@example.com",
+  "name": "Customer 153",
+  "subject": "रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं।",
+  "body": "नमस्ते, रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer154@example.com",
+  "name": "Customer 154",
+  "subject": "रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं।",
+  "body": "सर, रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer155@example.com",
+  "name": "Customer 155",
+  "subject": "हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है।",
+  "body": "नमस्ते, हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer156@example.com",
+  "name": "Customer 156",
+  "subject": "हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है।",
+  "body": "सर, हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer157@example.com",
+  "name": "Customer 157",
+  "subject": "आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे",
+  "body": "नमस्ते, आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer158@example.com",
+  "name": "Customer 158",
+  "subject": "आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे",
+  "body": "सर, आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer159@example.com",
+  "name": "Customer 159",
+  "subject": "टाइप करते ही सर्च बॉक्स में एरर दिख रहा है।",
+  "body": "नमस्ते, टाइप करते ही सर्च बॉक्स में एरर दिख रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer160@example.com",
+  "name": "Customer 160",
+  "subject": "टाइप करते ही सर्च बॉक्स में एरर दिख रहा है।",
+  "body": "सर, टाइप करते ही सर्च बॉक्स में एरर दिख रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer161@example.com",
+  "name": "Customer 161",
+  "subject": "रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है।",
+  "body": "नमस्ते, रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer162@example.com",
+  "name": "Customer 162",
+  "subject": "रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है।",
+  "body": "सर, रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer163@example.com",
+  "name": "Customer 163",
+  "subject": "अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है।",
+  "body": "नमस्ते, अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer164@example.com",
+  "name": "Customer 164",
+  "subject": "अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है।",
+  "body": "सर, अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer165@example.com",
+  "name": "Customer 165",
+  "subject": "मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है।",
+  "body": "नमस्ते, मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer166@example.com",
+  "name": "Customer 166",
+  "subject": "मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है।",
+  "body": "सर, मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer167@example.com",
+  "name": "Customer 167",
+  "subject": "हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है।",
+  "body": "नमस्ते, हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer168@example.com",
+  "name": "Customer 168",
+  "subject": "हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है।",
+  "body": "सर, हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer169@example.com",
+  "name": "Customer 169",
+  "subject": "मेरा अकाउंट हैक हो गया है।",
+  "body": "नमस्ते, मेरा अकाउंट हैक हो गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer170@example.com",
+  "name": "Customer 170",
+  "subject": "मेरा अकाउंट हैक हो गया है।",
+  "body": "सर, मेरा अकाउंट हैक हो गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer171@example.com",
+  "name": "Customer 171",
+  "subject": "रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं।",
+  "body": "नमस्ते, रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer172@example.com",
+  "name": "Customer 172",
+  "subject": "रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं।",
+  "body": "सर, रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer173@example.com",
+  "name": "Customer 173",
+  "subject": "मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया।",
+  "body": "नमस्ते, मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer174@example.com",
+  "name": "Customer 174",
+  "subject": "मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया।",
+  "body": "सर, मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer175@example.com",
+  "name": "Customer 175",
+  "subject": "किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है।",
+  "body": "नमस्ते, किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer176@example.com",
+  "name": "Customer 176",
+  "subject": "किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है।",
+  "body": "सर, किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer177@example.com",
+  "name": "Customer 177",
+  "subject": "लगता है हमारे ग्राहकों का डेटा लीक हो गया है।",
+  "body": "नमस्ते, लगता है हमारे ग्राहकों का डेटा लीक हो गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer178@example.com",
+  "name": "Customer 178",
+  "subject": "लगता है हमारे ग्राहकों का डेटा लीक हो गया है।",
+  "body": "सर, लगता है हमारे ग्राहकों का डेटा लीक हो गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer179@example.com",
+  "name": "Customer 179",
+  "subject": "एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है।",
+  "body": "नमस्ते, एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer180@example.com",
+  "name": "Customer 180",
+  "subject": "एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है।",
+  "body": "सर, एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer181@example.com",
+  "name": "Customer 181",
+  "subject": "मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला।",
+  "body": "नमस्ते, मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer182@example.com",
+  "name": "Customer 182",
+  "subject": "मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला।",
+  "body": "सर, मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer183@example.com",
+  "name": "Customer 183",
+  "subject": "मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है।",
+  "body": "नमस्ते, मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer184@example.com",
+  "name": "Customer 184",
+  "subject": "मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है।",
+  "body": "सर, मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer185@example.com",
+  "name": "Customer 185",
+  "subject": "किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP मा",
+  "body": "नमस्ते, किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer186@example.com",
+  "name": "Customer 186",
+  "subject": "किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP मा",
+  "body": "सर, किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer187@example.com",
+  "name": "Customer 187",
+  "subject": "हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया।",
+  "body": "नमस्ते, हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer188@example.com",
+  "name": "Customer 188",
+  "subject": "हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया।",
+  "body": "सर, हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer189@example.com",
+  "name": "Customer 189",
+  "subject": "मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ ग",
+  "body": "नमस्ते, मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer190@example.com",
+  "name": "Customer 190",
+  "subject": "मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ ग",
+  "body": "सर, मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer191@example.com",
+  "name": "Customer 191",
+  "subject": "मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं।",
+  "body": "नमस्ते, मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer192@example.com",
+  "name": "Customer 192",
+  "subject": "मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं।",
+  "body": "सर, मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer193@example.com",
+  "name": "Customer 193",
+  "subject": "मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।",
+  "body": "नमस्ते, मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer194@example.com",
+  "name": "Customer 194",
+  "subject": "मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।",
+  "body": "सर, मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer195@example.com",
+  "name": "Customer 195",
+  "subject": "मैं अपना पासवर्ड भूल गया हूँ।",
+  "body": "नमस्ते, मैं अपना पासवर्ड भूल गया हूँ। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer196@example.com",
+  "name": "Customer 196",
+  "subject": "मैं अपना पासवर्ड भूल गया हूँ।",
+  "body": "सर, मैं अपना पासवर्ड भूल गया हूँ। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer197@example.com",
+  "name": "Customer 197",
+  "subject": "मुझे अपना रजिस्टर्ड ईमेल बदलना है।",
+  "body": "नमस्ते, मुझे अपना रजिस्टर्ड ईमेल बदलना है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer198@example.com",
+  "name": "Customer 198",
+  "subject": "मुझे अपना रजिस्टर्ड ईमेल बदलना है।",
+  "body": "सर, मुझे अपना रजिस्टर्ड ईमेल बदलना है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer199@example.com",
+  "name": "Customer 199",
+  "subject": "हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए।",
+  "body": "नमस्ते, हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer200@example.com",
+  "name": "Customer 200",
+  "subject": "हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए।",
+  "body": "सर, हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer201@example.com",
+  "name": "Customer 201",
+  "subject": "प्रोफाइल फोटो कैसे बदलें?",
+  "body": "नमस्ते, प्रोफाइल फोटो कैसे बदलें? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer202@example.com",
+  "name": "Customer 202",
+  "subject": "प्रोफाइल फोटो कैसे बदलें?",
+  "body": "सर, प्रोफाइल फोटो कैसे बदलें? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer203@example.com",
+  "name": "Customer 203",
+  "subject": "कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है।",
+  "body": "नमस्ते, कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer204@example.com",
+  "name": "Customer 204",
+  "subject": "कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है।",
+  "body": "सर, कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer205@example.com",
+  "name": "Customer 205",
+  "subject": "मुझे वेरिफिकेशन कोड नहीं मिला।",
+  "body": "नमस्ते, मुझे वेरिफिकेशन कोड नहीं मिला। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer206@example.com",
+  "name": "Customer 206",
+  "subject": "मुझे वेरिफिकेशन कोड नहीं मिला।",
+  "body": "सर, मुझे वेरिफिकेशन कोड नहीं मिला। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer207@example.com",
+  "name": "Customer 207",
+  "subject": "कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए।",
+  "body": "नमस्ते, कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer208@example.com",
+  "name": "Customer 208",
+  "subject": "कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए।",
+  "body": "सर, कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer209@example.com",
+  "name": "Customer 209",
+  "subject": "मेरी प्रोफाइल में मेरा नाम गलत लिखा है।",
+  "body": "नमस्ते, मेरी प्रोफाइल में मेरा नाम गलत लिखा है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer210@example.com",
+  "name": "Customer 210",
+  "subject": "मेरी प्रोफाइल में मेरा नाम गलत लिखा है।",
+  "body": "सर, मेरी प्रोफाइल में मेरा नाम गलत लिखा है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer211@example.com",
+  "name": "Customer 211",
+  "subject": "टू-स्टेप लॉगिन कैसे चालू करें?",
+  "body": "नमस्ते, टू-स्टेप लॉगिन कैसे चालू करें? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer212@example.com",
+  "name": "Customer 212",
+  "subject": "टू-स्टेप लॉगिन कैसे चालू करें?",
+  "body": "सर, टू-स्टेप लॉगिन कैसे चालू करें? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer213@example.com",
+  "name": "Customer 213",
+  "subject": "मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा।",
+  "body": "नमस्ते, मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer214@example.com",
+  "name": "Customer 214",
+  "subject": "मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा।",
+  "body": "सर, मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer215@example.com",
+  "name": "Customer 215",
+  "subject": "पासवर्ड रीसेट का लिंक एक्सपायर हो गया है।",
+  "body": "नमस्ते, पासवर्ड रीसेट का लिंक एक्सपायर हो गया है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer216@example.com",
+  "name": "Customer 216",
+  "subject": "पासवर्ड रीसेट का लिंक एक्सपायर हो गया है।",
+  "body": "सर, पासवर्ड रीसेट का लिंक एक्सपायर हो गया है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer217@example.com",
+  "name": "Customer 217",
+  "subject": "आपका ऑफिस कितने बजे खुलता है?",
+  "body": "नमस्ते, आपका ऑफिस कितने बजे खुलता है? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer218@example.com",
+  "name": "Customer 218",
+  "subject": "आपका ऑफिस कितने बजे खुलता है?",
+  "body": "सर, आपका ऑफिस कितने बजे खुलता है? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer219@example.com",
+  "name": "Customer 219",
+  "subject": "क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं?",
+  "body": "नमस्ते, क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer220@example.com",
+  "name": "Customer 220",
+  "subject": "क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं?",
+  "body": "सर, क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer221@example.com",
+  "name": "Customer 221",
+  "subject": "मुझे आपकी सेवा के बारे में सुझाव देना है।",
+  "body": "नमस्ते, मुझे आपकी सेवा के बारे में सुझाव देना है। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer222@example.com",
+  "name": "Customer 222",
+  "subject": "मुझे आपकी सेवा के बारे में सुझाव देना है।",
+  "body": "सर, मुझे आपकी सेवा के बारे में सुझाव देना है। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer223@example.com",
+  "name": "Customer 223",
+  "subject": "क्या नए प्रोजेक्ट का कोटेशन मिल सकता है?",
+  "body": "नमस्ते, क्या नए प्रोजेक्ट का कोटेशन मिल सकता है? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer224@example.com",
+  "name": "Customer 224",
+  "subject": "क्या नए प्रोजेक्ट का कोटेशन मिल सकता है?",
+  "body": "सर, क्या नए प्रोजेक्ट का कोटेशन मिल सकता है? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer225@example.com",
+  "name": "Customer 225",
+  "subject": "क्या कोलकाता में आपका ऑफिस है?",
+  "body": "नमस्ते, क्या कोलकाता में आपका ऑफिस है? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer226@example.com",
+  "name": "Customer 226",
+  "subject": "क्या कोलकाता में आपका ऑफिस है?",
+  "body": "सर, क्या कोलकाता में आपका ऑफिस है? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer227@example.com",
+  "name": "Customer 227",
+  "subject": "पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद।",
+  "body": "नमस्ते, पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer228@example.com",
+  "name": "Customer 228",
+  "subject": "पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद।",
+  "body": "सर, पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer229@example.com",
+  "name": "Customer 229",
+  "subject": "आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ?",
+  "body": "नमस्ते, आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer230@example.com",
+  "name": "Customer 230",
+  "subject": "आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ?",
+  "body": "सर, आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer231@example.com",
+  "name": "Customer 231",
+  "subject": "क्या आपका कोई आईफोन ऐप है?",
+  "body": "नमस्ते, क्या आपका कोई आईफोन ऐप है? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer232@example.com",
+  "name": "Customer 232",
+  "subject": "क्या आपका कोई आईफोन ऐप है?",
+  "body": "सर, क्या आपका कोई आईफोन ऐप है? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer233@example.com",
+  "name": "Customer 233",
+  "subject": "क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है?",
+  "body": "नमस्ते, क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer234@example.com",
+  "name": "Customer 234",
+  "subject": "क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है?",
+  "body": "सर, क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer235@example.com",
+  "name": "Customer 235",
+  "subject": "आपकी टीम ने बहुत मदद की, धन्यवाद।",
+  "body": "नमस्ते, आपकी टीम ने बहुत मदद की, धन्यवाद। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer236@example.com",
+  "name": "Customer 236",
+  "subject": "आपकी टीम ने बहुत मदद की, धन्यवाद।",
+  "body": "सर, आपकी टीम ने बहुत मदद की, धन्यवाद। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer237@example.com",
+  "name": "Customer 237",
+  "subject": "क्या आप इस साल इंटर्न रख रहे हैं?",
+  "body": "नमस्ते, क्या आप इस साल इंटर्न रख रहे हैं? कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer238@example.com",
+  "name": "Customer 238",
+  "subject": "क्या आप इस साल इंटर्न रख रहे हैं?",
+  "body": "सर, क्या आप इस साल इंटर्न रख रहे हैं? कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer239@example.com",
+  "name": "Customer 239",
+  "subject": "स्कूलों के लिए छूट के बारे में बताइए।",
+  "body": "नमस्ते, स्कूलों के लिए छूट के बारे में बताइए। कृपया इसे जाँचें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer240@example.com",
+  "name": "Customer 240",
+  "subject": "स्कूलों के लिए छूट के बारे में बताइए।",
+  "body": "सर, स्कूलों के लिए छूट के बारे में बताइए। कृपया मदद करें।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer241@example.com",
+  "name": "Customer 241",
+  "subject": "এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে।",
+  "body": "নমস্কার, এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer242@example.com",
+  "name": "Customer 242",
+  "subject": "এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে।",
+  "body": "স্যার, এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer243@example.com",
+  "name": "Customer 243",
+  "subject": "আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে।",
+  "body": "নমস্কার, আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer244@example.com",
+  "name": "Customer 244",
+  "subject": "আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে।",
+  "body": "স্যার, আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer245@example.com",
+  "name": "Customer 245",
+  "subject": "আমি এখনও রিফান্ড পাইনি।",
+  "body": "নমস্কার, আমি এখনও রিফান্ড পাইনি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer246@example.com",
+  "name": "Customer 246",
+  "subject": "আমি এখনও রিফান্ড পাইনি।",
+  "body": "স্যার, আমি এখনও রিফান্ড পাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer247@example.com",
+  "name": "Customer 247",
+  "subject": "গত মাসের বিলটা পাঠাতে পারবেন?",
+  "body": "নমস্কার, গত মাসের বিলটা পাঠাতে পারবেন? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer248@example.com",
+  "name": "Customer 248",
+  "subject": "গত মাসের বিলটা পাঠাতে পারবেন?",
+  "body": "স্যার, গত মাসের বিলটা পাঠাতে পারবেন? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer249@example.com",
+  "name": "Customer 249",
+  "subject": "টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে।",
+  "body": "নমস্কার, টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer250@example.com",
+  "name": "Customer 250",
+  "subject": "টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে।",
+  "body": "স্যার, টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer251@example.com",
+  "name": "Customer 251",
+  "subject": "বিলের ঠিকানা কীভাবে বদলাব?",
+  "body": "নমস্কার, বিলের ঠিকানা কীভাবে বদলাব? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer252@example.com",
+  "name": "Customer 252",
+  "subject": "বিলের ঠিকানা কীভাবে বদলাব?",
+  "body": "স্যার, বিলের ঠিকানা কীভাবে বদলাব? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer253@example.com",
+  "name": "Customer 253",
+  "subject": "সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে।",
+  "body": "নমস্কার, সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer254@example.com",
+  "name": "Customer 254",
+  "subject": "সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে।",
+  "body": "স্যার, সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer255@example.com",
+  "name": "Customer 255",
+  "subject": "আমার বিলে ডিসকাউন্ট কোড কাজ করেনি।",
+  "body": "নমস্কার, আমার বিলে ডিসকাউন্ট কোড কাজ করেনি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer256@example.com",
+  "name": "Customer 256",
+  "subject": "আমার বিলে ডিসকাউন্ট কোড কাজ করেনি।",
+  "body": "স্যার, আমার বিলে ডিসকাউন্ট কোড কাজ করেনি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer257@example.com",
+  "name": "Customer 257",
+  "subject": "গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন।",
+  "body": "নমস্কার, গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer258@example.com",
+  "name": "Customer 258",
+  "subject": "গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন।",
+  "body": "স্যার, গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer259@example.com",
+  "name": "Customer 259",
+  "subject": "আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে।",
+  "body": "নমস্কার, আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer260@example.com",
+  "name": "Customer 260",
+  "subject": "আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে।",
+  "body": "স্যার, আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer261@example.com",
+  "name": "Customer 261",
+  "subject": "ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন।",
+  "body": "নমস্কার, ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer262@example.com",
+  "name": "Customer 262",
+  "subject": "ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন।",
+  "body": "স্যার, ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer263@example.com",
+  "name": "Customer 263",
+  "subject": "আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই।",
+  "body": "নমস্কার, আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer264@example.com",
+  "name": "Customer 264",
+  "subject": "আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই।",
+  "body": "স্যার, আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer265@example.com",
+  "name": "Customer 265",
+  "subject": "আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ।",
+  "body": "নমস্কার, আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer266@example.com",
+  "name": "Customer 266",
+  "subject": "আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ।",
+  "body": "স্যার, আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer267@example.com",
+  "name": "Customer 267",
+  "subject": "অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে।",
+  "body": "নমস্কার, অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer268@example.com",
+  "name": "Customer 268",
+  "subject": "অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে।",
+  "body": "স্যার, অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer269@example.com",
+  "name": "Customer 269",
+  "subject": "ফাইল আপলোড হচ্ছে না।",
+  "body": "নমস্কার, ফাইল আপলোড হচ্ছে না। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer270@example.com",
+  "name": "Customer 270",
+  "subject": "ফাইল আপলোড হচ্ছে না।",
+  "body": "স্যার, ফাইল আপলোড হচ্ছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer271@example.com",
+  "name": "Customer 271",
+  "subject": "ড্যাশবোর্ড খুব ধীরে খুলছে।",
+  "body": "নমস্কার, ড্যাশবোর্ড খুব ধীরে খুলছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer272@example.com",
+  "name": "Customer 272",
+  "subject": "ড্যাশবোর্ড খুব ধীরে খুলছে।",
+  "body": "স্যার, ড্যাশবোর্ড খুব ধীরে খুলছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer273@example.com",
+  "name": "Customer 273",
+  "subject": "রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে।",
+  "body": "নমস্কার, রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer274@example.com",
+  "name": "Customer 274",
+  "subject": "রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে।",
+  "body": "স্যার, রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer275@example.com",
+  "name": "Customer 275",
+  "subject": "আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না।",
+  "body": "নমস্কার, আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer276@example.com",
+  "name": "Customer 276",
+  "subject": "আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না।",
+  "body": "স্যার, আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer277@example.com",
+  "name": "Customer 277",
+  "subject": "আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না।",
+  "body": "নমস্কার, আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer278@example.com",
+  "name": "Customer 278",
+  "subject": "আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না।",
+  "body": "স্যার, আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer279@example.com",
+  "name": "Customer 279",
+  "subject": "টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে।",
+  "body": "নমস্কার, টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer280@example.com",
+  "name": "Customer 280",
+  "subject": "টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে।",
+  "body": "স্যার, টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer281@example.com",
+  "name": "Customer 281",
+  "subject": "রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে।",
+  "body": "নমস্কার, রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer282@example.com",
+  "name": "Customer 282",
+  "subject": "রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে।",
+  "body": "স্যার, রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer283@example.com",
+  "name": "Customer 283",
+  "subject": "আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে।",
+  "body": "নমস্কার, আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer284@example.com",
+  "name": "Customer 284",
+  "subject": "আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে।",
+  "body": "স্যার, আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer285@example.com",
+  "name": "Customer 285",
+  "subject": "আমার ফোনে পেজের লেআউট ভেঙে গেছে।",
+  "body": "নমস্কার, আমার ফোনে পেজের লেআউট ভেঙে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer286@example.com",
+  "name": "Customer 286",
+  "subject": "আমার ফোনে পেজের লেআউট ভেঙে গেছে।",
+  "body": "স্যার, আমার ফোনে পেজের লেআউট ভেঙে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer287@example.com",
+  "name": "Customer 287",
+  "subject": "আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে।",
+  "body": "নমস্কার, আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer288@example.com",
+  "name": "Customer 288",
+  "subject": "আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে।",
+  "body": "স্যার, আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer289@example.com",
+  "name": "Customer 289",
+  "subject": "আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে।",
+  "body": "নমস্কার, আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer290@example.com",
+  "name": "Customer 290",
+  "subject": "আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে।",
+  "body": "স্যার, আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer291@example.com",
+  "name": "Customer 291",
+  "subject": "র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে।",
+  "body": "নমস্কার, র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer292@example.com",
+  "name": "Customer 292",
+  "subject": "র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে।",
+  "body": "স্যার, র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer293@example.com",
+  "name": "Customer 293",
+  "subject": "আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি।",
+  "body": "নমস্কার, আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer294@example.com",
+  "name": "Customer 294",
+  "subject": "আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি।",
+  "body": "স্যার, আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer295@example.com",
+  "name": "Customer 295",
+  "subject": "কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে।",
+  "body": "নমস্কার, কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer296@example.com",
+  "name": "Customer 296",
+  "subject": "কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে।",
+  "body": "স্যার, কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer297@example.com",
+  "name": "Customer 297",
+  "subject": "মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে।",
+  "body": "নমস্কার, মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer298@example.com",
+  "name": "Customer 298",
+  "subject": "মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে।",
+  "body": "স্যার, মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer299@example.com",
+  "name": "Customer 299",
+  "subject": "একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে।",
+  "body": "নমস্কার, একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer300@example.com",
+  "name": "Customer 300",
+  "subject": "একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে।",
+  "body": "স্যার, একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer301@example.com",
+  "name": "Customer 301",
+  "subject": "আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি।",
+  "body": "নমস্কার, আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer302@example.com",
+  "name": "Customer 302",
+  "subject": "আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি।",
+  "body": "স্যার, আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer303@example.com",
+  "name": "Customer 303",
+  "subject": "আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে।",
+  "body": "নমস্কার, আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer304@example.com",
+  "name": "Customer 304",
+  "subject": "আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে।",
+  "body": "স্যার, আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer305@example.com",
+  "name": "Customer 305",
+  "subject": "একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চে",
+  "body": "নমস্কার, একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer306@example.com",
+  "name": "Customer 306",
+  "subject": "একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চে",
+  "body": "স্যার, একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer307@example.com",
+  "name": "Customer 307",
+  "subject": "আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইন",
+  "body": "নমস্কার, আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer308@example.com",
+  "name": "Customer 308",
+  "subject": "আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইন",
+  "body": "স্যার, আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer309@example.com",
+  "name": "Customer 309",
+  "subject": "মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছ",
+  "body": "নমস্কার, মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer310@example.com",
+  "name": "Customer 310",
+  "subject": "মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছ",
+  "body": "স্যার, মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer311@example.com",
+  "name": "Customer 311",
+  "subject": "আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে।",
+  "body": "নমস্কার, আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer312@example.com",
+  "name": "Customer 312",
+  "subject": "আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে।",
+  "body": "স্যার, আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer313@example.com",
+  "name": "Customer 313",
+  "subject": "আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।",
+  "body": "নমস্কার, আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer314@example.com",
+  "name": "Customer 314",
+  "subject": "আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।",
+  "body": "স্যার, আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer315@example.com",
+  "name": "Customer 315",
+  "subject": "আমি পাসওয়ার্ড ভুলে গেছি।",
+  "body": "নমস্কার, আমি পাসওয়ার্ড ভুলে গেছি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer316@example.com",
+  "name": "Customer 316",
+  "subject": "আমি পাসওয়ার্ড ভুলে গেছি।",
+  "body": "স্যার, আমি পাসওয়ার্ড ভুলে গেছি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer317@example.com",
+  "name": "Customer 317",
+  "subject": "আমি রেজিস্টার করা ইমেল বদলাতে চাই।",
+  "body": "নমস্কার, আমি রেজিস্টার করা ইমেল বদলাতে চাই। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer318@example.com",
+  "name": "Customer 318",
+  "subject": "আমি রেজিস্টার করা ইমেল বদলাতে চাই।",
+  "body": "স্যার, আমি রেজিস্টার করা ইমেল বদলাতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer319@example.com",
+  "name": "Customer 319",
+  "subject": "আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন।",
+  "body": "নমস্কার, আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer320@example.com",
+  "name": "Customer 320",
+  "subject": "আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন।",
+  "body": "স্যার, আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer321@example.com",
+  "name": "Customer 321",
+  "subject": "প্রোফাইলের ছবি কীভাবে বদলাব?",
+  "body": "নমস্কার, প্রোফাইলের ছবি কীভাবে বদলাব? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer322@example.com",
+  "name": "Customer 322",
+  "subject": "প্রোফাইলের ছবি কীভাবে বদলাব?",
+  "body": "স্যার, প্রোফাইলের ছবি কীভাবে বদলাব? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer323@example.com",
+  "name": "Customer 323",
+  "subject": "কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে।",
+  "body": "নমস্কার, কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer324@example.com",
+  "name": "Customer 324",
+  "subject": "কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে।",
+  "body": "স্যার, কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer325@example.com",
+  "name": "Customer 325",
+  "subject": "আমি ভেরিফিকেশন কোড পাইনি।",
+  "body": "নমস্কার, আমি ভেরিফিকেশন কোড পাইনি। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer326@example.com",
+  "name": "Customer 326",
+  "subject": "আমি ভেরিফিকেশন কোড পাইনি।",
+  "body": "স্যার, আমি ভেরিফিকেশন কোড পাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer327@example.com",
+  "name": "Customer 327",
+  "subject": "দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন।",
+  "body": "নমস্কার, দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer328@example.com",
+  "name": "Customer 328",
+  "subject": "দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন।",
+  "body": "স্যার, দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer329@example.com",
+  "name": "Customer 329",
+  "subject": "আমার প্রোফাইলে আমার নামের বানান ভুল আছে।",
+  "body": "নমস্কার, আমার প্রোফাইলে আমার নামের বানান ভুল আছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer330@example.com",
+  "name": "Customer 330",
+  "subject": "আমার প্রোফাইলে আমার নামের বানান ভুল আছে।",
+  "body": "স্যার, আমার প্রোফাইলে আমার নামের বানান ভুল আছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer331@example.com",
+  "name": "Customer 331",
+  "subject": "টু-স্টেপ লগইন কীভাবে চালু করব?",
+  "body": "নমস্কার, টু-স্টেপ লগইন কীভাবে চালু করব? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer332@example.com",
+  "name": "Customer 332",
+  "subject": "টু-স্টেপ লগইন কীভাবে চালু করব?",
+  "body": "স্যার, টু-স্টেপ লগইন কীভাবে চালু করব? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer333@example.com",
+  "name": "Customer 333",
+  "subject": "টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না।",
+  "body": "নমস্কার, টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer334@example.com",
+  "name": "Customer 334",
+  "subject": "টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না।",
+  "body": "স্যার, টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer335@example.com",
+  "name": "Customer 335",
+  "subject": "পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে।",
+  "body": "নমস্কার, পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer336@example.com",
+  "name": "Customer 336",
+  "subject": "পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে।",
+  "body": "স্যার, পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer337@example.com",
+  "name": "Customer 337",
+  "subject": "আপনাদের অফিস কখন খোলা থাকে?",
+  "body": "নমস্কার, আপনাদের অফিস কখন খোলা থাকে? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer338@example.com",
+  "name": "Customer 338",
+  "subject": "আপনাদের অফিস কখন খোলা থাকে?",
+  "body": "স্যার, আপনাদের অফিস কখন খোলা থাকে? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer339@example.com",
+  "name": "Customer 339",
+  "subject": "আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন?",
+  "body": "নমস্কার, আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer340@example.com",
+  "name": "Customer 340",
+  "subject": "আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন?",
+  "body": "স্যার, আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer341@example.com",
+  "name": "Customer 341",
+  "subject": "আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই।",
+  "body": "নমস্কার, আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer342@example.com",
+  "name": "Customer 342",
+  "subject": "আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই।",
+  "body": "স্যার, আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer343@example.com",
+  "name": "Customer 343",
+  "subject": "নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে?",
+  "body": "নমস্কার, নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer344@example.com",
+  "name": "Customer 344",
+  "subject": "নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে?",
+  "body": "স্যার, নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer345@example.com",
+  "name": "Customer 345",
+  "subject": "কলকাতায় কি আপনাদের অফিস আছে?",
+  "body": "নমস্কার, কলকাতায় কি আপনাদের অফিস আছে? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer346@example.com",
+  "name": "Customer 346",
+  "subject": "কলকাতায় কি আপনাদের অফিস আছে?",
+  "body": "স্যার, কলকাতায় কি আপনাদের অফিস আছে? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer347@example.com",
+  "name": "Customer 347",
+  "subject": "গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ।",
+  "body": "নমস্কার, গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer348@example.com",
+  "name": "Customer 348",
+  "subject": "গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ।",
+  "body": "স্যার, গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer349@example.com",
+  "name": "Customer 349",
+  "subject": "আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি?",
+  "body": "নমস্কার, আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer350@example.com",
+  "name": "Customer 350",
+  "subject": "আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি?",
+  "body": "স্যার, আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer351@example.com",
+  "name": "Customer 351",
+  "subject": "আপনাদের কি আইফোনের অ্যাপ আছে?",
+  "body": "নমস্কার, আপনাদের কি আইফোনের অ্যাপ আছে? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer352@example.com",
+  "name": "Customer 352",
+  "subject": "আপনাদের কি আইফোনের অ্যাপ আছে?",
+  "body": "স্যার, আপনাদের কি আইফোনের অ্যাপ আছে? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer353@example.com",
+  "name": "Customer 353",
+  "subject": "কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন?",
+  "body": "নমস্কার, কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer354@example.com",
+  "name": "Customer 354",
+  "subject": "কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন?",
+  "body": "স্যার, কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer355@example.com",
+  "name": "Customer 355",
+  "subject": "আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ।",
+  "body": "নমস্কার, আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer356@example.com",
+  "name": "Customer 356",
+  "subject": "আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ।",
+  "body": "স্যার, আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer357@example.com",
+  "name": "Customer 357",
+  "subject": "আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন?",
+  "body": "নমস্কার, আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন? দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer358@example.com",
+  "name": "Customer 358",
+  "subject": "আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন?",
+  "body": "স্যার, আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন? অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer359@example.com",
+  "name": "Customer 359",
+  "subject": "স্কুলের জন্য ছাড়ের কথা জানান।",
+  "body": "নমস্কার, স্কুলের জন্য ছাড়ের কথা জানান। দয়া করে এটা দেখুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer360@example.com",
+  "name": "Customer 360",
+  "subject": "স্কুলের জন্য ছাড়ের কথা জানান।",
+  "body": "স্যার, স্কুলের জন্য ছাড়ের কথা জানান। অনুগ্রহ করে সাহায্য করুন।",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer361@example.com",
+  "name": "Customer 361",
+  "subject": "Is mahine mere paise do baar kat gaye hain.",
+  "body": "Namaste, Is mahine mere paise do baar kat gaye hain. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer362@example.com",
+  "name": "Customer 362",
+  "subject": "Is mahine mere paise do baar kat gaye hain.",
+  "body": "Sir, Is mahine mere paise do baar kat gaye hain. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer363@example.com",
+  "name": "Customer 363",
+  "subject": "Mere bill mein galat amount dikh raha hai.",
+  "body": "Namaste, Mere bill mein galat amount dikh raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer364@example.com",
+  "name": "Customer 364",
+  "subject": "Mere bill mein galat amount dikh raha hai.",
+  "body": "Sir, Mere bill mein galat amount dikh raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer365@example.com",
+  "name": "Customer 365",
+  "subject": "Mujhe abhi tak refund nahi mila hai.",
+  "body": "Namaste, Mujhe abhi tak refund nahi mila hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer366@example.com",
+  "name": "Customer 366",
+  "subject": "Mujhe abhi tak refund nahi mila hai.",
+  "body": "Sir, Mujhe abhi tak refund nahi mila hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer367@example.com",
+  "name": "Customer 367",
+  "subject": "Kya aap pichhle mahine ka invoice bhej sakte hain?",
+  "body": "Namaste, Kya aap pichhle mahine ka invoice bhej sakte hain? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer368@example.com",
+  "name": "Customer 368",
+  "subject": "Kya aap pichhle mahine ka invoice bhej sakte hain?",
+  "body": "Sir, Kya aap pichhle mahine ka invoice bhej sakte hain? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer369@example.com",
+  "name": "Customer 369",
+  "subject": "Paise kat gaye lekin payment failed dikha raha hai.",
+  "body": "Namaste, Paise kat gaye lekin payment failed dikha raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer370@example.com",
+  "name": "Customer 370",
+  "subject": "Paise kat gaye lekin payment failed dikha raha hai.",
+  "body": "Sir, Paise kat gaye lekin payment failed dikha raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer371@example.com",
+  "name": "Customer 371",
+  "subject": "Billing address kaise badalna hai?",
+  "body": "Namaste, Billing address kaise badalna hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer372@example.com",
+  "name": "Customer 372",
+  "subject": "Billing address kaise badalna hai?",
+  "body": "Sir, Billing address kaise badalna hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer373@example.com",
+  "name": "Customer 373",
+  "subject": "Subscription cancel karne ke baad bhi mujhse paisa kata hai.",
+  "body": "Namaste, Subscription cancel karne ke baad bhi mujhse paisa kata hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer374@example.com",
+  "name": "Customer 374",
+  "subject": "Subscription cancel karne ke baad bhi mujhse paisa kata hai.",
+  "body": "Sir, Subscription cancel karne ke baad bhi mujhse paisa kata hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer375@example.com",
+  "name": "Customer 375",
+  "subject": "Mere bill mein discount code apply nahi hua.",
+  "body": "Namaste, Mere bill mein discount code apply nahi hua. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer376@example.com",
+  "name": "Customer 376",
+  "subject": "Mere bill mein discount code apply nahi hua.",
+  "body": "Sir, Mere bill mein discount code apply nahi hua. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer377@example.com",
+  "name": "Customer 377",
+  "subject": "Pichhli quarter ka GST invoice bhej dijiye.",
+  "body": "Namaste, Pichhli quarter ka GST invoice bhej dijiye. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer378@example.com",
+  "name": "Customer 378",
+  "subject": "Pichhli quarter ka GST invoice bhej dijiye.",
+  "body": "Sir, Pichhli quarter ka GST invoice bhej dijiye. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer379@example.com",
+  "name": "Customer 379",
+  "subject": "Mera payment do din se pending dikh raha hai.",
+  "body": "Namaste, Mera payment do din se pending dikh raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer380@example.com",
+  "name": "Customer 380",
+  "subject": "Mera payment do din se pending dikh raha hai.",
+  "body": "Sir, Mera payment do din se pending dikh raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer381@example.com",
+  "name": "Customer 381",
+  "subject": "Galti se maine galat amount jama kar diya, adjust kar dijiye",
+  "body": "Namaste, Galti se maine galat amount jama kar diya, adjust kar dijiye. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer382@example.com",
+  "name": "Customer 382",
+  "subject": "Galti se maine galat amount jama kar diya, adjust kar dijiye",
+  "body": "Sir, Galti se maine galat amount jama kar diya, adjust kar dijiye. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer383@example.com",
+  "name": "Customer 383",
+  "subject": "Main apna plan sasta plan mein badalna chahta hoon.",
+  "body": "Namaste, Main apna plan sasta plan mein badalna chahta hoon. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer384@example.com",
+  "name": "Customer 384",
+  "subject": "Main apna plan sasta plan mein badalna chahta hoon.",
+  "body": "Sir, Main apna plan sasta plan mein badalna chahta hoon. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer385@example.com",
+  "name": "Customer 385",
+  "subject": "Hamare poore office ke liye website band hai.",
+  "body": "Namaste, Hamare poore office ke liye website band hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer386@example.com",
+  "name": "Customer 386",
+  "subject": "Hamare poore office ke liye website band hai.",
+  "body": "Sir, Hamare poore office ke liye website band hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer387@example.com",
+  "name": "Customer 387",
+  "subject": "App kholte hi crash ho jata hai.",
+  "body": "Namaste, App kholte hi crash ho jata hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer388@example.com",
+  "name": "Customer 388",
+  "subject": "App kholte hi crash ho jata hai.",
+  "body": "Sir, App kholte hi crash ho jata hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer389@example.com",
+  "name": "Customer 389",
+  "subject": "File upload nahi ho rahi hai.",
+  "body": "Namaste, File upload nahi ho rahi hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer390@example.com",
+  "name": "Customer 390",
+  "subject": "File upload nahi ho rahi hai.",
+  "body": "Sir, File upload nahi ho rahi hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer391@example.com",
+  "name": "Customer 391",
+  "subject": "Dashboard bahut dheere khul raha hai.",
+  "body": "Namaste, Dashboard bahut dheere khul raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer392@example.com",
+  "name": "Customer 392",
+  "subject": "Dashboard bahut dheere khul raha hai.",
+  "body": "Sir, Dashboard bahut dheere khul raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer393@example.com",
+  "name": "Customer 393",
+  "subject": "Report page ka font bahut chhota dikhta hai.",
+  "body": "Namaste, Report page ka font bahut chhota dikhta hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer394@example.com",
+  "name": "Customer 394",
+  "subject": "Report page ka font bahut chhota dikhta hai.",
+  "body": "Sir, Report page ka font bahut chhota dikhta hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer395@example.com",
+  "name": "Customer 395",
+  "subject": "Hamara koi bhi staff server se connect nahi kar pa raha.",
+  "body": "Namaste, Hamara koi bhi staff server se connect nahi kar pa raha. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer396@example.com",
+  "name": "Customer 396",
+  "subject": "Hamara koi bhi staff server se connect nahi kar pa raha.",
+  "body": "Sir, Hamara koi bhi staff server se connect nahi kar pa raha. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer397@example.com",
+  "name": "Customer 397",
+  "subject": "Aapke system se bheje gaye emails hamare inbox mein nahi aa ",
+  "body": "Namaste, Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer398@example.com",
+  "name": "Customer 398",
+  "subject": "Aapke system se bheje gaye emails hamare inbox mein nahi aa ",
+  "body": "Sir, Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer399@example.com",
+  "name": "Customer 399",
+  "subject": "Type karte hi search box mein error dikh raha hai.",
+  "body": "Namaste, Type karte hi search box mein error dikh raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer400@example.com",
+  "name": "Customer 400",
+  "subject": "Type karte hi search box mein error dikh raha hai.",
+  "body": "Sir, Type karte hi search box mein error dikh raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer401@example.com",
+  "name": "Customer 401",
+  "subject": "Report download karne par khali file mil rahi hai.",
+  "body": "Namaste, Report download karne par khali file mil rahi hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer402@example.com",
+  "name": "Customer 402",
+  "subject": "Report download karne par khali file mil rahi hai.",
+  "body": "Sir, Report download karne par khali file mil rahi hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer403@example.com",
+  "name": "Customer 403",
+  "subject": "Update ke baad hamare users ko khali page dikh raha hai.",
+  "body": "Namaste, Update ke baad hamare users ko khali page dikh raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer404@example.com",
+  "name": "Customer 404",
+  "subject": "Update ke baad hamare users ko khali page dikh raha hai.",
+  "body": "Sir, Update ke baad hamare users ko khali page dikh raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer405@example.com",
+  "name": "Customer 405",
+  "subject": "Mere phone par page ka layout bigda hua dikhta hai.",
+  "body": "Namaste, Mere phone par page ka layout bigda hua dikhta hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer406@example.com",
+  "name": "Customer 406",
+  "subject": "Mere phone par page ka layout bigda hua dikhta hai.",
+  "body": "Sir, Mere phone par page ka layout bigda hua dikhta hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer407@example.com",
+  "name": "Customer 407",
+  "subject": "Hamare dusre software ke saath sync band ho gaya hai.",
+  "body": "Namaste, Hamare dusre software ke saath sync band ho gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer408@example.com",
+  "name": "Customer 408",
+  "subject": "Hamare dusre software ke saath sync band ho gaya hai.",
+  "body": "Sir, Hamare dusre software ke saath sync band ho gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer409@example.com",
+  "name": "Customer 409",
+  "subject": "Mera account hack ho gaya hai.",
+  "body": "Namaste, Mera account hack ho gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer410@example.com",
+  "name": "Customer 410",
+  "subject": "Mera account hack ho gaya hai.",
+  "body": "Sir, Mera account hack ho gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer411@example.com",
+  "name": "Customer 411",
+  "subject": "Ransomware ne hamari saari files lock kar di hain.",
+  "body": "Namaste, Ransomware ne hamari saari files lock kar di hain. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer412@example.com",
+  "name": "Customer 412",
+  "subject": "Ransomware ne hamari saari files lock kar di hain.",
+  "body": "Sir, Ransomware ne hamari saari files lock kar di hain. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer413@example.com",
+  "name": "Customer 413",
+  "subject": "Maine phishing link khol kar apna password daal diya.",
+  "body": "Namaste, Maine phishing link khol kar apna password daal diya. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer414@example.com",
+  "name": "Customer 414",
+  "subject": "Maine phishing link khol kar apna password daal diya.",
+  "body": "Sir, Maine phishing link khol kar apna password daal diya. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer415@example.com",
+  "name": "Customer 415",
+  "subject": "Kisi ne anjaan desh se mere account mein login kiya hai.",
+  "body": "Namaste, Kisi ne anjaan desh se mere account mein login kiya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer416@example.com",
+  "name": "Customer 416",
+  "subject": "Kisi ne anjaan desh se mere account mein login kiya hai.",
+  "body": "Sir, Kisi ne anjaan desh se mere account mein login kiya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer417@example.com",
+  "name": "Customer 417",
+  "subject": "Lagta hai hamare customers ka data leak ho gaya hai.",
+  "body": "Namaste, Lagta hai hamare customers ka data leak ho gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer418@example.com",
+  "name": "Customer 418",
+  "subject": "Lagta hai hamare customers ka data leak ho gaya hai.",
+  "body": "Sir, Lagta hai hamare customers ka data leak ho gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer419@example.com",
+  "name": "Customer 419",
+  "subject": "Ek virus mere computer se email bhej raha hai.",
+  "body": "Namaste, Ek virus mere computer se email bhej raha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer420@example.com",
+  "name": "Customer 420",
+  "subject": "Ek virus mere computer se email bhej raha hai.",
+  "body": "Sir, Ek virus mere computer se email bhej raha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer421@example.com",
+  "name": "Customer 421",
+  "subject": "Mujhe password change ka alert aaya jo maine nahi kiya.",
+  "body": "Namaste, Mujhe password change ka alert aaya jo maine nahi kiya. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer422@example.com",
+  "name": "Customer 422",
+  "subject": "Mujhe password change ka alert aaya jo maine nahi kiya.",
+  "body": "Sir, Mujhe password change ka alert aaya jo maine nahi kiya. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer423@example.com",
+  "name": "Customer 423",
+  "subject": "Mere email se mere customers ko spam bheja gaya hai.",
+  "body": "Namaste, Mere email se mere customers ko spam bheja gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer424@example.com",
+  "name": "Customer 424",
+  "subject": "Mere email se mere customers ko spam bheja gaya hai.",
+  "body": "Sir, Mere email se mere customers ko spam bheja gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer425@example.com",
+  "name": "Customer 425",
+  "subject": "Kisi anjaan ne aapki company ka naam leke phone kiya aur mer",
+  "body": "Namaste, Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer426@example.com",
+  "name": "Customer 426",
+  "subject": "Kisi anjaan ne aapki company ka naam leke phone kiya aur mer",
+  "body": "Sir, Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer427@example.com",
+  "name": "Customer 427",
+  "subject": "Hamari website par ek ajeeb page dikh raha hai jo humne nahi",
+  "body": "Namaste, Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer428@example.com",
+  "name": "Customer 428",
+  "subject": "Hamari website par ek ajeeb page dikh raha hai jo humne nahi",
+  "body": "Sir, Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer429@example.com",
+  "name": "Customer 429",
+  "subject": "Mujhe lagta hai portal se download ki gayi file ke saath mal",
+  "body": "Namaste, Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer430@example.com",
+  "name": "Customer 430",
+  "subject": "Mujhe lagta hai portal se download ki gayi file ke saath mal",
+  "body": "Sir, Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer431@example.com",
+  "name": "Customer 431",
+  "subject": "Mere account se kisi anjaan vyakti ko paisa bhej diya gaya h",
+  "body": "Namaste, Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer432@example.com",
+  "name": "Customer 432",
+  "subject": "Mere account se kisi anjaan vyakti ko paisa bhej diya gaya h",
+  "body": "Sir, Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer433@example.com",
+  "name": "Customer 433",
+  "subject": "Main apne account mein login nahi kar pa raha hoon.",
+  "body": "Namaste, Main apne account mein login nahi kar pa raha hoon. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer434@example.com",
+  "name": "Customer 434",
+  "subject": "Main apne account mein login nahi kar pa raha hoon.",
+  "body": "Sir, Main apne account mein login nahi kar pa raha hoon. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer435@example.com",
+  "name": "Customer 435",
+  "subject": "Main apna password bhool gaya hoon.",
+  "body": "Namaste, Main apna password bhool gaya hoon. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer436@example.com",
+  "name": "Customer 436",
+  "subject": "Main apna password bhool gaya hoon.",
+  "body": "Sir, Main apna password bhool gaya hoon. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer437@example.com",
+  "name": "Customer 437",
+  "subject": "Mujhe apna registered email badalna hai.",
+  "body": "Namaste, Mujhe apna registered email badalna hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer438@example.com",
+  "name": "Customer 438",
+  "subject": "Mujhe apna registered email badalna hai.",
+  "body": "Sir, Mujhe apna registered email badalna hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer439@example.com",
+  "name": "Customer 439",
+  "subject": "Hamare account mein ek naya user add kar dijiye.",
+  "body": "Namaste, Hamare account mein ek naya user add kar dijiye. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer440@example.com",
+  "name": "Customer 440",
+  "subject": "Hamare account mein ek naya user add kar dijiye.",
+  "body": "Sir, Hamare account mein ek naya user add kar dijiye. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer441@example.com",
+  "name": "Customer 441",
+  "subject": "Profile photo kaise change karein?",
+  "body": "Namaste, Profile photo kaise change karein? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer442@example.com",
+  "name": "Customer 442",
+  "subject": "Profile photo kaise change karein?",
+  "body": "Sir, Profile photo kaise change karein? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer443@example.com",
+  "name": "Customer 443",
+  "subject": "Kai baar try karne ke baad mera account lock ho gaya hai.",
+  "body": "Namaste, Kai baar try karne ke baad mera account lock ho gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer444@example.com",
+  "name": "Customer 444",
+  "subject": "Kai baar try karne ke baad mera account lock ho gaya hai.",
+  "body": "Sir, Kai baar try karne ke baad mera account lock ho gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer445@example.com",
+  "name": "Customer 445",
+  "subject": "Mujhe verification code nahi mila.",
+  "body": "Namaste, Mujhe verification code nahi mila. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer446@example.com",
+  "name": "Customer 446",
+  "subject": "Mujhe verification code nahi mila.",
+  "body": "Sir, Mujhe verification code nahi mila. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer447@example.com",
+  "name": "Customer 447",
+  "subject": "Kripya mera account hamesha ke liye band kar dijiye.",
+  "body": "Namaste, Kripya mera account hamesha ke liye band kar dijiye. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer448@example.com",
+  "name": "Customer 448",
+  "subject": "Kripya mera account hamesha ke liye band kar dijiye.",
+  "body": "Sir, Kripya mera account hamesha ke liye band kar dijiye. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer449@example.com",
+  "name": "Customer 449",
+  "subject": "Meri profile mein mera naam galat likha hai.",
+  "body": "Namaste, Meri profile mein mera naam galat likha hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer450@example.com",
+  "name": "Customer 450",
+  "subject": "Meri profile mein mera naam galat likha hai.",
+  "body": "Sir, Meri profile mein mera naam galat likha hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer451@example.com",
+  "name": "Customer 451",
+  "subject": "Two-step login kaise chalu karein?",
+  "body": "Namaste, Two-step login kaise chalu karein? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer452@example.com",
+  "name": "Customer 452",
+  "subject": "Two-step login kaise chalu karein?",
+  "body": "Sir, Two-step login kaise chalu karein? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer453@example.com",
+  "name": "Customer 453",
+  "subject": "Mujhe team mein naya member jodne ka option nahi dikh raha.",
+  "body": "Namaste, Mujhe team mein naya member jodne ka option nahi dikh raha. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer454@example.com",
+  "name": "Customer 454",
+  "subject": "Mujhe team mein naya member jodne ka option nahi dikh raha.",
+  "body": "Sir, Mujhe team mein naya member jodne ka option nahi dikh raha. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer455@example.com",
+  "name": "Customer 455",
+  "subject": "Password reset ka link expire ho gaya hai.",
+  "body": "Namaste, Password reset ka link expire ho gaya hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer456@example.com",
+  "name": "Customer 456",
+  "subject": "Password reset ka link expire ho gaya hai.",
+  "body": "Sir, Password reset ka link expire ho gaya hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer457@example.com",
+  "name": "Customer 457",
+  "subject": "Aapka office kitne baje khulta hai?",
+  "body": "Namaste, Aapka office kitne baje khulta hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer458@example.com",
+  "name": "Customer 458",
+  "subject": "Aapka office kitne baje khulta hai?",
+  "body": "Sir, Aapka office kitne baje khulta hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer459@example.com",
+  "name": "Customer 459",
+  "subject": "Kya aap naye staff ko training dete hain?",
+  "body": "Namaste, Kya aap naye staff ko training dete hain? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer460@example.com",
+  "name": "Customer 460",
+  "subject": "Kya aap naye staff ko training dete hain?",
+  "body": "Sir, Kya aap naye staff ko training dete hain? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer461@example.com",
+  "name": "Customer 461",
+  "subject": "Mujhe aapki service ke baare mein feedback dena hai.",
+  "body": "Namaste, Mujhe aapki service ke baare mein feedback dena hai. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer462@example.com",
+  "name": "Customer 462",
+  "subject": "Mujhe aapki service ke baare mein feedback dena hai.",
+  "body": "Sir, Mujhe aapki service ke baare mein feedback dena hai. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer463@example.com",
+  "name": "Customer 463",
+  "subject": "Kya naye project ka quotation mil sakta hai?",
+  "body": "Namaste, Kya naye project ka quotation mil sakta hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer464@example.com",
+  "name": "Customer 464",
+  "subject": "Kya naye project ka quotation mil sakta hai?",
+  "body": "Sir, Kya naye project ka quotation mil sakta hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer465@example.com",
+  "name": "Customer 465",
+  "subject": "Kya Kolkata mein aapka office hai?",
+  "body": "Namaste, Kya Kolkata mein aapka office hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer466@example.com",
+  "name": "Customer 466",
+  "subject": "Kya Kolkata mein aapka office hai?",
+  "body": "Sir, Kya Kolkata mein aapka office hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer467@example.com",
+  "name": "Customer 467",
+  "subject": "Pichhle hafte jaldi help karne ke liye dhanyavaad.",
+  "body": "Namaste, Pichhle hafte jaldi help karne ke liye dhanyavaad. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer468@example.com",
+  "name": "Customer 468",
+  "subject": "Pichhle hafte jaldi help karne ke liye dhanyavaad.",
+  "body": "Sir, Pichhle hafte jaldi help karne ke liye dhanyavaad. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer469@example.com",
+  "name": "Customer 469",
+  "subject": "Aapki privacy policy kahan padh sakta hoon?",
+  "body": "Namaste, Aapki privacy policy kahan padh sakta hoon? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer470@example.com",
+  "name": "Customer 470",
+  "subject": "Aapki privacy policy kahan padh sakta hoon?",
+  "body": "Sir, Aapki privacy policy kahan padh sakta hoon? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer471@example.com",
+  "name": "Customer 471",
+  "subject": "Kya aapka koi iPhone app hai?",
+  "body": "Namaste, Kya aapka koi iPhone app hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer472@example.com",
+  "name": "Customer 472",
+  "subject": "Kya aapka koi iPhone app hai?",
+  "body": "Sir, Kya aapka koi iPhone app hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer473@example.com",
+  "name": "Customer 473",
+  "subject": "Kya koi mujhe phone karke aapki services samjha sakta hai?",
+  "body": "Namaste, Kya koi mujhe phone karke aapki services samjha sakta hai? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer474@example.com",
+  "name": "Customer 474",
+  "subject": "Kya koi mujhe phone karke aapki services samjha sakta hai?",
+  "body": "Sir, Kya koi mujhe phone karke aapki services samjha sakta hai? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer475@example.com",
+  "name": "Customer 475",
+  "subject": "Aapki team ne bahut madad ki, dhanyavaad.",
+  "body": "Namaste, Aapki team ne bahut madad ki, dhanyavaad. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer476@example.com",
+  "name": "Customer 476",
+  "subject": "Aapki team ne bahut madad ki, dhanyavaad.",
+  "body": "Sir, Aapki team ne bahut madad ki, dhanyavaad. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer477@example.com",
+  "name": "Customer 477",
+  "subject": "Kya aap is saal interns rakh rahe hain?",
+  "body": "Namaste, Kya aap is saal interns rakh rahe hain? Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer478@example.com",
+  "name": "Customer 478",
+  "subject": "Kya aap is saal interns rakh rahe hain?",
+  "body": "Sir, Kya aap is saal interns rakh rahe hain? Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer479@example.com",
+  "name": "Customer 479",
+  "subject": "Schools ke liye discount ke baare mein bataiye.",
+  "body": "Namaste, Schools ke liye discount ke baare mein bataiye. Jaldi check kijiye.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer480@example.com",
+  "name": "Customer 480",
+  "subject": "Schools ke liye discount ke baare mein bataiye.",
+  "body": "Sir, Schools ke liye discount ke baare mein bataiye. Please madad karo.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer481@example.com",
+  "name": "Customer 481",
+  "subject": "Ei mase amar theke dubar taka kata hoyeche.",
+  "body": "Nomoskar, Ei mase amar theke dubar taka kata hoyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer482@example.com",
+  "name": "Customer 482",
+  "subject": "Ei mase amar theke dubar taka kata hoyeche.",
+  "body": "Dada, Ei mase amar theke dubar taka kata hoyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer483@example.com",
+  "name": "Customer 483",
+  "subject": "Amar bill e bhul amount dekhacche.",
+  "body": "Nomoskar, Amar bill e bhul amount dekhacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer484@example.com",
+  "name": "Customer 484",
+  "subject": "Amar bill e bhul amount dekhacche.",
+  "body": "Dada, Amar bill e bhul amount dekhacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer485@example.com",
+  "name": "Customer 485",
+  "subject": "Ami ekhono refund paini.",
+  "body": "Nomoskar, Ami ekhono refund paini. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer486@example.com",
+  "name": "Customer 486",
+  "subject": "Ami ekhono refund paini.",
+  "body": "Dada, Ami ekhono refund paini. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer487@example.com",
+  "name": "Customer 487",
+  "subject": "Goto maser invoice ta pathate parben?",
+  "body": "Nomoskar, Goto maser invoice ta pathate parben? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer488@example.com",
+  "name": "Customer 488",
+  "subject": "Goto maser invoice ta pathate parben?",
+  "body": "Dada, Goto maser invoice ta pathate parben? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer489@example.com",
+  "name": "Customer 489",
+  "subject": "Taka kete geche kintu payment failed dekhacche.",
+  "body": "Nomoskar, Taka kete geche kintu payment failed dekhacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer490@example.com",
+  "name": "Customer 490",
+  "subject": "Taka kete geche kintu payment failed dekhacche.",
+  "body": "Dada, Taka kete geche kintu payment failed dekhacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer491@example.com",
+  "name": "Customer 491",
+  "subject": "Billing address kibhabe bodlabo?",
+  "body": "Nomoskar, Billing address kibhabe bodlabo? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer492@example.com",
+  "name": "Customer 492",
+  "subject": "Billing address kibhabe bodlabo?",
+  "body": "Dada, Billing address kibhabe bodlabo? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer493@example.com",
+  "name": "Customer 493",
+  "subject": "Subscription cancel korar pore o amar theke taka kete neoa h",
+  "body": "Nomoskar, Subscription cancel korar pore o amar theke taka kete neoa hoyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer494@example.com",
+  "name": "Customer 494",
+  "subject": "Subscription cancel korar pore o amar theke taka kete neoa h",
+  "body": "Dada, Subscription cancel korar pore o amar theke taka kete neoa hoyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer495@example.com",
+  "name": "Customer 495",
+  "subject": "Amar bill e discount code kaj kore ni.",
+  "body": "Nomoskar, Amar bill e discount code kaj kore ni. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer496@example.com",
+  "name": "Customer 496",
+  "subject": "Amar bill e discount code kaj kore ni.",
+  "body": "Dada, Amar bill e discount code kaj kore ni. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer497@example.com",
+  "name": "Customer 497",
+  "subject": "Gelo quarter er GST invoice ta pathiye din.",
+  "body": "Nomoskar, Gelo quarter er GST invoice ta pathiye din. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer498@example.com",
+  "name": "Customer 498",
+  "subject": "Gelo quarter er GST invoice ta pathiye din.",
+  "body": "Dada, Gelo quarter er GST invoice ta pathiye din. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer499@example.com",
+  "name": "Customer 499",
+  "subject": "Amar payment dui din dhore pending dekhacche.",
+  "body": "Nomoskar, Amar payment dui din dhore pending dekhacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer500@example.com",
+  "name": "Customer 500",
+  "subject": "Amar payment dui din dhore pending dekhacche.",
+  "body": "Dada, Amar payment dui din dhore pending dekhacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer501@example.com",
+  "name": "Customer 501",
+  "subject": "Bhul kore bhul amount er taka diye felechi, adjust kore din.",
+  "body": "Nomoskar, Bhul kore bhul amount er taka diye felechi, adjust kore din. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer502@example.com",
+  "name": "Customer 502",
+  "subject": "Bhul kore bhul amount er taka diye felechi, adjust kore din.",
+  "body": "Dada, Bhul kore bhul amount er taka diye felechi, adjust kore din. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer503@example.com",
+  "name": "Customer 503",
+  "subject": "Ami amar plan bodle shosta plan e jete chai.",
+  "body": "Nomoskar, Ami amar plan bodle shosta plan e jete chai. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer504@example.com",
+  "name": "Customer 504",
+  "subject": "Ami amar plan bodle shosta plan e jete chai.",
+  "body": "Dada, Ami amar plan bodle shosta plan e jete chai. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer505@example.com",
+  "name": "Customer 505",
+  "subject": "Amader puro office er jonno website bondho.",
+  "body": "Nomoskar, Amader puro office er jonno website bondho. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer506@example.com",
+  "name": "Customer 506",
+  "subject": "Amader puro office er jonno website bondho.",
+  "body": "Dada, Amader puro office er jonno website bondho. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer507@example.com",
+  "name": "Customer 507",
+  "subject": "App khullei crash korche.",
+  "body": "Nomoskar, App khullei crash korche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer508@example.com",
+  "name": "Customer 508",
+  "subject": "App khullei crash korche.",
+  "body": "Dada, App khullei crash korche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer509@example.com",
+  "name": "Customer 509",
+  "subject": "File upload hocche na.",
+  "body": "Nomoskar, File upload hocche na. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer510@example.com",
+  "name": "Customer 510",
+  "subject": "File upload hocche na.",
+  "body": "Dada, File upload hocche na. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer511@example.com",
+  "name": "Customer 511",
+  "subject": "Dashboard khub dhire khulche.",
+  "body": "Nomoskar, Dashboard khub dhire khulche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer512@example.com",
+  "name": "Customer 512",
+  "subject": "Dashboard khub dhire khulche.",
+  "body": "Dada, Dashboard khub dhire khulche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer513@example.com",
+  "name": "Customer 513",
+  "subject": "Report page er lekha khub choto dekhacche.",
+  "body": "Nomoskar, Report page er lekha khub choto dekhacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer514@example.com",
+  "name": "Customer 514",
+  "subject": "Report page er lekha khub choto dekhacche.",
+  "body": "Dada, Report page er lekha khub choto dekhacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer515@example.com",
+  "name": "Customer 515",
+  "subject": "Amader kono staff server e connect korte parche na.",
+  "body": "Nomoskar, Amader kono staff server e connect korte parche na. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer516@example.com",
+  "name": "Customer 516",
+  "subject": "Amader kono staff server e connect korte parche na.",
+  "body": "Dada, Amader kono staff server e connect korte parche na. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer517@example.com",
+  "name": "Customer 517",
+  "subject": "Apnader system theke pathano email amader inbox e ashche na.",
+  "body": "Nomoskar, Apnader system theke pathano email amader inbox e ashche na. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer518@example.com",
+  "name": "Customer 518",
+  "subject": "Apnader system theke pathano email amader inbox e ashche na.",
+  "body": "Dada, Apnader system theke pathano email amader inbox e ashche na. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer519@example.com",
+  "name": "Customer 519",
+  "subject": "Type korlei search box e error dekhacche.",
+  "body": "Nomoskar, Type korlei search box e error dekhacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer520@example.com",
+  "name": "Customer 520",
+  "subject": "Type korlei search box e error dekhacche.",
+  "body": "Dada, Type korlei search box e error dekhacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer521@example.com",
+  "name": "Customer 521",
+  "subject": "Report download korle faka file ashche.",
+  "body": "Nomoskar, Report download korle faka file ashche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer522@example.com",
+  "name": "Customer 522",
+  "subject": "Report download korle faka file ashche.",
+  "body": "Dada, Report download korle faka file ashche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer523@example.com",
+  "name": "Customer 523",
+  "subject": "Update er pore amader user ra faka page dekhche.",
+  "body": "Nomoskar, Update er pore amader user ra faka page dekhche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer524@example.com",
+  "name": "Customer 524",
+  "subject": "Update er pore amader user ra faka page dekhche.",
+  "body": "Dada, Update er pore amader user ra faka page dekhche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer525@example.com",
+  "name": "Customer 525",
+  "subject": "Amar phone e page er layout bhenge geche.",
+  "body": "Nomoskar, Amar phone e page er layout bhenge geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer526@example.com",
+  "name": "Customer 526",
+  "subject": "Amar phone e page er layout bhenge geche.",
+  "body": "Dada, Amar phone e page er layout bhenge geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer527@example.com",
+  "name": "Customer 527",
+  "subject": "Amader onno software er sathe sync bondho hoye geche.",
+  "body": "Nomoskar, Amader onno software er sathe sync bondho hoye geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer528@example.com",
+  "name": "Customer 528",
+  "subject": "Amader onno software er sathe sync bondho hoye geche.",
+  "body": "Dada, Amader onno software er sathe sync bondho hoye geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer529@example.com",
+  "name": "Customer 529",
+  "subject": "Amar account hack hoye geche.",
+  "body": "Nomoskar, Amar account hack hoye geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer530@example.com",
+  "name": "Customer 530",
+  "subject": "Amar account hack hoye geche.",
+  "body": "Dada, Amar account hack hoye geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer531@example.com",
+  "name": "Customer 531",
+  "subject": "Ransomware amader sob file lock kore diyeche.",
+  "body": "Nomoskar, Ransomware amader sob file lock kore diyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer532@example.com",
+  "name": "Customer 532",
+  "subject": "Ransomware amader sob file lock kore diyeche.",
+  "body": "Dada, Ransomware amader sob file lock kore diyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer533@example.com",
+  "name": "Customer 533",
+  "subject": "Ami phishing link e click kore password diye felechi.",
+  "body": "Nomoskar, Ami phishing link e click kore password diye felechi. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer534@example.com",
+  "name": "Customer 534",
+  "subject": "Ami phishing link e click kore password diye felechi.",
+  "body": "Dada, Ami phishing link e click kore password diye felechi. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer535@example.com",
+  "name": "Customer 535",
+  "subject": "Keu ochena desh theke amar account e login koreche.",
+  "body": "Nomoskar, Keu ochena desh theke amar account e login koreche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer536@example.com",
+  "name": "Customer 536",
+  "subject": "Keu ochena desh theke amar account e login koreche.",
+  "body": "Dada, Keu ochena desh theke amar account e login koreche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer537@example.com",
+  "name": "Customer 537",
+  "subject": "Mone hocche amader customer der data leak hoye geche.",
+  "body": "Nomoskar, Mone hocche amader customer der data leak hoye geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer538@example.com",
+  "name": "Customer 538",
+  "subject": "Mone hocche amader customer der data leak hoye geche.",
+  "body": "Dada, Mone hocche amader customer der data leak hoye geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer539@example.com",
+  "name": "Customer 539",
+  "subject": "Ekta virus amar computer theke email pathacche.",
+  "body": "Nomoskar, Ekta virus amar computer theke email pathacche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer540@example.com",
+  "name": "Customer 540",
+  "subject": "Ekta virus amar computer theke email pathacche.",
+  "body": "Dada, Ekta virus amar computer theke email pathacche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer541@example.com",
+  "name": "Customer 541",
+  "subject": "Ami password bodoler ekta alert peyechi ja ami kori ni.",
+  "body": "Nomoskar, Ami password bodoler ekta alert peyechi ja ami kori ni. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer542@example.com",
+  "name": "Customer 542",
+  "subject": "Ami password bodoler ekta alert peyechi ja ami kori ni.",
+  "body": "Dada, Ami password bodoler ekta alert peyechi ja ami kori ni. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer543@example.com",
+  "name": "Customer 543",
+  "subject": "Amar email theke amar customer der spam pathano hoyeche.",
+  "body": "Nomoskar, Amar email theke amar customer der spam pathano hoyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer544@example.com",
+  "name": "Customer 544",
+  "subject": "Amar email theke amar customer der spam pathano hoyeche.",
+  "body": "Dada, Amar email theke amar customer der spam pathano hoyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer545@example.com",
+  "name": "Customer 545",
+  "subject": "Ekjon ochena lok apnader company r naam kore phone kore amar",
+  "body": "Nomoskar, Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer546@example.com",
+  "name": "Customer 546",
+  "subject": "Ekjon ochena lok apnader company r naam kore phone kore amar",
+  "body": "Dada, Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer547@example.com",
+  "name": "Customer 547",
+  "subject": "Amader website e ekta ojut page dekha jacche ja amra banai n",
+  "body": "Nomoskar, Amader website e ekta ojut page dekha jacche ja amra banai ni. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer548@example.com",
+  "name": "Customer 548",
+  "subject": "Amader website e ekta ojut page dekha jacche ja amra banai n",
+  "body": "Dada, Amader website e ekta ojut page dekha jacche ja amra banai ni. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer549@example.com",
+  "name": "Customer 549",
+  "subject": "Mone hocche portal theke nama file er sathe malware esheche.",
+  "body": "Nomoskar, Mone hocche portal theke nama file er sathe malware esheche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer550@example.com",
+  "name": "Customer 550",
+  "subject": "Mone hocche portal theke nama file er sathe malware esheche.",
+  "body": "Dada, Mone hocche portal theke nama file er sathe malware esheche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer551@example.com",
+  "name": "Customer 551",
+  "subject": "Amar account theke ek ajana byaktir kache taka pathano hoyec",
+  "body": "Nomoskar, Amar account theke ek ajana byaktir kache taka pathano hoyeche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer552@example.com",
+  "name": "Customer 552",
+  "subject": "Amar account theke ek ajana byaktir kache taka pathano hoyec",
+  "body": "Dada, Amar account theke ek ajana byaktir kache taka pathano hoyeche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer553@example.com",
+  "name": "Customer 553",
+  "subject": "Ami amar account e login korte parchi na.",
+  "body": "Nomoskar, Ami amar account e login korte parchi na. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer554@example.com",
+  "name": "Customer 554",
+  "subject": "Ami amar account e login korte parchi na.",
+  "body": "Dada, Ami amar account e login korte parchi na. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer555@example.com",
+  "name": "Customer 555",
+  "subject": "Ami password bhule gechi.",
+  "body": "Nomoskar, Ami password bhule gechi. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer556@example.com",
+  "name": "Customer 556",
+  "subject": "Ami password bhule gechi.",
+  "body": "Dada, Ami password bhule gechi. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer557@example.com",
+  "name": "Customer 557",
+  "subject": "Ami registered email bodlate chai.",
+  "body": "Nomoskar, Ami registered email bodlate chai. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer558@example.com",
+  "name": "Customer 558",
+  "subject": "Ami registered email bodlate chai.",
+  "body": "Dada, Ami registered email bodlate chai. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer559@example.com",
+  "name": "Customer 559",
+  "subject": "Amader account e ekjon notun user add korun.",
+  "body": "Nomoskar, Amader account e ekjon notun user add korun. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer560@example.com",
+  "name": "Customer 560",
+  "subject": "Amader account e ekjon notun user add korun.",
+  "body": "Dada, Amader account e ekjon notun user add korun. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer561@example.com",
+  "name": "Customer 561",
+  "subject": "Profile er chobi kibhabe change korbo?",
+  "body": "Nomoskar, Profile er chobi kibhabe change korbo? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer562@example.com",
+  "name": "Customer 562",
+  "subject": "Profile er chobi kibhabe change korbo?",
+  "body": "Dada, Profile er chobi kibhabe change korbo? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer563@example.com",
+  "name": "Customer 563",
+  "subject": "Koyekbar chesta korar por amar account lock hoye geche.",
+  "body": "Nomoskar, Koyekbar chesta korar por amar account lock hoye geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer564@example.com",
+  "name": "Customer 564",
+  "subject": "Koyekbar chesta korar por amar account lock hoye geche.",
+  "body": "Dada, Koyekbar chesta korar por amar account lock hoye geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer565@example.com",
+  "name": "Customer 565",
+  "subject": "Ami verification code pai ni.",
+  "body": "Nomoskar, Ami verification code pai ni. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer566@example.com",
+  "name": "Customer 566",
+  "subject": "Ami verification code pai ni.",
+  "body": "Dada, Ami verification code pai ni. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer567@example.com",
+  "name": "Customer 567",
+  "subject": "Doya kore amar account chirotore bondho kore din.",
+  "body": "Nomoskar, Doya kore amar account chirotore bondho kore din. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer568@example.com",
+  "name": "Customer 568",
+  "subject": "Doya kore amar account chirotore bondho kore din.",
+  "body": "Dada, Doya kore amar account chirotore bondho kore din. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer569@example.com",
+  "name": "Customer 569",
+  "subject": "Amar profile e amar namer banan bhul ache.",
+  "body": "Nomoskar, Amar profile e amar namer banan bhul ache. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer570@example.com",
+  "name": "Customer 570",
+  "subject": "Amar profile e amar namer banan bhul ache.",
+  "body": "Dada, Amar profile e amar namer banan bhul ache. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer571@example.com",
+  "name": "Customer 571",
+  "subject": "Two-step login kibhabe chalu korbo?",
+  "body": "Nomoskar, Two-step login kibhabe chalu korbo? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer572@example.com",
+  "name": "Customer 572",
+  "subject": "Two-step login kibhabe chalu korbo?",
+  "body": "Dada, Two-step login kibhabe chalu korbo? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer573@example.com",
+  "name": "Customer 573",
+  "subject": "Team e notun member add korar option ami dekhte pacchi na.",
+  "body": "Nomoskar, Team e notun member add korar option ami dekhte pacchi na. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer574@example.com",
+  "name": "Customer 574",
+  "subject": "Team e notun member add korar option ami dekhte pacchi na.",
+  "body": "Dada, Team e notun member add korar option ami dekhte pacchi na. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer575@example.com",
+  "name": "Customer 575",
+  "subject": "Password reset er link er meyad shesh hoye geche.",
+  "body": "Nomoskar, Password reset er link er meyad shesh hoye geche. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer576@example.com",
+  "name": "Customer 576",
+  "subject": "Password reset er link er meyad shesh hoye geche.",
+  "body": "Dada, Password reset er link er meyad shesh hoye geche. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer577@example.com",
+  "name": "Customer 577",
+  "subject": "Apnader office kokhon khola thake?",
+  "body": "Nomoskar, Apnader office kokhon khola thake? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer578@example.com",
+  "name": "Customer 578",
+  "subject": "Apnader office kokhon khola thake?",
+  "body": "Dada, Apnader office kokhon khola thake? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer579@example.com",
+  "name": "Customer 579",
+  "subject": "Apnara ki notun staff der training den?",
+  "body": "Nomoskar, Apnara ki notun staff der training den? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer580@example.com",
+  "name": "Customer 580",
+  "subject": "Apnara ki notun staff der training den?",
+  "body": "Dada, Apnara ki notun staff der training den? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer581@example.com",
+  "name": "Customer 581",
+  "subject": "Apnader service niye ami feedback dite chai.",
+  "body": "Nomoskar, Apnader service niye ami feedback dite chai. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer582@example.com",
+  "name": "Customer 582",
+  "subject": "Apnader service niye ami feedback dite chai.",
+  "body": "Dada, Apnader service niye ami feedback dite chai. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer583@example.com",
+  "name": "Customer 583",
+  "subject": "Notun project er jonno quotation pawa jabe?",
+  "body": "Nomoskar, Notun project er jonno quotation pawa jabe? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer584@example.com",
+  "name": "Customer 584",
+  "subject": "Notun project er jonno quotation pawa jabe?",
+  "body": "Dada, Notun project er jonno quotation pawa jabe? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer585@example.com",
+  "name": "Customer 585",
+  "subject": "Kolkata te ki apnader office ache?",
+  "body": "Nomoskar, Kolkata te ki apnader office ache? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer586@example.com",
+  "name": "Customer 586",
+  "subject": "Kolkata te ki apnader office ache?",
+  "body": "Dada, Kolkata te ki apnader office ache? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer587@example.com",
+  "name": "Customer 587",
+  "subject": "Goto soptahe taratari help korar jonno dhonnobad.",
+  "body": "Nomoskar, Goto soptahe taratari help korar jonno dhonnobad. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer588@example.com",
+  "name": "Customer 588",
+  "subject": "Goto soptahe taratari help korar jonno dhonnobad.",
+  "body": "Dada, Goto soptahe taratari help korar jonno dhonnobad. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer589@example.com",
+  "name": "Customer 589",
+  "subject": "Apnader privacy policy kothay porte pari?",
+  "body": "Nomoskar, Apnader privacy policy kothay porte pari? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer590@example.com",
+  "name": "Customer 590",
+  "subject": "Apnader privacy policy kothay porte pari?",
+  "body": "Dada, Apnader privacy policy kothay porte pari? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer591@example.com",
+  "name": "Customer 591",
+  "subject": "Apnader ki iPhone app ache?",
+  "body": "Nomoskar, Apnader ki iPhone app ache? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer592@example.com",
+  "name": "Customer 592",
+  "subject": "Apnader ki iPhone app ache?",
+  "body": "Dada, Apnader ki iPhone app ache? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer593@example.com",
+  "name": "Customer 593",
+  "subject": "Keu ki amake phone kore apnader service bujhiye dite parben?",
+  "body": "Nomoskar, Keu ki amake phone kore apnader service bujhiye dite parben? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer594@example.com",
+  "name": "Customer 594",
+  "subject": "Keu ki amake phone kore apnader service bujhiye dite parben?",
+  "body": "Dada, Keu ki amake phone kore apnader service bujhiye dite parben? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer595@example.com",
+  "name": "Customer 595",
+  "subject": "Apnader team khub sahajjo koreche, dhonnobad.",
+  "body": "Nomoskar, Apnader team khub sahajjo koreche, dhonnobad. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer596@example.com",
+  "name": "Customer 596",
+  "subject": "Apnader team khub sahajjo koreche, dhonnobad.",
+  "body": "Dada, Apnader team khub sahajjo koreche, dhonnobad. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer597@example.com",
+  "name": "Customer 597",
+  "subject": "Apnara ki ei bochhor intern nichchen?",
+  "body": "Nomoskar, Apnara ki ei bochhor intern nichchen? Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer598@example.com",
+  "name": "Customer 598",
+  "subject": "Apnara ki ei bochhor intern nichchen?",
+  "body": "Dada, Apnara ki ei bochhor intern nichchen? Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer599@example.com",
+  "name": "Customer 599",
+  "subject": "School er jonno discount er kotha janan.",
+  "body": "Nomoskar, School er jonno discount er kotha janan. Ektu dekhben.",
+  "date": "2026-12-01T09:00:00Z"
+ },
+ {
+  "from": "customer600@example.com",
+  "name": "Customer 600",
+  "subject": "School er jonno discount er kotha janan.",
+  "body": "Dada, School er jonno discount er kotha janan. Please sahajjo korun.",
+  "date": "2026-12-01T09:00:00Z"
+ }
+]

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}Queues{% endblock %}
+{% block content %}
+<div class="workspace">
+<div>
+  <form method="get" action="{{ url_for('workspace') }}" class="search">
+    <input type="search" name="q" autocomplete="off" value="{{ search }}" maxlength="100" placeholder="Search" aria-label="Search tickets by number, name, email or text">
+    <button class="plain">Search</button>
+  </form>
+  <a class="item queue {{ 'on' if mine }}" href="{{ url_for('workspace', mine=1) }}">My tickets</a>
+  {% for q in queues %}<a class="item queue {{ 'on' if q.id == selected and not mine and not search }}" href="{{ url_for('workspace', queue=q.id) }}">{{ q.name|capitalize }} <b>{{ q.total }}</b></a>{% endfor %}
+</div>
+<div class="list">
+  <h2>{{ heading }}</h2>
+  {% if not search %}
+  {% set base = {'mine': 1} if mine else {'queue': selected} %}
+  <p><a href="{{ url_for('workspace', show='active', **base) }}">Active</a> · <a href="{{ url_for('workspace', show='closed', **base) }}">Resolved and closed</a></p>
+  {% endif %}
+  {% if total > limit %}<p><small>Showing the first {{ limit }} of {{ total }}, most urgent deadline first.</small></p>{% endif %}
+  {% for t in tickets %}
+  <a class="item {{ 'on' if ticket and t.id == ticket.id }}" href="{{ url_for('workspace', ticket=t.id, **keep) }}">
+    <b>{{ number(t.id) }}</b>
+    <span class="tag {{ t.urgency }}">{{ t.urgency|capitalize }} {{ pct(t.urgency_confidence) }}</span>
+    <span class="tag">{{ label(t.category) }} {{ pct(t.category_confidence) }}</span>
+    {% if t.category != 'security' and t.category_confidence < threshold %}<span class="tag">Unsure</span>{% endif %}
+    <span class="preview">{{ t.preview }}</span>
+    <small class="{{ 'late' if 'overdue' in sla(t) }}">{{ sla(t) }}</small>{% if t.assignee %} <small>· {{ t.assignee }}</small>{% endif %}
+  </a>
+  {% else %}<p>{{ "No tickets match your search." if search else "No tickets here." }}</p>{% endfor %}
+</div>
+<div class="card">
+{% if not ticket %}<p>Select a ticket to work on it.</p>{% else %}
+  <h2>{{ number(ticket.id) }} · {{ ticket.customer_name }}</h2>
+  <p>{{ ticket.subject }} · {{ ticket.customer_email }}</p>
+  <p><span class="tag">{{ language_name(ticket.language) }} · {{ ticket.script|capitalize }} script {{ pct(ticket.language_confidence) }}</span>
+     <span class="tag">{{ label(ticket.category) }} {{ pct(ticket.category_confidence) }}</span>
+     <span class="tag {{ ticket.urgency }}">{{ ticket.urgency|capitalize }} {{ pct(ticket.urgency_confidence) }}</span>
+     <span class="tag {{ 'urgent' if 'overdue' in sla(ticket) }}">{{ sla(ticket) }}</span></p>
+  {% for m in messages %}<div class="message {{ m.sender }}"><small>{{ "Internal note" if m.sender == "note" else m.sender|capitalize }} · {{ m.author }} · {{ m.created_at }} UTC</small><p>{{ m.body }}</p></div>{% endfor %}
+
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='draft') }}">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}"><button class="plain">Suggest a reply</button>
+  </form>
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='reply') }}">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}">
+    <label>Reply (check and edit before sending){% if source %} <small>Draft from: {{ source }}</small>{% endif %}
+    <textarea name="body" rows="5" maxlength="5000" required>{{ draft or "" }}</textarea></label>
+    <button>Send reply</button>
+  </form>
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='note') }}">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}">
+    <label>Internal note <textarea name="body" rows="2" maxlength="5000" required></textarea></label>
+    <button class="plain">Add note</button>
+  </form>
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='assign') }}" class="inline">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}">
+    <label>Assigned to <select name="assignee">
+      <option value="">Nobody</option>
+      {% for person in staff %}<option value="{{ person.id }}" {{ 'selected' if person.id == ticket.assigned_to }}>{{ person.name }}</option>{% endfor %}
+    </select></label>
+    <button class="plain">Assign</button>
+  </form>
+  {% if ticket.assigned_to != g.user.id %}
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='assign') }}" class="inline">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}">
+    <input type="hidden" name="assignee" value="{{ g.user.id }}">
+    <button class="plain">Assign to me</button>
+  </form>
+  {% endif %}
+  <form method="post" action="{{ url_for('ticket_action', ticket_id=ticket.id, action='update') }}" class="row">
+    <input type="hidden" name="csrf" value="{{ session.csrf }}">
+    <label>Queue <select name="queue">{% for q in queues %}<option value="{{ q.id }}" {{ 'selected' if q.id == ticket.queue_id }}>{{ q.name }}</option>{% endfor %}</select></label>
+    <label>Category <select name="category">{% for o in categories %}<option value="{{ o }}" {{ 'selected' if o == ticket.category }}>{{ label(o) }}</option>{% endfor %}</select></label>
+    <label>Urgency <select name="urgency">{% for o in urgencies %}<option {{ 'selected' if o == ticket.urgency }}>{{ o }}</option>{% endfor %}</select></label>
+    <label>Status <select name="status">{% for o in statuses %}<option {{ 'selected' if o == ticket.status }}>{{ o }}</option>{% endfor %}</select></label>
+    <button>Save changes</button>
+  </form>
+  <h3>History</h3>
+  <ul>{% for h in history %}<li>{{ h.agent }} changed {{ h.field }} from {{ h.old_value }} to {{ h.new_value }} <small>{{ h.created_at }} UTC</small></li>{% else %}<li>No changes yet.</li>{% endfor %}</ul>
+{% endif %}
+</div>
+</div>
+{% endblock %}

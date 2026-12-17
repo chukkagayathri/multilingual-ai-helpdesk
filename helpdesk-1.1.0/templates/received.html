@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Ticket received{% endblock %}
+{% block content %}
+<section class="card narrow center">
+<h1>Ticket received</h1>
+<p class="big">{{ number(ticket_id) }}</p>
+<p>Keep this number. You can check the status of your ticket and add a message at any time on the <a href="{{ url_for('track') }}">ticket page</a>, using this number and your email address.</p>
+</section>
+{% endblock %}

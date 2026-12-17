@@ -1,0 +1,5402 @@
+[
+ {
+  "text": "Hello, I was charged twice for this month. Kindly check this.",
+  "issue": "I was charged twice for this month.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Hi team, I was charged twice for this month. Please help.",
+  "issue": "I was charged twice for this month.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Hello, My invoice shows the wrong amount. Kindly check this.",
+  "issue": "My invoice shows the wrong amount.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Hi team, My invoice shows the wrong amount. Please help.",
+  "issue": "My invoice shows the wrong amount.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Hello, I have not received my refund yet. Kindly check this.",
+  "issue": "I have not received my refund yet.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Hi team, I have not received my refund yet. Please help.",
+  "issue": "I have not received my refund yet.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Hello, Can you send me last month's invoice? Kindly check this.",
+  "issue": "Can you send me last month's invoice?",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Hi team, Can you send me last month's invoice? Please help.",
+  "issue": "Can you send me last month's invoice?",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Hello, Money was deducted but my payment shows as failed. Kindly check this.",
+  "issue": "Money was deducted but my payment shows as failed.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Hi team, Money was deducted but my payment shows as failed. Please help.",
+  "issue": "Money was deducted but my payment shows as failed.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Hello, How do I change my billing address? Kindly check this.",
+  "issue": "How do I change my billing address?",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Hi team, How do I change my billing address? Please help.",
+  "issue": "How do I change my billing address?",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Hello, I was charged after I cancelled my subscription. Kindly check this.",
+  "issue": "I was charged after I cancelled my subscription.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Hi team, I was charged after I cancelled my subscription. Please help.",
+  "issue": "I was charged after I cancelled my subscription.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Hello, The discount code was not applied to my bill. Kindly check this.",
+  "issue": "The discount code was not applied to my bill.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Hi team, The discount code was not applied to my bill. Please help.",
+  "issue": "The discount code was not applied to my bill.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Hello, Please send the GST invoice for last quarter. Kindly check this.",
+  "issue": "Please send the GST invoice for last quarter.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Hi team, Please send the GST invoice for last quarter. Please help.",
+  "issue": "Please send the GST invoice for last quarter.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Hello, My payment has been pending for two days. Kindly check this.",
+  "issue": "My payment has been pending for two days.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Hi team, My payment has been pending for two days. Please help.",
+  "issue": "My payment has been pending for two days.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Hello, I paid the wrong amount by mistake, please adjust it. Kindly check this.",
+  "issue": "I paid the wrong amount by mistake, please adjust it.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Hi team, I paid the wrong amount by mistake, please adjust it. Please help.",
+  "issue": "I paid the wrong amount by mistake, please adjust it.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Hello, I want to change my plan to a cheaper one. Kindly check this.",
+  "issue": "I want to change my plan to a cheaper one.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Hi team, I want to change my plan to a cheaper one. Please help.",
+  "issue": "I want to change my plan to a cheaper one.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Hello, The website is down for our whole office. Kindly check this.",
+  "issue": "The website is down for our whole office.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Hi team, The website is down for our whole office. Please help.",
+  "issue": "The website is down for our whole office.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Hello, The app crashes every time I open it. Kindly check this.",
+  "issue": "The app crashes every time I open it.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Hi team, The app crashes every time I open it. Please help.",
+  "issue": "The app crashes every time I open it.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Hello, File upload is not working. Kindly check this.",
+  "issue": "File upload is not working.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Hi team, File upload is not working. Please help.",
+  "issue": "File upload is not working.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Hello, The dashboard is loading very slowly. Kindly check this.",
+  "issue": "The dashboard is loading very slowly.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Hi team, The dashboard is loading very slowly. Please help.",
+  "issue": "The dashboard is loading very slowly.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Hello, The font on the report page looks too small. Kindly check this.",
+  "issue": "The font on the report page looks too small.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Hi team, The font on the report page looks too small. Please help.",
+  "issue": "The font on the report page looks too small.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Hello, None of our staff can connect to the server. Kindly check this.",
+  "issue": "None of our staff can connect to the server.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Hi team, None of our staff can connect to the server. Please help.",
+  "issue": "None of our staff can connect to the server.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Hello, Emails from your system are not reaching our inbox. Kindly check this.",
+  "issue": "Emails from your system are not reaching our inbox.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Hi team, Emails from your system are not reaching our inbox. Please help.",
+  "issue": "Emails from your system are not reaching our inbox.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Hello, The search box shows an error after I type. Kindly check this.",
+  "issue": "The search box shows an error after I type.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Hi team, The search box shows an error after I type. Please help.",
+  "issue": "The search box shows an error after I type.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Hello, The report download gives a blank file. Kindly check this.",
+  "issue": "The report download gives a blank file.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Hi team, The report download gives a blank file. Please help.",
+  "issue": "The report download gives a blank file.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Hello, Our users see a blank page after the update. Kindly check this.",
+  "issue": "Our users see a blank page after the update.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Hi team, Our users see a blank page after the update. Please help.",
+  "issue": "Our users see a blank page after the update.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Hello, The mobile layout is broken on my phone. Kindly check this.",
+  "issue": "The mobile layout is broken on my phone.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Hi team, The mobile layout is broken on my phone. Please help.",
+  "issue": "The mobile layout is broken on my phone.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Hello, Sync with our other software has stopped working. Kindly check this.",
+  "issue": "Sync with our other software has stopped working.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Hi team, Sync with our other software has stopped working. Please help.",
+  "issue": "Sync with our other software has stopped working.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Hello, My account has been hacked. Kindly check this.",
+  "issue": "My account has been hacked.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Hi team, My account has been hacked. Please help.",
+  "issue": "My account has been hacked.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Hello, Ransomware has locked all our files. Kindly check this.",
+  "issue": "Ransomware has locked all our files.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Hi team, Ransomware has locked all our files. Please help.",
+  "issue": "Ransomware has locked all our files.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Hello, I clicked a phishing link and entered my password. Kindly check this.",
+  "issue": "I clicked a phishing link and entered my password.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Hi team, I clicked a phishing link and entered my password. Please help.",
+  "issue": "I clicked a phishing link and entered my password.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Hello, Someone logged in from an unknown country. Kindly check this.",
+  "issue": "Someone logged in from an unknown country.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Hi team, Someone logged in from an unknown country. Please help.",
+  "issue": "Someone logged in from an unknown country.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Hello, Our customer data appears to have been leaked. Kindly check this.",
+  "issue": "Our customer data appears to have been leaked.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Hi team, Our customer data appears to have been leaked. Please help.",
+  "issue": "Our customer data appears to have been leaked.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Hello, A virus is sending emails from my computer. Kindly check this.",
+  "issue": "A virus is sending emails from my computer.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Hi team, A virus is sending emails from my computer. Please help.",
+  "issue": "A virus is sending emails from my computer.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Hello, I got an alert about a password change that I did not make. Kindly check this.",
+  "issue": "I got an alert about a password change that I did not make.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Hi team, I got an alert about a password change that I did not make. Please help.",
+  "issue": "I got an alert about a password change that I did not make.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Hello, My email was used to send spam to my customers. Kindly check this.",
+  "issue": "My email was used to send spam to my customers.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Hi team, My email was used to send spam to my customers. Please help.",
+  "issue": "My email was used to send spam to my customers.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Hello, A stranger called pretending to be from your company and asked for my OTP. Kindly check this.",
+  "issue": "A stranger called pretending to be from your company and asked for my OTP.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Hi team, A stranger called pretending to be from your company and asked for my OTP. Please help.",
+  "issue": "A stranger called pretending to be from your company and asked for my OTP.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Hello, Our website shows a strange page that we did not create. Kindly check this.",
+  "issue": "Our website shows a strange page that we did not create.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Hi team, Our website shows a strange page that we did not create. Please help.",
+  "issue": "Our website shows a strange page that we did not create.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Hello, I think malware came with a file downloaded from the portal. Kindly check this.",
+  "issue": "I think malware came with a file downloaded from the portal.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Hi team, I think malware came with a file downloaded from the portal. Please help.",
+  "issue": "I think malware came with a file downloaded from the portal.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Hello, Money was transferred from my account to an unknown person. Kindly check this.",
+  "issue": "Money was transferred from my account to an unknown person.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Hi team, Money was transferred from my account to an unknown person. Please help.",
+  "issue": "Money was transferred from my account to an unknown person.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Hello, I cannot log in to my account. Kindly check this.",
+  "issue": "I cannot log in to my account.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Hi team, I cannot log in to my account. Please help.",
+  "issue": "I cannot log in to my account.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Hello, I forgot my password. Kindly check this.",
+  "issue": "I forgot my password.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Hi team, I forgot my password. Please help.",
+  "issue": "I forgot my password.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Hello, I want to change my registered email address. Kindly check this.",
+  "issue": "I want to change my registered email address.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Hi team, I want to change my registered email address. Please help.",
+  "issue": "I want to change my registered email address.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Hello, Please add a new user to our account. Kindly check this.",
+  "issue": "Please add a new user to our account.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Hi team, Please add a new user to our account. Please help.",
+  "issue": "Please add a new user to our account.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Hello, How do I update my profile photo? Kindly check this.",
+  "issue": "How do I update my profile photo?",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Hi team, How do I update my profile photo? Please help.",
+  "issue": "How do I update my profile photo?",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Hello, My account is locked after several attempts. Kindly check this.",
+  "issue": "My account is locked after several attempts.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Hi team, My account is locked after several attempts. Please help.",
+  "issue": "My account is locked after several attempts.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Hello, I did not get the verification code. Kindly check this.",
+  "issue": "I did not get the verification code.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Hi team, I did not get the verification code. Please help.",
+  "issue": "I did not get the verification code.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Hello, Please close my account permanently. Kindly check this.",
+  "issue": "Please close my account permanently.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Hi team, Please close my account permanently. Please help.",
+  "issue": "Please close my account permanently.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Hello, My name is spelled wrong in my profile. Kindly check this.",
+  "issue": "My name is spelled wrong in my profile.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Hi team, My name is spelled wrong in my profile. Please help.",
+  "issue": "My name is spelled wrong in my profile.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Hello, How do I enable two-step login? Kindly check this.",
+  "issue": "How do I enable two-step login?",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Hi team, How do I enable two-step login? Please help.",
+  "issue": "How do I enable two-step login?",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Hello, I cannot see the option to add a new team member. Kindly check this.",
+  "issue": "I cannot see the option to add a new team member.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Hi team, I cannot see the option to add a new team member. Please help.",
+  "issue": "I cannot see the option to add a new team member.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Hello, The link to reset my password has expired. Kindly check this.",
+  "issue": "The link to reset my password has expired.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Hi team, The link to reset my password has expired. Please help.",
+  "issue": "The link to reset my password has expired.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Hello, What are your office hours? Kindly check this.",
+  "issue": "What are your office hours?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Hi team, What are your office hours? Please help.",
+  "issue": "What are your office hours?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Hello, Do you offer training for new staff? Kindly check this.",
+  "issue": "Do you offer training for new staff?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Hi team, Do you offer training for new staff? Please help.",
+  "issue": "Do you offer training for new staff?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Hello, I want to give feedback about your service. Kindly check this.",
+  "issue": "I want to give feedback about your service.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Hi team, I want to give feedback about your service. Please help.",
+  "issue": "I want to give feedback about your service.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Hello, Can I get a quotation for a new project? Kindly check this.",
+  "issue": "Can I get a quotation for a new project?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Hi team, Can I get a quotation for a new project? Please help.",
+  "issue": "Can I get a quotation for a new project?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Hello, Do you have an office in Kolkata? Kindly check this.",
+  "issue": "Do you have an office in Kolkata?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Hi team, Do you have an office in Kolkata? Please help.",
+  "issue": "Do you have an office in Kolkata?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Hello, Thank you for the quick support last week. Kindly check this.",
+  "issue": "Thank you for the quick support last week.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Hi team, Thank you for the quick support last week. Please help.",
+  "issue": "Thank you for the quick support last week.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Hello, Where can I read your privacy policy? Kindly check this.",
+  "issue": "Where can I read your privacy policy?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Hi team, Where can I read your privacy policy? Please help.",
+  "issue": "Where can I read your privacy policy?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Hello, I would like to know if you have an app for iPhone. Kindly check this.",
+  "issue": "I would like to know if you have an app for iPhone.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Hi team, I would like to know if you have an app for iPhone. Please help.",
+  "issue": "I would like to know if you have an app for iPhone.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Hello, Can someone call me to explain your services? Kindly check this.",
+  "issue": "Can someone call me to explain your services?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Hi team, Can someone call me to explain your services? Please help.",
+  "issue": "Can someone call me to explain your services?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Hello, Your team was very helpful, thank you. Kindly check this.",
+  "issue": "Your team was very helpful, thank you.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Hi team, Your team was very helpful, thank you. Please help.",
+  "issue": "Your team was very helpful, thank you.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Hello, Are you hiring interns this year? Kindly check this.",
+  "issue": "Are you hiring interns this year?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Hi team, Are you hiring interns this year? Please help.",
+  "issue": "Are you hiring interns this year?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Hello, Please tell me about discounts for schools. Kindly check this.",
+  "issue": "Please tell me about discounts for schools.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "Hi team, Please tell me about discounts for schools. Please help.",
+  "issue": "Please tell me about discounts for schools.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "नमस्ते, इस महीने मुझसे दो बार पैसे लिए गए हैं। कृपया इसे जाँचें।",
+  "issue": "इस महीने मुझसे दो बार पैसे लिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "सर, इस महीने मुझसे दो बार पैसे लिए गए हैं। कृपया मदद करें।",
+  "issue": "इस महीने मुझसे दो बार पैसे लिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "नमस्ते, मेरे बिल में गलत रकम दिख रही है। कृपया इसे जाँचें।",
+  "issue": "मेरे बिल में गलत रकम दिख रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "सर, मेरे बिल में गलत रकम दिख रही है। कृपया मदद करें।",
+  "issue": "मेरे बिल में गलत रकम दिख रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "नमस्ते, मुझे अभी तक रिफंड नहीं मिला है। कृपया इसे जाँचें।",
+  "issue": "मुझे अभी तक रिफंड नहीं मिला है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "सर, मुझे अभी तक रिफंड नहीं मिला है। कृपया मदद करें।",
+  "issue": "मुझे अभी तक रिफंड नहीं मिला है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "नमस्ते, क्या आप पिछले महीने का बिल भेज सकते हैं? कृपया इसे जाँचें।",
+  "issue": "क्या आप पिछले महीने का बिल भेज सकते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "सर, क्या आप पिछले महीने का बिल भेज सकते हैं? कृपया मदद करें।",
+  "issue": "क्या आप पिछले महीने का बिल भेज सकते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "नमस्ते, पैसे कट गए लेकिन भुगतान असफल दिख रहा है। कृपया इसे जाँचें।",
+  "issue": "पैसे कट गए लेकिन भुगतान असफल दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "सर, पैसे कट गए लेकिन भुगतान असफल दिख रहा है। कृपया मदद करें।",
+  "issue": "पैसे कट गए लेकिन भुगतान असफल दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "नमस्ते, बिल पर लिखा पता कैसे बदलें? कृपया इसे जाँचें।",
+  "issue": "बिल पर लिखा पता कैसे बदलें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "सर, बिल पर लिखा पता कैसे बदलें? कृपया मदद करें।",
+  "issue": "बिल पर लिखा पता कैसे बदलें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "नमस्ते, सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं। कृपया इसे जाँचें।",
+  "issue": "सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "सर, सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं। कृपया मदद करें।",
+  "issue": "सदस्यता रद्द करने के बाद भी मुझसे पैसे लिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "नमस्ते, मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ। कृपया इसे जाँचें।",
+  "issue": "मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "सर, मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ। कृपया मदद करें।",
+  "issue": "मेरे बिल में डिस्काउंट कोड लागू नहीं हुआ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "नमस्ते, कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए। कृपया इसे जाँचें।",
+  "issue": "कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "सर, कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए। कृपया मदद करें।",
+  "issue": "कृपया पिछली तिमाही का जीएसटी इनवॉइस भेजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "नमस्ते, मेरा भुगतान दो दिन से पेंडिंग दिख रहा है। कृपया इसे जाँचें।",
+  "issue": "मेरा भुगतान दो दिन से पेंडिंग दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "सर, मेरा भुगतान दो दिन से पेंडिंग दिख रहा है। कृपया मदद करें।",
+  "issue": "मेरा भुगतान दो दिन से पेंडिंग दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "नमस्ते, गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें। कृपया इसे जाँचें।",
+  "issue": "गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "सर, गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें। कृपया मदद करें।",
+  "issue": "गलती से मैंने गलत रकम जमा कर दी, कृपया समायोजित करें।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "नमस्ते, मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ। कृपया इसे जाँचें।",
+  "issue": "मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "सर, मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ। कृपया मदद करें।",
+  "issue": "मैं अपना प्लान सस्ते प्लान में बदलना चाहता हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "नमस्ते, हमारे पूरे ऑफिस के लिए वेबसाइट बंद है। कृपया इसे जाँचें।",
+  "issue": "हमारे पूरे ऑफिस के लिए वेबसाइट बंद है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "सर, हमारे पूरे ऑफिस के लिए वेबसाइट बंद है। कृपया मदद करें।",
+  "issue": "हमारे पूरे ऑफिस के लिए वेबसाइट बंद है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "नमस्ते, ऐप खोलते ही बंद हो जाता है। कृपया इसे जाँचें।",
+  "issue": "ऐप खोलते ही बंद हो जाता है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "सर, ऐप खोलते ही बंद हो जाता है। कृपया मदद करें।",
+  "issue": "ऐप खोलते ही बंद हो जाता है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "नमस्ते, फाइल अपलोड नहीं हो रही है। कृपया इसे जाँचें।",
+  "issue": "फाइल अपलोड नहीं हो रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "सर, फाइल अपलोड नहीं हो रही है। कृपया मदद करें।",
+  "issue": "फाइल अपलोड नहीं हो रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "नमस्ते, डैशबोर्ड बहुत धीरे खुल रहा है। कृपया इसे जाँचें।",
+  "issue": "डैशबोर्ड बहुत धीरे खुल रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "सर, डैशबोर्ड बहुत धीरे खुल रहा है। कृपया मदद करें।",
+  "issue": "डैशबोर्ड बहुत धीरे खुल रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "नमस्ते, रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं। कृपया इसे जाँचें।",
+  "issue": "रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "सर, रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं। कृपया मदद करें।",
+  "issue": "रिपोर्ट पेज के अक्षर बहुत छोटे दिखते हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "नमस्ते, हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है। कृपया इसे जाँचें।",
+  "issue": "हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "सर, हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है। कृपया मदद करें।",
+  "issue": "हमारा कोई भी कर्मचारी सर्वर से जुड़ नहीं पा रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "नमस्ते, आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे। कृपया इसे जाँचें।",
+  "issue": "आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "सर, आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे। कृपया मदद करें।",
+  "issue": "आपके सिस्टम से भेजे गए ईमेल हमारे इनबॉक्स में नहीं पहुँच रहे।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "नमस्ते, टाइप करते ही सर्च बॉक्स में एरर दिख रहा है। कृपया इसे जाँचें।",
+  "issue": "टाइप करते ही सर्च बॉक्स में एरर दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "सर, टाइप करते ही सर्च बॉक्स में एरर दिख रहा है। कृपया मदद करें।",
+  "issue": "टाइप करते ही सर्च बॉक्स में एरर दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "नमस्ते, रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है। कृपया इसे जाँचें।",
+  "issue": "रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "सर, रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है। कृपया मदद करें।",
+  "issue": "रिपोर्ट डाउनलोड करने पर खाली फाइल मिल रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "नमस्ते, अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है। कृपया इसे जाँचें।",
+  "issue": "अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "सर, अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है। कृपया मदद करें।",
+  "issue": "अपडेट के बाद हमारे यूज़र्स को खाली पेज दिख रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "नमस्ते, मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है। कृपया इसे जाँचें।",
+  "issue": "मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "सर, मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है। कृपया मदद करें।",
+  "issue": "मेरे फोन पर पेज का लेआउट बिगड़ा हुआ दिखता है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "नमस्ते, हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है। कृपया इसे जाँचें।",
+  "issue": "हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "सर, हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है। कृपया मदद करें।",
+  "issue": "हमारे दूसरे सॉफ्टवेयर के साथ सिंक बंद हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "नमस्ते, मेरा अकाउंट हैक हो गया है। कृपया इसे जाँचें।",
+  "issue": "मेरा अकाउंट हैक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "सर, मेरा अकाउंट हैक हो गया है। कृपया मदद करें।",
+  "issue": "मेरा अकाउंट हैक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "नमस्ते, रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं। कृपया इसे जाँचें।",
+  "issue": "रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "सर, रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं। कृपया मदद करें।",
+  "issue": "रैनसमवेयर ने हमारी सारी फाइलें लॉक कर दी हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "नमस्ते, मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया। कृपया इसे जाँचें।",
+  "issue": "मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "सर, मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया। कृपया मदद करें।",
+  "issue": "मैंने फर्जी लिंक खोलकर अपना पासवर्ड डाल दिया।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "नमस्ते, किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है। कृपया इसे जाँचें।",
+  "issue": "किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "सर, किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है। कृपया मदद करें।",
+  "issue": "किसी ने अनजान देश से मेरे अकाउंट में लॉगिन किया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "नमस्ते, लगता है हमारे ग्राहकों का डेटा लीक हो गया है। कृपया इसे जाँचें।",
+  "issue": "लगता है हमारे ग्राहकों का डेटा लीक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "सर, लगता है हमारे ग्राहकों का डेटा लीक हो गया है। कृपया मदद करें।",
+  "issue": "लगता है हमारे ग्राहकों का डेटा लीक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "नमस्ते, एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है। कृपया इसे जाँचें।",
+  "issue": "एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "सर, एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है। कृपया मदद करें।",
+  "issue": "एक वायरस मेरे कंप्यूटर से ईमेल भेज रहा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "नमस्ते, मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला। कृपया इसे जाँचें।",
+  "issue": "मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "सर, मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला। कृपया मदद करें।",
+  "issue": "मेरे पासवर्ड बदलने का अलर्ट आया जो मैंने नहीं बदला।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "नमस्ते, मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है। कृपया इसे जाँचें।",
+  "issue": "मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "सर, मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है। कृपया मदद करें।",
+  "issue": "मेरे ईमेल से मेरे ग्राहकों को स्पैम भेजा गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "नमस्ते, किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा। कृपया इसे जाँचें।",
+  "issue": "किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "सर, किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा। कृपया मदद करें।",
+  "issue": "किसी अजनबी ने आपकी कंपनी का नाम लेकर फोन किया और मेरा OTP माँगा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "नमस्ते, हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया। कृपया इसे जाँचें।",
+  "issue": "हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "सर, हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया। कृपया मदद करें।",
+  "issue": "हमारी वेबसाइट पर एक अजीब पेज दिख रहा है जो हमने नहीं बनाया।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "नमस्ते, मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है। कृपया इसे जाँचें।",
+  "issue": "मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "सर, मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है। कृपया मदद करें।",
+  "issue": "मुझे लगता है पोर्टल से डाउनलोड की गई फाइल के साथ मैलवेयर आ गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "नमस्ते, मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं। कृपया इसे जाँचें।",
+  "issue": "मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "सर, मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं। कृपया मदद करें।",
+  "issue": "मेरे खाते से किसी अनजान व्यक्ति को पैसे भेज दिए गए हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "नमस्ते, मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ। कृपया इसे जाँचें।",
+  "issue": "मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "सर, मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ। कृपया मदद करें।",
+  "issue": "मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "नमस्ते, मैं अपना पासवर्ड भूल गया हूँ। कृपया इसे जाँचें।",
+  "issue": "मैं अपना पासवर्ड भूल गया हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "सर, मैं अपना पासवर्ड भूल गया हूँ। कृपया मदद करें।",
+  "issue": "मैं अपना पासवर्ड भूल गया हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "नमस्ते, मुझे अपना रजिस्टर्ड ईमेल बदलना है। कृपया इसे जाँचें।",
+  "issue": "मुझे अपना रजिस्टर्ड ईमेल बदलना है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "सर, मुझे अपना रजिस्टर्ड ईमेल बदलना है। कृपया मदद करें।",
+  "issue": "मुझे अपना रजिस्टर्ड ईमेल बदलना है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "नमस्ते, हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए। कृपया इसे जाँचें।",
+  "issue": "हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "सर, हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए। कृपया मदद करें।",
+  "issue": "हमारे अकाउंट में एक नया यूज़र जोड़ दीजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "नमस्ते, प्रोफाइल फोटो कैसे बदलें? कृपया इसे जाँचें।",
+  "issue": "प्रोफाइल फोटो कैसे बदलें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "सर, प्रोफाइल फोटो कैसे बदलें? कृपया मदद करें।",
+  "issue": "प्रोफाइल फोटो कैसे बदलें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "नमस्ते, कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है। कृपया इसे जाँचें।",
+  "issue": "कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "सर, कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है। कृपया मदद करें।",
+  "issue": "कई कोशिशों के बाद मेरा अकाउंट लॉक हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "नमस्ते, मुझे वेरिफिकेशन कोड नहीं मिला। कृपया इसे जाँचें।",
+  "issue": "मुझे वेरिफिकेशन कोड नहीं मिला।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "सर, मुझे वेरिफिकेशन कोड नहीं मिला। कृपया मदद करें।",
+  "issue": "मुझे वेरिफिकेशन कोड नहीं मिला।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "नमस्ते, कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए। कृपया इसे जाँचें।",
+  "issue": "कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "सर, कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए। कृपया मदद करें।",
+  "issue": "कृपया मेरा अकाउंट हमेशा के लिए बंद कर दीजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "नमस्ते, मेरी प्रोफाइल में मेरा नाम गलत लिखा है। कृपया इसे जाँचें।",
+  "issue": "मेरी प्रोफाइल में मेरा नाम गलत लिखा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "सर, मेरी प्रोफाइल में मेरा नाम गलत लिखा है। कृपया मदद करें।",
+  "issue": "मेरी प्रोफाइल में मेरा नाम गलत लिखा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "नमस्ते, टू-स्टेप लॉगिन कैसे चालू करें? कृपया इसे जाँचें।",
+  "issue": "टू-स्टेप लॉगिन कैसे चालू करें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "सर, टू-स्टेप लॉगिन कैसे चालू करें? कृपया मदद करें।",
+  "issue": "टू-स्टेप लॉगिन कैसे चालू करें?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "नमस्ते, मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा। कृपया इसे जाँचें।",
+  "issue": "मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "सर, मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा। कृपया मदद करें।",
+  "issue": "मुझे टीम में नया सदस्य जोड़ने का विकल्प नहीं दिख रहा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "नमस्ते, पासवर्ड रीसेट का लिंक एक्सपायर हो गया है। कृपया इसे जाँचें।",
+  "issue": "पासवर्ड रीसेट का लिंक एक्सपायर हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "सर, पासवर्ड रीसेट का लिंक एक्सपायर हो गया है। कृपया मदद करें।",
+  "issue": "पासवर्ड रीसेट का लिंक एक्सपायर हो गया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "नमस्ते, आपका ऑफिस कितने बजे खुलता है? कृपया इसे जाँचें।",
+  "issue": "आपका ऑफिस कितने बजे खुलता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "सर, आपका ऑफिस कितने बजे खुलता है? कृपया मदद करें।",
+  "issue": "आपका ऑफिस कितने बजे खुलता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "नमस्ते, क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं? कृपया इसे जाँचें।",
+  "issue": "क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "सर, क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं? कृपया मदद करें।",
+  "issue": "क्या आप नए कर्मचारियों को ट्रेनिंग देते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "नमस्ते, मुझे आपकी सेवा के बारे में सुझाव देना है। कृपया इसे जाँचें।",
+  "issue": "मुझे आपकी सेवा के बारे में सुझाव देना है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "सर, मुझे आपकी सेवा के बारे में सुझाव देना है। कृपया मदद करें।",
+  "issue": "मुझे आपकी सेवा के बारे में सुझाव देना है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "नमस्ते, क्या नए प्रोजेक्ट का कोटेशन मिल सकता है? कृपया इसे जाँचें।",
+  "issue": "क्या नए प्रोजेक्ट का कोटेशन मिल सकता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "सर, क्या नए प्रोजेक्ट का कोटेशन मिल सकता है? कृपया मदद करें।",
+  "issue": "क्या नए प्रोजेक्ट का कोटेशन मिल सकता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "नमस्ते, क्या कोलकाता में आपका ऑफिस है? कृपया इसे जाँचें।",
+  "issue": "क्या कोलकाता में आपका ऑफिस है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "सर, क्या कोलकाता में आपका ऑफिस है? कृपया मदद करें।",
+  "issue": "क्या कोलकाता में आपका ऑफिस है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "नमस्ते, पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद। कृपया इसे जाँचें।",
+  "issue": "पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "सर, पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद। कृपया मदद करें।",
+  "issue": "पिछले हफ्ते जल्दी मदद करने के लिए धन्यवाद।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "नमस्ते, आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ? कृपया इसे जाँचें।",
+  "issue": "आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "सर, आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ? कृपया मदद करें।",
+  "issue": "आपकी गोपनीयता नीति कहाँ पढ़ सकता हूँ?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "नमस्ते, क्या आपका कोई आईफोन ऐप है? कृपया इसे जाँचें।",
+  "issue": "क्या आपका कोई आईफोन ऐप है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "सर, क्या आपका कोई आईफोन ऐप है? कृपया मदद करें।",
+  "issue": "क्या आपका कोई आईफोन ऐप है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "नमस्ते, क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है? कृपया इसे जाँचें।",
+  "issue": "क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "सर, क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है? कृपया मदद करें।",
+  "issue": "क्या कोई मुझे फोन करके आपकी सेवाएँ समझा सकता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "नमस्ते, आपकी टीम ने बहुत मदद की, धन्यवाद। कृपया इसे जाँचें।",
+  "issue": "आपकी टीम ने बहुत मदद की, धन्यवाद।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "सर, आपकी टीम ने बहुत मदद की, धन्यवाद। कृपया मदद करें।",
+  "issue": "आपकी टीम ने बहुत मदद की, धन्यवाद।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "नमस्ते, क्या आप इस साल इंटर्न रख रहे हैं? कृपया इसे जाँचें।",
+  "issue": "क्या आप इस साल इंटर्न रख रहे हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "सर, क्या आप इस साल इंटर्न रख रहे हैं? कृपया मदद करें।",
+  "issue": "क्या आप इस साल इंटर्न रख रहे हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "नमस्ते, स्कूलों के लिए छूट के बारे में बताइए। कृपया इसे जाँचें।",
+  "issue": "स्कूलों के लिए छूट के बारे में बताइए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "सर, स्कूलों के लिए छूट के बारे में बताइए। कृपया मदद करें।",
+  "issue": "स्कूलों के लिए छूट के बारे में बताइए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "নমস্কার, এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "স্যার, এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "এই মাসে আমার কাছ থেকে দুবার টাকা কাটা হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "নমস্কার, আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "স্যার, আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার বিলে ভুল টাকার অঙ্ক দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "নমস্কার, আমি এখনও রিফান্ড পাইনি। দয়া করে এটা দেখুন।",
+  "issue": "আমি এখনও রিফান্ড পাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "স্যার, আমি এখনও রিফান্ড পাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি এখনও রিফান্ড পাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "নমস্কার, গত মাসের বিলটা পাঠাতে পারবেন? দয়া করে এটা দেখুন।",
+  "issue": "গত মাসের বিলটা পাঠাতে পারবেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "স্যার, গত মাসের বিলটা পাঠাতে পারবেন? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "গত মাসের বিলটা পাঠাতে পারবেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "নমস্কার, টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "স্যার, টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "টাকা কেটে গেছে কিন্তু পেমেন্ট ব্যর্থ দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "নমস্কার, বিলের ঠিকানা কীভাবে বদলাব? দয়া করে এটা দেখুন।",
+  "issue": "বিলের ঠিকানা কীভাবে বদলাব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "স্যার, বিলের ঠিকানা কীভাবে বদলাব? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "বিলের ঠিকানা কীভাবে বদলাব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "নমস্কার, সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "স্যার, সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "সাবস্ক্রিপশন বাতিল করার পরেও আমার কাছ থেকে টাকা কাটা হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "নমস্কার, আমার বিলে ডিসকাউন্ট কোড কাজ করেনি। দয়া করে এটা দেখুন।",
+  "issue": "আমার বিলে ডিসকাউন্ট কোড কাজ করেনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "স্যার, আমার বিলে ডিসকাউন্ট কোড কাজ করেনি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার বিলে ডিসকাউন্ট কোড কাজ করেনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "নমস্কার, গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন। দয়া করে এটা দেখুন।",
+  "issue": "গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "স্যার, গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "গত ত্রৈমাসিকের জিএসটি ইনভয়েসটা পাঠিয়ে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "নমস্কার, আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "স্যার, আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার পেমেন্ট দুদিন ধরে পেন্ডিং দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "নমস্কার, ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন। দয়া করে এটা দেখুন।",
+  "issue": "ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "স্যার, ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "ভুল করে ভুল অঙ্কের টাকা দিয়ে ফেলেছি, সমন্বয় করে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "নমস্কার, আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই। দয়া করে এটা দেখুন।",
+  "issue": "আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "স্যার, আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি আমার প্ল্যান বদলে সস্তা প্ল্যানে যেতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "নমস্কার, আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ। দয়া করে এটা দেখুন।",
+  "issue": "আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "স্যার, আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমাদের পুরো অফিসের জন্য ওয়েবসাইট বন্ধ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "নমস্কার, অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "স্যার, অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "নমস্কার, ফাইল আপলোড হচ্ছে না। দয়া করে এটা দেখুন।",
+  "issue": "ফাইল আপলোড হচ্ছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "স্যার, ফাইল আপলোড হচ্ছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "ফাইল আপলোড হচ্ছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "নমস্কার, ড্যাশবোর্ড খুব ধীরে খুলছে। দয়া করে এটা দেখুন।",
+  "issue": "ড্যাশবোর্ড খুব ধীরে খুলছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "স্যার, ড্যাশবোর্ড খুব ধীরে খুলছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "ড্যাশবোর্ড খুব ধীরে খুলছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "নমস্কার, রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "স্যার, রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "রিপোর্ট পেজের লেখা খুব ছোট দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "নমস্কার, আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না। দয়া করে এটা দেখুন।",
+  "issue": "আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "স্যার, আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমাদের কোনো কর্মী সার্ভারে যুক্ত হতে পারছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "নমস্কার, আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না। দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "স্যার, আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের সিস্টেম থেকে পাঠানো ইমেল আমাদের ইনবক্সে আসছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "নমস্কার, টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "স্যার, টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "টাইপ করলেই সার্চ বক্সে ত্রুটি দেখাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "নমস্কার, রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে। দয়া করে এটা দেখুন।",
+  "issue": "রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "স্যার, রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "রিপোর্ট ডাউনলোড করলে ফাঁকা ফাইল আসছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "নমস্কার, আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে। দয়া করে এটা দেখুন।",
+  "issue": "আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "স্যার, আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপডেটের পর আমাদের ইউজাররা ফাঁকা পেজ দেখছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "নমস্কার, আমার ফোনে পেজের লেআউট ভেঙে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার ফোনে পেজের লেআউট ভেঙে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "স্যার, আমার ফোনে পেজের লেআউট ভেঙে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার ফোনে পেজের লেআউট ভেঙে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "নমস্কার, আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "স্যার, আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমাদের অন্য সফটওয়্যারের সঙ্গে সিঙ্ক বন্ধ হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "নমস্কার, আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "স্যার, আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার অ্যাকাউন্ট হ্যাক হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "নমস্কার, র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "স্যার, র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "র‍্যানসমওয়্যার আমাদের সব ফাইল লক করে দিয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "নমস্কার, আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি। দয়া করে এটা দেখুন।",
+  "issue": "আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "স্যার, আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি ভুয়ো লিঙ্কে ক্লিক করে পাসওয়ার্ড দিয়ে ফেলেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "নমস্কার, কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে। দয়া করে এটা দেখুন।",
+  "issue": "কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "স্যার, কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "কেউ অচেনা দেশ থেকে আমার অ্যাকাউন্টে লগইন করেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "নমস্কার, মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "স্যার, মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "মনে হচ্ছে আমাদের গ্রাহকদের তথ্য ফাঁস হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "নমস্কার, একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে। দয়া করে এটা দেখুন।",
+  "issue": "একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "স্যার, একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "একটা ভাইরাস আমার কম্পিউটার থেকে ইমেল পাঠাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "নমস্কার, আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি। দয়া করে এটা দেখুন।",
+  "issue": "আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "স্যার, আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি পাসওয়ার্ড বদলের একটা অ্যালার্ট পেয়েছি যা আমি করিনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "নমস্কার, আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "স্যার, আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার ইমেল থেকে আমার গ্রাহকদের স্প্যাম পাঠানো হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "নমস্কার, একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "স্যার, একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "একজন অচেনা লোক আপনাদের কোম্পানির নাম করে ফোন করে আমার OTP চেয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "নমস্কার, আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি। দয়া করে এটা দেখুন।",
+  "issue": "আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "স্যার, আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমাদের ওয়েবসাইটে একটা অদ্ভুত পেজ দেখা যাচ্ছে যা আমরা বানাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "নমস্কার, মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে। দয়া করে এটা দেখুন।",
+  "issue": "মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "স্যার, মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "মনে হচ্ছে পোর্টাল থেকে নামানো ফাইলের সঙ্গে ম্যালওয়্যার এসেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "নমস্কার, আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "স্যার, আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার অ্যাকাউন্ট থেকে এক অজানা ব্যক্তিকে টাকা পাঠানো হয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "নমস্কার, আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না। দয়া করে এটা দেখুন।",
+  "issue": "আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "স্যার, আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "নমস্কার, আমি পাসওয়ার্ড ভুলে গেছি। দয়া করে এটা দেখুন।",
+  "issue": "আমি পাসওয়ার্ড ভুলে গেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "স্যার, আমি পাসওয়ার্ড ভুলে গেছি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি পাসওয়ার্ড ভুলে গেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "নমস্কার, আমি রেজিস্টার করা ইমেল বদলাতে চাই। দয়া করে এটা দেখুন।",
+  "issue": "আমি রেজিস্টার করা ইমেল বদলাতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "স্যার, আমি রেজিস্টার করা ইমেল বদলাতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি রেজিস্টার করা ইমেল বদলাতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "নমস্কার, আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন। দয়া করে এটা দেখুন।",
+  "issue": "আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "স্যার, আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমাদের অ্যাকাউন্টে একজন নতুন ইউজার যোগ করুন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "নমস্কার, প্রোফাইলের ছবি কীভাবে বদলাব? দয়া করে এটা দেখুন।",
+  "issue": "প্রোফাইলের ছবি কীভাবে বদলাব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "স্যার, প্রোফাইলের ছবি কীভাবে বদলাব? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "প্রোফাইলের ছবি কীভাবে বদলাব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "নমস্কার, কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "স্যার, কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "কয়েকবার চেষ্টার পর আমার অ্যাকাউন্ট লক হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "নমস্কার, আমি ভেরিফিকেশন কোড পাইনি। দয়া করে এটা দেখুন।",
+  "issue": "আমি ভেরিফিকেশন কোড পাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "স্যার, আমি ভেরিফিকেশন কোড পাইনি। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমি ভেরিফিকেশন কোড পাইনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "নমস্কার, দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন। দয়া করে এটা দেখুন।",
+  "issue": "দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "স্যার, দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "দয়া করে আমার অ্যাকাউন্ট চিরতরে বন্ধ করে দিন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "নমস্কার, আমার প্রোফাইলে আমার নামের বানান ভুল আছে। দয়া করে এটা দেখুন।",
+  "issue": "আমার প্রোফাইলে আমার নামের বানান ভুল আছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "স্যার, আমার প্রোফাইলে আমার নামের বানান ভুল আছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আমার প্রোফাইলে আমার নামের বানান ভুল আছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "নমস্কার, টু-স্টেপ লগইন কীভাবে চালু করব? দয়া করে এটা দেখুন।",
+  "issue": "টু-স্টেপ লগইন কীভাবে চালু করব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "স্যার, টু-স্টেপ লগইন কীভাবে চালু করব? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "টু-স্টেপ লগইন কীভাবে চালু করব?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "নমস্কার, টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না। দয়া করে এটা দেখুন।",
+  "issue": "টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "স্যার, টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "টিমে নতুন সদস্য যোগ করার অপশন আমি দেখতে পাচ্ছি না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "নমস্কার, পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে। দয়া করে এটা দেখুন।",
+  "issue": "পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "স্যার, পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "পাসওয়ার্ড রিসেটের লিঙ্কের মেয়াদ শেষ হয়ে গেছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "নমস্কার, আপনাদের অফিস কখন খোলা থাকে? দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের অফিস কখন খোলা থাকে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "স্যার, আপনাদের অফিস কখন খোলা থাকে? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের অফিস কখন খোলা থাকে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "নমস্কার, আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন? দয়া করে এটা দেখুন।",
+  "issue": "আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "স্যার, আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনারা কি নতুন কর্মীদের প্রশিক্ষণ দেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "নমস্কার, আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই। দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "স্যার, আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের পরিষেবা নিয়ে আমি মতামত দিতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "নমস্কার, নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে? দয়া করে এটা দেখুন।",
+  "issue": "নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "স্যার, নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "নতুন প্রজেক্টের জন্য কোটেশন পাওয়া যাবে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "নমস্কার, কলকাতায় কি আপনাদের অফিস আছে? দয়া করে এটা দেখুন।",
+  "issue": "কলকাতায় কি আপনাদের অফিস আছে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "স্যার, কলকাতায় কি আপনাদের অফিস আছে? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "কলকাতায় কি আপনাদের অফিস আছে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "নমস্কার, গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ। দয়া করে এটা দেখুন।",
+  "issue": "গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "স্যার, গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "গত সপ্তাহে তাড়াতাড়ি সাহায্য করার জন্য ধন্যবাদ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "নমস্কার, আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি? দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "স্যার, আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের গোপনীয়তা নীতি কোথায় পড়তে পারি?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "নমস্কার, আপনাদের কি আইফোনের অ্যাপ আছে? দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের কি আইফোনের অ্যাপ আছে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "স্যার, আপনাদের কি আইফোনের অ্যাপ আছে? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের কি আইফোনের অ্যাপ আছে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "নমস্কার, কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন? দয়া করে এটা দেখুন।",
+  "issue": "কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "স্যার, কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "কেউ কি আমাকে ফোন করে আপনাদের পরিষেবা বুঝিয়ে দিতে পারবেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "নমস্কার, আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ। দয়া করে এটা দেখুন।",
+  "issue": "আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "স্যার, আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনাদের টিম খুব সাহায্য করেছে, ধন্যবাদ।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "নমস্কার, আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন? দয়া করে এটা দেখুন।",
+  "issue": "আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "স্যার, আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন? অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "আপনারা কি এ বছর ইন্টার্ন নিচ্ছেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "নমস্কার, স্কুলের জন্য ছাড়ের কথা জানান। দয়া করে এটা দেখুন।",
+  "issue": "স্কুলের জন্য ছাড়ের কথা জানান।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "স্যার, স্কুলের জন্য ছাড়ের কথা জানান। অনুগ্রহ করে সাহায্য করুন।",
+  "issue": "স্কুলের জন্য ছাড়ের কথা জানান।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "Namaste, Is mahine mere paise do baar kat gaye hain. Jaldi check kijiye.",
+  "issue": "Is mahine mere paise do baar kat gaye hain.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Sir, Is mahine mere paise do baar kat gaye hain. Please madad karo.",
+  "issue": "Is mahine mere paise do baar kat gaye hain.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Namaste, Mere bill mein galat amount dikh raha hai. Jaldi check kijiye.",
+  "issue": "Mere bill mein galat amount dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Sir, Mere bill mein galat amount dikh raha hai. Please madad karo.",
+  "issue": "Mere bill mein galat amount dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Namaste, Mujhe abhi tak refund nahi mila hai. Jaldi check kijiye.",
+  "issue": "Mujhe abhi tak refund nahi mila hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Sir, Mujhe abhi tak refund nahi mila hai. Please madad karo.",
+  "issue": "Mujhe abhi tak refund nahi mila hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Namaste, Kya aap pichhle mahine ka invoice bhej sakte hain? Jaldi check kijiye.",
+  "issue": "Kya aap pichhle mahine ka invoice bhej sakte hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Sir, Kya aap pichhle mahine ka invoice bhej sakte hain? Please madad karo.",
+  "issue": "Kya aap pichhle mahine ka invoice bhej sakte hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Namaste, Paise kat gaye lekin payment failed dikha raha hai. Jaldi check kijiye.",
+  "issue": "Paise kat gaye lekin payment failed dikha raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Sir, Paise kat gaye lekin payment failed dikha raha hai. Please madad karo.",
+  "issue": "Paise kat gaye lekin payment failed dikha raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Namaste, Billing address kaise badalna hai? Jaldi check kijiye.",
+  "issue": "Billing address kaise badalna hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Sir, Billing address kaise badalna hai? Please madad karo.",
+  "issue": "Billing address kaise badalna hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Namaste, Subscription cancel karne ke baad bhi mujhse paisa kata hai. Jaldi check kijiye.",
+  "issue": "Subscription cancel karne ke baad bhi mujhse paisa kata hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Sir, Subscription cancel karne ke baad bhi mujhse paisa kata hai. Please madad karo.",
+  "issue": "Subscription cancel karne ke baad bhi mujhse paisa kata hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Namaste, Mere bill mein discount code apply nahi hua. Jaldi check kijiye.",
+  "issue": "Mere bill mein discount code apply nahi hua.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Sir, Mere bill mein discount code apply nahi hua. Please madad karo.",
+  "issue": "Mere bill mein discount code apply nahi hua.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Namaste, Pichhli quarter ka GST invoice bhej dijiye. Jaldi check kijiye.",
+  "issue": "Pichhli quarter ka GST invoice bhej dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Sir, Pichhli quarter ka GST invoice bhej dijiye. Please madad karo.",
+  "issue": "Pichhli quarter ka GST invoice bhej dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Namaste, Mera payment do din se pending dikh raha hai. Jaldi check kijiye.",
+  "issue": "Mera payment do din se pending dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Sir, Mera payment do din se pending dikh raha hai. Please madad karo.",
+  "issue": "Mera payment do din se pending dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Namaste, Galti se maine galat amount jama kar diya, adjust kar dijiye. Jaldi check kijiye.",
+  "issue": "Galti se maine galat amount jama kar diya, adjust kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Sir, Galti se maine galat amount jama kar diya, adjust kar dijiye. Please madad karo.",
+  "issue": "Galti se maine galat amount jama kar diya, adjust kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Namaste, Main apna plan sasta plan mein badalna chahta hoon. Jaldi check kijiye.",
+  "issue": "Main apna plan sasta plan mein badalna chahta hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Sir, Main apna plan sasta plan mein badalna chahta hoon. Please madad karo.",
+  "issue": "Main apna plan sasta plan mein badalna chahta hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Namaste, Hamare poore office ke liye website band hai. Jaldi check kijiye.",
+  "issue": "Hamare poore office ke liye website band hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Sir, Hamare poore office ke liye website band hai. Please madad karo.",
+  "issue": "Hamare poore office ke liye website band hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Namaste, App kholte hi crash ho jata hai. Jaldi check kijiye.",
+  "issue": "App kholte hi crash ho jata hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Sir, App kholte hi crash ho jata hai. Please madad karo.",
+  "issue": "App kholte hi crash ho jata hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Namaste, File upload nahi ho rahi hai. Jaldi check kijiye.",
+  "issue": "File upload nahi ho rahi hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Sir, File upload nahi ho rahi hai. Please madad karo.",
+  "issue": "File upload nahi ho rahi hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Namaste, Dashboard bahut dheere khul raha hai. Jaldi check kijiye.",
+  "issue": "Dashboard bahut dheere khul raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Sir, Dashboard bahut dheere khul raha hai. Please madad karo.",
+  "issue": "Dashboard bahut dheere khul raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Namaste, Report page ka font bahut chhota dikhta hai. Jaldi check kijiye.",
+  "issue": "Report page ka font bahut chhota dikhta hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Sir, Report page ka font bahut chhota dikhta hai. Please madad karo.",
+  "issue": "Report page ka font bahut chhota dikhta hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Namaste, Hamara koi bhi staff server se connect nahi kar pa raha. Jaldi check kijiye.",
+  "issue": "Hamara koi bhi staff server se connect nahi kar pa raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Sir, Hamara koi bhi staff server se connect nahi kar pa raha. Please madad karo.",
+  "issue": "Hamara koi bhi staff server se connect nahi kar pa raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Namaste, Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe. Jaldi check kijiye.",
+  "issue": "Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Sir, Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe. Please madad karo.",
+  "issue": "Aapke system se bheje gaye emails hamare inbox mein nahi aa rahe.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Namaste, Type karte hi search box mein error dikh raha hai. Jaldi check kijiye.",
+  "issue": "Type karte hi search box mein error dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Sir, Type karte hi search box mein error dikh raha hai. Please madad karo.",
+  "issue": "Type karte hi search box mein error dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Namaste, Report download karne par khali file mil rahi hai. Jaldi check kijiye.",
+  "issue": "Report download karne par khali file mil rahi hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Sir, Report download karne par khali file mil rahi hai. Please madad karo.",
+  "issue": "Report download karne par khali file mil rahi hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Namaste, Update ke baad hamare users ko khali page dikh raha hai. Jaldi check kijiye.",
+  "issue": "Update ke baad hamare users ko khali page dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Sir, Update ke baad hamare users ko khali page dikh raha hai. Please madad karo.",
+  "issue": "Update ke baad hamare users ko khali page dikh raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Namaste, Mere phone par page ka layout bigda hua dikhta hai. Jaldi check kijiye.",
+  "issue": "Mere phone par page ka layout bigda hua dikhta hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Sir, Mere phone par page ka layout bigda hua dikhta hai. Please madad karo.",
+  "issue": "Mere phone par page ka layout bigda hua dikhta hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Namaste, Hamare dusre software ke saath sync band ho gaya hai. Jaldi check kijiye.",
+  "issue": "Hamare dusre software ke saath sync band ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Sir, Hamare dusre software ke saath sync band ho gaya hai. Please madad karo.",
+  "issue": "Hamare dusre software ke saath sync band ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Namaste, Mera account hack ho gaya hai. Jaldi check kijiye.",
+  "issue": "Mera account hack ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Sir, Mera account hack ho gaya hai. Please madad karo.",
+  "issue": "Mera account hack ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Namaste, Ransomware ne hamari saari files lock kar di hain. Jaldi check kijiye.",
+  "issue": "Ransomware ne hamari saari files lock kar di hain.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Sir, Ransomware ne hamari saari files lock kar di hain. Please madad karo.",
+  "issue": "Ransomware ne hamari saari files lock kar di hain.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Namaste, Maine phishing link khol kar apna password daal diya. Jaldi check kijiye.",
+  "issue": "Maine phishing link khol kar apna password daal diya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Sir, Maine phishing link khol kar apna password daal diya. Please madad karo.",
+  "issue": "Maine phishing link khol kar apna password daal diya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Namaste, Kisi ne anjaan desh se mere account mein login kiya hai. Jaldi check kijiye.",
+  "issue": "Kisi ne anjaan desh se mere account mein login kiya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Sir, Kisi ne anjaan desh se mere account mein login kiya hai. Please madad karo.",
+  "issue": "Kisi ne anjaan desh se mere account mein login kiya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Namaste, Lagta hai hamare customers ka data leak ho gaya hai. Jaldi check kijiye.",
+  "issue": "Lagta hai hamare customers ka data leak ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Sir, Lagta hai hamare customers ka data leak ho gaya hai. Please madad karo.",
+  "issue": "Lagta hai hamare customers ka data leak ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Namaste, Ek virus mere computer se email bhej raha hai. Jaldi check kijiye.",
+  "issue": "Ek virus mere computer se email bhej raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Sir, Ek virus mere computer se email bhej raha hai. Please madad karo.",
+  "issue": "Ek virus mere computer se email bhej raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Namaste, Mujhe password change ka alert aaya jo maine nahi kiya. Jaldi check kijiye.",
+  "issue": "Mujhe password change ka alert aaya jo maine nahi kiya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Sir, Mujhe password change ka alert aaya jo maine nahi kiya. Please madad karo.",
+  "issue": "Mujhe password change ka alert aaya jo maine nahi kiya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Namaste, Mere email se mere customers ko spam bheja gaya hai. Jaldi check kijiye.",
+  "issue": "Mere email se mere customers ko spam bheja gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Sir, Mere email se mere customers ko spam bheja gaya hai. Please madad karo.",
+  "issue": "Mere email se mere customers ko spam bheja gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Namaste, Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga. Jaldi check kijiye.",
+  "issue": "Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Sir, Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga. Please madad karo.",
+  "issue": "Kisi anjaan ne aapki company ka naam leke phone kiya aur mera OTP manga.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Namaste, Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya. Jaldi check kijiye.",
+  "issue": "Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Sir, Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya. Please madad karo.",
+  "issue": "Hamari website par ek ajeeb page dikh raha hai jo humne nahi banaya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Namaste, Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai. Jaldi check kijiye.",
+  "issue": "Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Sir, Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai. Please madad karo.",
+  "issue": "Mujhe lagta hai portal se download ki gayi file ke saath malware aa gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Namaste, Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai. Jaldi check kijiye.",
+  "issue": "Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Sir, Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai. Please madad karo.",
+  "issue": "Mere account se kisi anjaan vyakti ko paisa bhej diya gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Namaste, Main apne account mein login nahi kar pa raha hoon. Jaldi check kijiye.",
+  "issue": "Main apne account mein login nahi kar pa raha hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Sir, Main apne account mein login nahi kar pa raha hoon. Please madad karo.",
+  "issue": "Main apne account mein login nahi kar pa raha hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Namaste, Main apna password bhool gaya hoon. Jaldi check kijiye.",
+  "issue": "Main apna password bhool gaya hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Sir, Main apna password bhool gaya hoon. Please madad karo.",
+  "issue": "Main apna password bhool gaya hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Namaste, Mujhe apna registered email badalna hai. Jaldi check kijiye.",
+  "issue": "Mujhe apna registered email badalna hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Sir, Mujhe apna registered email badalna hai. Please madad karo.",
+  "issue": "Mujhe apna registered email badalna hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Namaste, Hamare account mein ek naya user add kar dijiye. Jaldi check kijiye.",
+  "issue": "Hamare account mein ek naya user add kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Sir, Hamare account mein ek naya user add kar dijiye. Please madad karo.",
+  "issue": "Hamare account mein ek naya user add kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Namaste, Profile photo kaise change karein? Jaldi check kijiye.",
+  "issue": "Profile photo kaise change karein?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Sir, Profile photo kaise change karein? Please madad karo.",
+  "issue": "Profile photo kaise change karein?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Namaste, Kai baar try karne ke baad mera account lock ho gaya hai. Jaldi check kijiye.",
+  "issue": "Kai baar try karne ke baad mera account lock ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Sir, Kai baar try karne ke baad mera account lock ho gaya hai. Please madad karo.",
+  "issue": "Kai baar try karne ke baad mera account lock ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Namaste, Mujhe verification code nahi mila. Jaldi check kijiye.",
+  "issue": "Mujhe verification code nahi mila.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Sir, Mujhe verification code nahi mila. Please madad karo.",
+  "issue": "Mujhe verification code nahi mila.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Namaste, Kripya mera account hamesha ke liye band kar dijiye. Jaldi check kijiye.",
+  "issue": "Kripya mera account hamesha ke liye band kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Sir, Kripya mera account hamesha ke liye band kar dijiye. Please madad karo.",
+  "issue": "Kripya mera account hamesha ke liye band kar dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Namaste, Meri profile mein mera naam galat likha hai. Jaldi check kijiye.",
+  "issue": "Meri profile mein mera naam galat likha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Sir, Meri profile mein mera naam galat likha hai. Please madad karo.",
+  "issue": "Meri profile mein mera naam galat likha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Namaste, Two-step login kaise chalu karein? Jaldi check kijiye.",
+  "issue": "Two-step login kaise chalu karein?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Sir, Two-step login kaise chalu karein? Please madad karo.",
+  "issue": "Two-step login kaise chalu karein?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Namaste, Mujhe team mein naya member jodne ka option nahi dikh raha. Jaldi check kijiye.",
+  "issue": "Mujhe team mein naya member jodne ka option nahi dikh raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Sir, Mujhe team mein naya member jodne ka option nahi dikh raha. Please madad karo.",
+  "issue": "Mujhe team mein naya member jodne ka option nahi dikh raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Namaste, Password reset ka link expire ho gaya hai. Jaldi check kijiye.",
+  "issue": "Password reset ka link expire ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Sir, Password reset ka link expire ho gaya hai. Please madad karo.",
+  "issue": "Password reset ka link expire ho gaya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Namaste, Aapka office kitne baje khulta hai? Jaldi check kijiye.",
+  "issue": "Aapka office kitne baje khulta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Sir, Aapka office kitne baje khulta hai? Please madad karo.",
+  "issue": "Aapka office kitne baje khulta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Namaste, Kya aap naye staff ko training dete hain? Jaldi check kijiye.",
+  "issue": "Kya aap naye staff ko training dete hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Sir, Kya aap naye staff ko training dete hain? Please madad karo.",
+  "issue": "Kya aap naye staff ko training dete hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Namaste, Mujhe aapki service ke baare mein feedback dena hai. Jaldi check kijiye.",
+  "issue": "Mujhe aapki service ke baare mein feedback dena hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Sir, Mujhe aapki service ke baare mein feedback dena hai. Please madad karo.",
+  "issue": "Mujhe aapki service ke baare mein feedback dena hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Namaste, Kya naye project ka quotation mil sakta hai? Jaldi check kijiye.",
+  "issue": "Kya naye project ka quotation mil sakta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Sir, Kya naye project ka quotation mil sakta hai? Please madad karo.",
+  "issue": "Kya naye project ka quotation mil sakta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Namaste, Kya Kolkata mein aapka office hai? Jaldi check kijiye.",
+  "issue": "Kya Kolkata mein aapka office hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Sir, Kya Kolkata mein aapka office hai? Please madad karo.",
+  "issue": "Kya Kolkata mein aapka office hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Namaste, Pichhle hafte jaldi help karne ke liye dhanyavaad. Jaldi check kijiye.",
+  "issue": "Pichhle hafte jaldi help karne ke liye dhanyavaad.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Sir, Pichhle hafte jaldi help karne ke liye dhanyavaad. Please madad karo.",
+  "issue": "Pichhle hafte jaldi help karne ke liye dhanyavaad.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Namaste, Aapki privacy policy kahan padh sakta hoon? Jaldi check kijiye.",
+  "issue": "Aapki privacy policy kahan padh sakta hoon?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Sir, Aapki privacy policy kahan padh sakta hoon? Please madad karo.",
+  "issue": "Aapki privacy policy kahan padh sakta hoon?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Namaste, Kya aapka koi iPhone app hai? Jaldi check kijiye.",
+  "issue": "Kya aapka koi iPhone app hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Sir, Kya aapka koi iPhone app hai? Please madad karo.",
+  "issue": "Kya aapka koi iPhone app hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Namaste, Kya koi mujhe phone karke aapki services samjha sakta hai? Jaldi check kijiye.",
+  "issue": "Kya koi mujhe phone karke aapki services samjha sakta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Sir, Kya koi mujhe phone karke aapki services samjha sakta hai? Please madad karo.",
+  "issue": "Kya koi mujhe phone karke aapki services samjha sakta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Namaste, Aapki team ne bahut madad ki, dhanyavaad. Jaldi check kijiye.",
+  "issue": "Aapki team ne bahut madad ki, dhanyavaad.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Sir, Aapki team ne bahut madad ki, dhanyavaad. Please madad karo.",
+  "issue": "Aapki team ne bahut madad ki, dhanyavaad.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Namaste, Kya aap is saal interns rakh rahe hain? Jaldi check kijiye.",
+  "issue": "Kya aap is saal interns rakh rahe hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Sir, Kya aap is saal interns rakh rahe hain? Please madad karo.",
+  "issue": "Kya aap is saal interns rakh rahe hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Namaste, Schools ke liye discount ke baare mein bataiye. Jaldi check kijiye.",
+  "issue": "Schools ke liye discount ke baare mein bataiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "Sir, Schools ke liye discount ke baare mein bataiye. Please madad karo.",
+  "issue": "Schools ke liye discount ke baare mein bataiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "Nomoskar, Ei mase amar theke dubar taka kata hoyeche. Ektu dekhben.",
+  "issue": "Ei mase amar theke dubar taka kata hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Dada, Ei mase amar theke dubar taka kata hoyeche. Please sahajjo korun.",
+  "issue": "Ei mase amar theke dubar taka kata hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-0"
+ },
+ {
+  "text": "Nomoskar, Amar bill e bhul amount dekhacche. Ektu dekhben.",
+  "issue": "Amar bill e bhul amount dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Dada, Amar bill e bhul amount dekhacche. Please sahajjo korun.",
+  "issue": "Amar bill e bhul amount dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-1"
+ },
+ {
+  "text": "Nomoskar, Ami ekhono refund paini. Ektu dekhben.",
+  "issue": "Ami ekhono refund paini.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Dada, Ami ekhono refund paini. Please sahajjo korun.",
+  "issue": "Ami ekhono refund paini.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-2"
+ },
+ {
+  "text": "Nomoskar, Goto maser invoice ta pathate parben? Ektu dekhben.",
+  "issue": "Goto maser invoice ta pathate parben?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Dada, Goto maser invoice ta pathate parben? Please sahajjo korun.",
+  "issue": "Goto maser invoice ta pathate parben?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-3"
+ },
+ {
+  "text": "Nomoskar, Taka kete geche kintu payment failed dekhacche. Ektu dekhben.",
+  "issue": "Taka kete geche kintu payment failed dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Dada, Taka kete geche kintu payment failed dekhacche. Please sahajjo korun.",
+  "issue": "Taka kete geche kintu payment failed dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-4"
+ },
+ {
+  "text": "Nomoskar, Billing address kibhabe bodlabo? Ektu dekhben.",
+  "issue": "Billing address kibhabe bodlabo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Dada, Billing address kibhabe bodlabo? Please sahajjo korun.",
+  "issue": "Billing address kibhabe bodlabo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-5"
+ },
+ {
+  "text": "Nomoskar, Subscription cancel korar pore o amar theke taka kete neoa hoyeche. Ektu dekhben.",
+  "issue": "Subscription cancel korar pore o amar theke taka kete neoa hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Dada, Subscription cancel korar pore o amar theke taka kete neoa hoyeche. Please sahajjo korun.",
+  "issue": "Subscription cancel korar pore o amar theke taka kete neoa hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high",
+  "group": "billing-6"
+ },
+ {
+  "text": "Nomoskar, Amar bill e discount code kaj kore ni. Ektu dekhben.",
+  "issue": "Amar bill e discount code kaj kore ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Dada, Amar bill e discount code kaj kore ni. Please sahajjo korun.",
+  "issue": "Amar bill e discount code kaj kore ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-7"
+ },
+ {
+  "text": "Nomoskar, Gelo quarter er GST invoice ta pathiye din. Ektu dekhben.",
+  "issue": "Gelo quarter er GST invoice ta pathiye din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Dada, Gelo quarter er GST invoice ta pathiye din. Please sahajjo korun.",
+  "issue": "Gelo quarter er GST invoice ta pathiye din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-8"
+ },
+ {
+  "text": "Nomoskar, Amar payment dui din dhore pending dekhacche. Ektu dekhben.",
+  "issue": "Amar payment dui din dhore pending dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Dada, Amar payment dui din dhore pending dekhacche. Please sahajjo korun.",
+  "issue": "Amar payment dui din dhore pending dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-9"
+ },
+ {
+  "text": "Nomoskar, Bhul kore bhul amount er taka diye felechi, adjust kore din. Ektu dekhben.",
+  "issue": "Bhul kore bhul amount er taka diye felechi, adjust kore din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Dada, Bhul kore bhul amount er taka diye felechi, adjust kore din. Please sahajjo korun.",
+  "issue": "Bhul kore bhul amount er taka diye felechi, adjust kore din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal",
+  "group": "billing-10"
+ },
+ {
+  "text": "Nomoskar, Ami amar plan bodle shosta plan e jete chai. Ektu dekhben.",
+  "issue": "Ami amar plan bodle shosta plan e jete chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Dada, Ami amar plan bodle shosta plan e jete chai. Please sahajjo korun.",
+  "issue": "Ami amar plan bodle shosta plan e jete chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low",
+  "group": "billing-11"
+ },
+ {
+  "text": "Nomoskar, Amader puro office er jonno website bondho. Ektu dekhben.",
+  "issue": "Amader puro office er jonno website bondho.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Dada, Amader puro office er jonno website bondho. Please sahajjo korun.",
+  "issue": "Amader puro office er jonno website bondho.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-0"
+ },
+ {
+  "text": "Nomoskar, App khullei crash korche. Ektu dekhben.",
+  "issue": "App khullei crash korche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Dada, App khullei crash korche. Please sahajjo korun.",
+  "issue": "App khullei crash korche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-1"
+ },
+ {
+  "text": "Nomoskar, File upload hocche na. Ektu dekhben.",
+  "issue": "File upload hocche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Dada, File upload hocche na. Please sahajjo korun.",
+  "issue": "File upload hocche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-2"
+ },
+ {
+  "text": "Nomoskar, Dashboard khub dhire khulche. Ektu dekhben.",
+  "issue": "Dashboard khub dhire khulche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Dada, Dashboard khub dhire khulche. Please sahajjo korun.",
+  "issue": "Dashboard khub dhire khulche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-3"
+ },
+ {
+  "text": "Nomoskar, Report page er lekha khub choto dekhacche. Ektu dekhben.",
+  "issue": "Report page er lekha khub choto dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Dada, Report page er lekha khub choto dekhacche. Please sahajjo korun.",
+  "issue": "Report page er lekha khub choto dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-4"
+ },
+ {
+  "text": "Nomoskar, Amader kono staff server e connect korte parche na. Ektu dekhben.",
+  "issue": "Amader kono staff server e connect korte parche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Dada, Amader kono staff server e connect korte parche na. Please sahajjo korun.",
+  "issue": "Amader kono staff server e connect korte parche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-5"
+ },
+ {
+  "text": "Nomoskar, Apnader system theke pathano email amader inbox e ashche na. Ektu dekhben.",
+  "issue": "Apnader system theke pathano email amader inbox e ashche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Dada, Apnader system theke pathano email amader inbox e ashche na. Please sahajjo korun.",
+  "issue": "Apnader system theke pathano email amader inbox e ashche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-6"
+ },
+ {
+  "text": "Nomoskar, Type korlei search box e error dekhacche. Ektu dekhben.",
+  "issue": "Type korlei search box e error dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Dada, Type korlei search box e error dekhacche. Please sahajjo korun.",
+  "issue": "Type korlei search box e error dekhacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-7"
+ },
+ {
+  "text": "Nomoskar, Report download korle faka file ashche. Ektu dekhben.",
+  "issue": "Report download korle faka file ashche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Dada, Report download korle faka file ashche. Please sahajjo korun.",
+  "issue": "Report download korle faka file ashche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal",
+  "group": "technical-8"
+ },
+ {
+  "text": "Nomoskar, Update er pore amader user ra faka page dekhche. Ektu dekhben.",
+  "issue": "Update er pore amader user ra faka page dekhche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Dada, Update er pore amader user ra faka page dekhche. Please sahajjo korun.",
+  "issue": "Update er pore amader user ra faka page dekhche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-9"
+ },
+ {
+  "text": "Nomoskar, Amar phone e page er layout bhenge geche. Ektu dekhben.",
+  "issue": "Amar phone e page er layout bhenge geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Dada, Amar phone e page er layout bhenge geche. Please sahajjo korun.",
+  "issue": "Amar phone e page er layout bhenge geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "low",
+  "group": "technical-10"
+ },
+ {
+  "text": "Nomoskar, Amader onno software er sathe sync bondho hoye geche. Ektu dekhben.",
+  "issue": "Amader onno software er sathe sync bondho hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Dada, Amader onno software er sathe sync bondho hoye geche. Please sahajjo korun.",
+  "issue": "Amader onno software er sathe sync bondho hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high",
+  "group": "technical-11"
+ },
+ {
+  "text": "Nomoskar, Amar account hack hoye geche. Ektu dekhben.",
+  "issue": "Amar account hack hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Dada, Amar account hack hoye geche. Please sahajjo korun.",
+  "issue": "Amar account hack hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-0"
+ },
+ {
+  "text": "Nomoskar, Ransomware amader sob file lock kore diyeche. Ektu dekhben.",
+  "issue": "Ransomware amader sob file lock kore diyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Dada, Ransomware amader sob file lock kore diyeche. Please sahajjo korun.",
+  "issue": "Ransomware amader sob file lock kore diyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-1"
+ },
+ {
+  "text": "Nomoskar, Ami phishing link e click kore password diye felechi. Ektu dekhben.",
+  "issue": "Ami phishing link e click kore password diye felechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Dada, Ami phishing link e click kore password diye felechi. Please sahajjo korun.",
+  "issue": "Ami phishing link e click kore password diye felechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-2"
+ },
+ {
+  "text": "Nomoskar, Keu ochena desh theke amar account e login koreche. Ektu dekhben.",
+  "issue": "Keu ochena desh theke amar account e login koreche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Dada, Keu ochena desh theke amar account e login koreche. Please sahajjo korun.",
+  "issue": "Keu ochena desh theke amar account e login koreche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-3"
+ },
+ {
+  "text": "Nomoskar, Mone hocche amader customer der data leak hoye geche. Ektu dekhben.",
+  "issue": "Mone hocche amader customer der data leak hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Dada, Mone hocche amader customer der data leak hoye geche. Please sahajjo korun.",
+  "issue": "Mone hocche amader customer der data leak hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-4"
+ },
+ {
+  "text": "Nomoskar, Ekta virus amar computer theke email pathacche. Ektu dekhben.",
+  "issue": "Ekta virus amar computer theke email pathacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Dada, Ekta virus amar computer theke email pathacche. Please sahajjo korun.",
+  "issue": "Ekta virus amar computer theke email pathacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-5"
+ },
+ {
+  "text": "Nomoskar, Ami password bodoler ekta alert peyechi ja ami kori ni. Ektu dekhben.",
+  "issue": "Ami password bodoler ekta alert peyechi ja ami kori ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Dada, Ami password bodoler ekta alert peyechi ja ami kori ni. Please sahajjo korun.",
+  "issue": "Ami password bodoler ekta alert peyechi ja ami kori ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-6"
+ },
+ {
+  "text": "Nomoskar, Amar email theke amar customer der spam pathano hoyeche. Ektu dekhben.",
+  "issue": "Amar email theke amar customer der spam pathano hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Dada, Amar email theke amar customer der spam pathano hoyeche. Please sahajjo korun.",
+  "issue": "Amar email theke amar customer der spam pathano hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-7"
+ },
+ {
+  "text": "Nomoskar, Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche. Ektu dekhben.",
+  "issue": "Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Dada, Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche. Please sahajjo korun.",
+  "issue": "Ekjon ochena lok apnader company r naam kore phone kore amar OTP chaiyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-8"
+ },
+ {
+  "text": "Nomoskar, Amader website e ekta ojut page dekha jacche ja amra banai ni. Ektu dekhben.",
+  "issue": "Amader website e ekta ojut page dekha jacche ja amra banai ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Dada, Amader website e ekta ojut page dekha jacche ja amra banai ni. Please sahajjo korun.",
+  "issue": "Amader website e ekta ojut page dekha jacche ja amra banai ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-9"
+ },
+ {
+  "text": "Nomoskar, Mone hocche portal theke nama file er sathe malware esheche. Ektu dekhben.",
+  "issue": "Mone hocche portal theke nama file er sathe malware esheche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Dada, Mone hocche portal theke nama file er sathe malware esheche. Please sahajjo korun.",
+  "issue": "Mone hocche portal theke nama file er sathe malware esheche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-10"
+ },
+ {
+  "text": "Nomoskar, Amar account theke ek ajana byaktir kache taka pathano hoyeche. Ektu dekhben.",
+  "issue": "Amar account theke ek ajana byaktir kache taka pathano hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Dada, Amar account theke ek ajana byaktir kache taka pathano hoyeche. Please sahajjo korun.",
+  "issue": "Amar account theke ek ajana byaktir kache taka pathano hoyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent",
+  "group": "security-11"
+ },
+ {
+  "text": "Nomoskar, Ami amar account e login korte parchi na. Ektu dekhben.",
+  "issue": "Ami amar account e login korte parchi na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Dada, Ami amar account e login korte parchi na. Please sahajjo korun.",
+  "issue": "Ami amar account e login korte parchi na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-0"
+ },
+ {
+  "text": "Nomoskar, Ami password bhule gechi. Ektu dekhben.",
+  "issue": "Ami password bhule gechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Dada, Ami password bhule gechi. Please sahajjo korun.",
+  "issue": "Ami password bhule gechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-1"
+ },
+ {
+  "text": "Nomoskar, Ami registered email bodlate chai. Ektu dekhben.",
+  "issue": "Ami registered email bodlate chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Dada, Ami registered email bodlate chai. Please sahajjo korun.",
+  "issue": "Ami registered email bodlate chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-2"
+ },
+ {
+  "text": "Nomoskar, Amader account e ekjon notun user add korun. Ektu dekhben.",
+  "issue": "Amader account e ekjon notun user add korun.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Dada, Amader account e ekjon notun user add korun. Please sahajjo korun.",
+  "issue": "Amader account e ekjon notun user add korun.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-3"
+ },
+ {
+  "text": "Nomoskar, Profile er chobi kibhabe change korbo? Ektu dekhben.",
+  "issue": "Profile er chobi kibhabe change korbo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Dada, Profile er chobi kibhabe change korbo? Please sahajjo korun.",
+  "issue": "Profile er chobi kibhabe change korbo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-4"
+ },
+ {
+  "text": "Nomoskar, Koyekbar chesta korar por amar account lock hoye geche. Ektu dekhben.",
+  "issue": "Koyekbar chesta korar por amar account lock hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Dada, Koyekbar chesta korar por amar account lock hoye geche. Please sahajjo korun.",
+  "issue": "Koyekbar chesta korar por amar account lock hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-5"
+ },
+ {
+  "text": "Nomoskar, Ami verification code pai ni. Ektu dekhben.",
+  "issue": "Ami verification code pai ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Dada, Ami verification code pai ni. Please sahajjo korun.",
+  "issue": "Ami verification code pai ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-6"
+ },
+ {
+  "text": "Nomoskar, Doya kore amar account chirotore bondho kore din. Ektu dekhben.",
+  "issue": "Doya kore amar account chirotore bondho kore din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Dada, Doya kore amar account chirotore bondho kore din. Please sahajjo korun.",
+  "issue": "Doya kore amar account chirotore bondho kore din.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-7"
+ },
+ {
+  "text": "Nomoskar, Amar profile e amar namer banan bhul ache. Ektu dekhben.",
+  "issue": "Amar profile e amar namer banan bhul ache.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Dada, Amar profile e amar namer banan bhul ache. Please sahajjo korun.",
+  "issue": "Amar profile e amar namer banan bhul ache.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-8"
+ },
+ {
+  "text": "Nomoskar, Two-step login kibhabe chalu korbo? Ektu dekhben.",
+  "issue": "Two-step login kibhabe chalu korbo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Dada, Two-step login kibhabe chalu korbo? Please sahajjo korun.",
+  "issue": "Two-step login kibhabe chalu korbo?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low",
+  "group": "account-9"
+ },
+ {
+  "text": "Nomoskar, Team e notun member add korar option ami dekhte pacchi na. Ektu dekhben.",
+  "issue": "Team e notun member add korar option ami dekhte pacchi na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Dada, Team e notun member add korar option ami dekhte pacchi na. Please sahajjo korun.",
+  "issue": "Team e notun member add korar option ami dekhte pacchi na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal",
+  "group": "account-10"
+ },
+ {
+  "text": "Nomoskar, Password reset er link er meyad shesh hoye geche. Ektu dekhben.",
+  "issue": "Password reset er link er meyad shesh hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Dada, Password reset er link er meyad shesh hoye geche. Please sahajjo korun.",
+  "issue": "Password reset er link er meyad shesh hoye geche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high",
+  "group": "account-11"
+ },
+ {
+  "text": "Nomoskar, Apnader office kokhon khola thake? Ektu dekhben.",
+  "issue": "Apnader office kokhon khola thake?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Dada, Apnader office kokhon khola thake? Please sahajjo korun.",
+  "issue": "Apnader office kokhon khola thake?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-0"
+ },
+ {
+  "text": "Nomoskar, Apnara ki notun staff der training den? Ektu dekhben.",
+  "issue": "Apnara ki notun staff der training den?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Dada, Apnara ki notun staff der training den? Please sahajjo korun.",
+  "issue": "Apnara ki notun staff der training den?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-1"
+ },
+ {
+  "text": "Nomoskar, Apnader service niye ami feedback dite chai. Ektu dekhben.",
+  "issue": "Apnader service niye ami feedback dite chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Dada, Apnader service niye ami feedback dite chai. Please sahajjo korun.",
+  "issue": "Apnader service niye ami feedback dite chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-2"
+ },
+ {
+  "text": "Nomoskar, Notun project er jonno quotation pawa jabe? Ektu dekhben.",
+  "issue": "Notun project er jonno quotation pawa jabe?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Dada, Notun project er jonno quotation pawa jabe? Please sahajjo korun.",
+  "issue": "Notun project er jonno quotation pawa jabe?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-3"
+ },
+ {
+  "text": "Nomoskar, Kolkata te ki apnader office ache? Ektu dekhben.",
+  "issue": "Kolkata te ki apnader office ache?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Dada, Kolkata te ki apnader office ache? Please sahajjo korun.",
+  "issue": "Kolkata te ki apnader office ache?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-4"
+ },
+ {
+  "text": "Nomoskar, Goto soptahe taratari help korar jonno dhonnobad. Ektu dekhben.",
+  "issue": "Goto soptahe taratari help korar jonno dhonnobad.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Dada, Goto soptahe taratari help korar jonno dhonnobad. Please sahajjo korun.",
+  "issue": "Goto soptahe taratari help korar jonno dhonnobad.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-5"
+ },
+ {
+  "text": "Nomoskar, Apnader privacy policy kothay porte pari? Ektu dekhben.",
+  "issue": "Apnader privacy policy kothay porte pari?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Dada, Apnader privacy policy kothay porte pari? Please sahajjo korun.",
+  "issue": "Apnader privacy policy kothay porte pari?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-6"
+ },
+ {
+  "text": "Nomoskar, Apnader ki iPhone app ache? Ektu dekhben.",
+  "issue": "Apnader ki iPhone app ache?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Dada, Apnader ki iPhone app ache? Please sahajjo korun.",
+  "issue": "Apnader ki iPhone app ache?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-7"
+ },
+ {
+  "text": "Nomoskar, Keu ki amake phone kore apnader service bujhiye dite parben? Ektu dekhben.",
+  "issue": "Keu ki amake phone kore apnader service bujhiye dite parben?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Dada, Keu ki amake phone kore apnader service bujhiye dite parben? Please sahajjo korun.",
+  "issue": "Keu ki amake phone kore apnader service bujhiye dite parben?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal",
+  "group": "other-8"
+ },
+ {
+  "text": "Nomoskar, Apnader team khub sahajjo koreche, dhonnobad. Ektu dekhben.",
+  "issue": "Apnader team khub sahajjo koreche, dhonnobad.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Dada, Apnader team khub sahajjo koreche, dhonnobad. Please sahajjo korun.",
+  "issue": "Apnader team khub sahajjo koreche, dhonnobad.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-9"
+ },
+ {
+  "text": "Nomoskar, Apnara ki ei bochhor intern nichchen? Ektu dekhben.",
+  "issue": "Apnara ki ei bochhor intern nichchen?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Dada, Apnara ki ei bochhor intern nichchen? Please sahajjo korun.",
+  "issue": "Apnara ki ei bochhor intern nichchen?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-10"
+ },
+ {
+  "text": "Nomoskar, School er jonno discount er kotha janan. Ektu dekhben.",
+  "issue": "School er jonno discount er kotha janan.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ },
+ {
+  "text": "Dada, School er jonno discount er kotha janan. Please sahajjo korun.",
+  "issue": "School er jonno discount er kotha janan.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low",
+  "group": "other-11"
+ }
+]

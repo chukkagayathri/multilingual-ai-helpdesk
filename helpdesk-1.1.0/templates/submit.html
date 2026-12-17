@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Contact support{% endblock %}
+{% block content %}
+<section class="card narrow">
+<h1>Contact support</h1>
+<p>Write in English, Hindi or Bangla.</p>
+<form method="post">
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <label>Name <input name="name" value="{{ form.name }}" maxlength="100" required></label>
+  <label>Email <input name="email" type="email" value="{{ form.email }}" maxlength="200" required></label>
+  <label>Subject <input name="subject" value="{{ form.subject }}" maxlength="200" required></label>
+  <label>Message <textarea name="message" rows="6" maxlength="5000" required>{{ form.message }}</textarea></label>
+  <button>Send ticket</button>
+</form>
+<p><small>Already sent a ticket? <a href="{{ url_for('track') }}">Check its status</a>.</small></p>
+</section>
+{% endblock %}

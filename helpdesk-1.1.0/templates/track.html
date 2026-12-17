@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Check your ticket{% endblock %}
+{% block content %}
+<section class="card narrow">
+{% if not ticket %}
+<h1>Check your ticket</h1>
+<p>Enter the ticket number you were given and the email address you used.</p>
+<form method="post" action="{{ url_for('track') }}">
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <label>Ticket number <input name="number" value="{{ ticket_ref }}" placeholder="HD-00012" maxlength="20" required></label>
+  <label>Email address <input name="email" type="email" value="{{ email }}" maxlength="200" required></label>
+  <button>Check ticket</button>
+</form>
+{% else %}
+<h1>{{ number(ticket.id) }}</h1>
+<p>{{ ticket.subject }}<br>Status: <strong>{{ state }}</strong></p>
+{% for m in messages %}<div class="message {{ m.sender }}"><small>{{ "You" if m.sender == "customer" else "Support team" }} · {{ m.created_at }} UTC</small><p>{{ m.body }}</p></div>{% endfor %}
+<form method="post" action="{{ url_for('track_reply') }}">
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <input type="hidden" name="number" value="{{ ticket_ref }}">
+  <input type="hidden" name="email" value="{{ email }}">
+  <label>Add a message to this ticket <textarea name="body" rows="4" maxlength="5000" required></textarea></label>
+  <button>Send message</button>
+</form>
+{% endif %}
+</section>
+{% endblock %}

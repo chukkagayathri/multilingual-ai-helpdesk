@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Routing rules{% endblock %}
+{% block content %}
+<section class="card">
+<h1>Routing rules</h1>
+<form method="post">
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <table><tr><th>Category</th><th>Send to queue</th></tr>
+  {% for c in categories %}<tr><td>{{ label(c) }}</td><td><select name="{{ c }}" aria-label="Queue for {{ label(c) }}">{% for q in queues %}<option value="{{ q.id }}" {{ 'selected' if current[c] == q.id }}>{{ q.name }}</option>{% endfor %}</select></td></tr>{% endfor %}
+  </table>
+  <label>Send to triage when category confidence is below (%) <input type="number" name="threshold" min="0" max="100" value="{{ threshold }}"></label>
+  <p><small>Security tickets always follow the security rule.</small></p>
+  <button>Save rules</button>
+</form>
+<h2>Reroute audit</h2>
+<ul>{% for a in audit %}<li>{{ a.agent }} moved <a href="{{ url_for('workspace', ticket=a.ticket_id) }}">{{ number(a.ticket_id) }}</a> from {{ a.old_value }} to {{ a.new_value }} <small>{{ a.created_at }} UTC</small></li>{% else %}<li>No reroutes yet.</li>{% endfor %}</ul>
+</section>
+{% endblock %}

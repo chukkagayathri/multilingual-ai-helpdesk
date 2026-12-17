@@ -1,0 +1,177 @@
+[
+ {
+  "text": "my acount got hacked pls help urgent",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "i cant login its saying locked",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "payment failed but money gone",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "server not working since morning",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "do u have any internship openings",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "mera account hack hogaya help karo",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "paisa kat gya par order nahi aya",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "login nhi ho rha password galat bol raha",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "app chal nahi rahi hai",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "aapke office ka address kya hai",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "amar account hack hoye gechhe",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "taka kete nilo kintu service pai ni",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "login hocche na keno",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "website ta khulche na",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "apnader address ta ki",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "मेरा खाता हैक हो गया",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "पैसे कट गए पर ऑर्डर नहीं मिला",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "लॉगिन नहीं हो रहा",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "ऐप नहीं चल रहा है",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "आपका पता क्या है",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "আমার একাউন্ট হ্যাক হয়েছে",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "টাকা কেটে নিয়েছে কিন্তু অর্ডার পাইনি",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "লগইন হচ্ছে না",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "অ্যাপ কাজ করছে না",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "আপনাদের ঠিকানা কী",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low"
+ }
+]

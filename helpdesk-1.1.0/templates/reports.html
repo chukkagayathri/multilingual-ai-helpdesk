@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Reports{% endblock %}
+{% block content %}
+{% macro bars(title, rows) %}
+<section class="card"><h2>{{ title }}</h2><table>
+{% set top = rows|map(attribute=1)|max if rows else 1 %}
+{% for name, total in rows %}<tr><td>{{ name }}</td><td class="wide"><progress max="{{ top }}" value="{{ total }}">{{ total }}</progress></td><td>{{ total }}</td></tr>{% else %}<tr><td>No tickets yet.</td></tr>{% endfor %}
+</table></section>
+{% endmacro %}
+<h1>Reports</h1>
+<div class="two">
+{{ bars("Tickets by language", by_language) }}
+{{ bars("Tickets by category", by_category) }}
+<section class="card"><h2>Performance</h2><table>{% for name, value in performance %}<tr><td>{{ name }}</td><td>{{ value }}</td></tr>{% endfor %}</table></section>
+</div>
+{% endblock %}

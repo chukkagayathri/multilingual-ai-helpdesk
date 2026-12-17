@@ -1,0 +1,702 @@
+[
+ {
+  "text": "Why was my card debited twice for the same order?",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "The invoice total does not match what we agreed.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal"
+ },
+ {
+  "text": "Still waiting for my money back from the cancelled order.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "Please share a copy of the bill for November.",
+  "language": "en",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low"
+ },
+ {
+  "text": "Our portal stopped opening since this morning.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "The mobile app freezes on the login screen.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "Attachments fail to upload on the support page.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Pages take forever to load for everyone here.",
+  "language": "en",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Someone has taken over my account and changed my password.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "All our documents are encrypted and a ransom note is asking for bitcoin.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "I entered my bank details on a fake website sent by email.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Our customer database seems to be exposed on the internet.",
+  "language": "en",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "I am unable to sign in even with the correct password.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "Please reset my password, I have forgotten it.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal"
+ },
+ {
+  "text": "Need to update the phone number on my profile.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "Add my colleague as a new user on our account.",
+  "language": "en",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "What time does your helpdesk open on Saturdays?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Could you send a price quote for a new website?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal"
+ },
+ {
+  "text": "I would like to share some feedback about your team.",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Do you run training sessions for beginners?",
+  "language": "en",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "एक ही ऑर्डर के लिए मेरे कार्ड से दो बार पैसे क्यों कटे?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "बिल की कुल रकम तय रकम से अलग है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "normal"
+ },
+ {
+  "text": "रद्द किए गए ऑर्डर का पैसा अभी तक वापस नहीं आया।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "कृपया नवंबर के बिल की कॉपी भेजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "billing",
+  "urgency": "low"
+ },
+ {
+  "text": "आज सुबह से हमारा पोर्टल नहीं खुल रहा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "लॉगिन स्क्रीन पर मोबाइल ऐप अटक जाता है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "सपोर्ट पेज पर अटैचमेंट अपलोड नहीं हो रहे।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "यहाँ सबके लिए पेज बहुत देर से खुल रहे हैं।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "किसी ने मेरा अकाउंट अपने कब्जे में लेकर पासवर्ड बदल दिया है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "हमारे सारे दस्तावेज़ एन्क्रिप्ट हो गए हैं और फिरौती माँगी जा रही है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "ईमेल में आई नकली वेबसाइट पर मैंने बैंक की जानकारी भर दी।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "लगता है हमारा ग्राहक डेटाबेस इंटरनेट पर खुला पड़ा है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "सही पासवर्ड डालने पर भी मैं साइन इन नहीं कर पा रहा।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "मेरा पासवर्ड रीसेट कर दीजिए, मैं भूल गया हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "normal"
+ },
+ {
+  "text": "प्रोफाइल में अपना फोन नंबर बदलना है।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "हमारे अकाउंट में मेरे सहकर्मी को नया यूज़र बना दीजिए।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "शनिवार को आपका हेल्पडेस्क कितने बजे खुलता है?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "नई वेबसाइट के लिए कीमत का अनुमान भेज सकते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "normal"
+ },
+ {
+  "text": "मैं आपकी टीम के बारे में अपनी राय देना चाहता हूँ।",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "क्या आप शुरुआती लोगों के लिए प्रशिक्षण कराते हैं?",
+  "language": "hi",
+  "script": "devanagari",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "একই অর্ডারের জন্য আমার কার্ড থেকে দুবার টাকা কাটল কেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "ইনভয়েসের মোট অঙ্ক ঠিক করা অঙ্কের সঙ্গে মিলছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "normal"
+ },
+ {
+  "text": "বাতিল অর্ডারের টাকা এখনও ফেরত আসেনি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "নভেম্বর মাসের বিলের একটা কপি পাঠান।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "billing",
+  "urgency": "low"
+ },
+ {
+  "text": "আজ সকাল থেকে আমাদের পোর্টাল খুলছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "লগইন স্ক্রিনে মোবাইল অ্যাপ আটকে যাচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "সাপোর্ট পেজে ফাইল আপলোড করা যাচ্ছে না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "এখানে সবার জন্য পেজ খুলতে অনেক সময় লাগছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "কেউ আমার অ্যাকাউন্ট দখল করে পাসওয়ার্ড বদলে দিয়েছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "আমাদের সব নথি এনক্রিপ্ট হয়ে গেছে আর মুক্তিপণ চাওয়া হচ্ছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "ইমেলে আসা ভুয়ো ওয়েবসাইটে আমি ব্যাংকের তথ্য দিয়ে ফেলেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "মনে হচ্ছে আমাদের গ্রাহকদের ডেটাবেস ইন্টারনেটে খোলা পড়ে আছে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "সঠিক পাসওয়ার্ড দিয়েও আমি সাইন ইন করতে পারছি না।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "আমার পাসওয়ার্ড রিসেট করে দিন, আমি ভুলে গেছি।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "normal"
+ },
+ {
+  "text": "প্রোফাইলে আমার ফোন নম্বর বদলাতে হবে।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "আমাদের অ্যাকাউন্টে আমার সহকর্মীকে নতুন ইউজার হিসেবে যোগ করুন।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "শনিবার আপনাদের হেল্পডেস্ক কটায় খোলে?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "নতুন ওয়েবসাইটের জন্য দামের একটা হিসাব পাঠাতে পারবেন?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "normal"
+ },
+ {
+  "text": "আপনাদের টিম সম্পর্কে আমি কিছু মতামত জানাতে চাই।",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "আপনারা কি নতুনদের জন্য প্রশিক্ষণ করান?",
+  "language": "bn",
+  "script": "bengali",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Ek hi order ke liye mere card se do baar paisa kyun kata?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "Invoice ka total tay hui rakam se alag hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal"
+ },
+ {
+  "text": "Cancel kiye order ka paisa abhi tak wapas nahi aaya.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "Please November ke bill ki copy bhej dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low"
+ },
+ {
+  "text": "Aaj subah se hamara portal khul hi nahi raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "Login screen par mobile app atak jata hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "Support page par attachment upload nahi ho rahe.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Yahan sabke liye pages bahut der se khul rahe hain.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Kisi ne mera account apne kabze mein lekar password badal diya hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Hamare saare documents encrypt ho gaye hain aur ransom maanga ja raha hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Email mein aayi fake website par maine bank ki details bhar di.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Lagta hai hamara customer database internet par khula pada hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Sahi password dalne par bhi main sign in nahi kar pa raha.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "Mera password reset kar dijiye, main bhool gaya hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal"
+ },
+ {
+  "text": "Profile mein apna phone number badalna hai.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "Hamare account mein mere colleague ko naya user bana dijiye.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "Saturday ko aapka helpdesk kitne baje khulta hai?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Nayi website ke liye price ka estimate bhej sakte hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal"
+ },
+ {
+  "text": "Main aapki team ke baare mein apni raay dena chahta hoon.",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Kya aap beginners ke liye training karate hain?",
+  "language": "hinglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Ekoi order er jonno amar card theke dubar taka kata holo keno?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "Invoice er total thik kora amount er sathe mil-che na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "normal"
+ },
+ {
+  "text": "Cancel kora order er taka ekhono ferot ashe ni.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "high"
+ },
+ {
+  "text": "Please November mashe r bill er ekta copy pathan.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "billing",
+  "urgency": "low"
+ },
+ {
+  "text": "Aj sokal theke amader portal khulche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "Login screen e mobile app atke jacche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "high"
+ },
+ {
+  "text": "Support page e attachment upload kora jacche na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Ekhane sobar jonno page khulte onek somoy lagche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "technical",
+  "urgency": "normal"
+ },
+ {
+  "text": "Keu amar account dokhol kore password bodle diyeche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Amader sob document encrypt hoye geche ar ransom chaowa hocche.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Email e aasha fake website e ami bank er tothyo diye felechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Mone hocche amader customer database internet e khola pore ache.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "security",
+  "urgency": "urgent"
+ },
+ {
+  "text": "Thik password diyeo ami sign in korte parchi na.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "high"
+ },
+ {
+  "text": "Amar password reset kore din, ami bhule gechi.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "normal"
+ },
+ {
+  "text": "Profile e amar phone number bodlate hobe.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "Amader account e amar colleague ke notun user hisebe add korun.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "account",
+  "urgency": "low"
+ },
+ {
+  "text": "Shonibar apnader helpdesk kota-y khole?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Notun website er jonno daamer ekta estimate pathate parben?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "normal"
+ },
+ {
+  "text": "Apnader team niye ami kichu motamot janate chai.",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ },
+ {
+  "text": "Apnara ki notun der jonno training koren?",
+  "language": "banglish",
+  "script": "latin",
+  "category": "other",
+  "urgency": "low"
+ }
+]

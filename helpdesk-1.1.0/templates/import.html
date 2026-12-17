@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Import tickets{% endblock %}
+{% block content %}
+<section class="card narrow">
+<h1>Import tickets</h1>
+<p>Upload a JSON file of email-style messages: a list, a list inside an object such as <code>{"emails": [...]}</code>, or one message per line.
+Up to 1,000 messages and 4 MB. Messages without usable text are skipped and listed below.</p>
+<pre>[{"from": "Ravi Kumar &lt;ravi@example.com&gt;",
+  "subject": "Refund",
+  "body": "Mujhe refund nahi mila"}]</pre>
+<p><small>Sender: <code>from</code>, <code>sender</code> or <code>email</code>. Text: <code>body</code>, <code>text</code>, <code>message</code> or <code>content</code>.
+Subject is optional. <code>data/sample-tickets-email.json</code> holds the 600 sample tickets.</small></p>
+<form method="post" enctype="multipart/form-data">
+  <input type="hidden" name="csrf" value="{{ session.csrf }}">
+  <label>JSON file <input type="file" name="file" accept=".json,.jsonl,application/json" required></label>
+  <button>Import file</button>
+</form>
+{% if created %}<p class="flash">Imported {{ created|length }} tickets:
+{% for i in first_ids %}<a href="{{ url_for('workspace', ticket=i) }}">{{ number(i) }}</a> {% endfor %}{% if created|length > first_ids|length %}and {{ created|length - first_ids|length }} more.{% endif %}</p>{% endif %}
+{% if skipped %}<div class="error"><p>Skipped {{ skipped|length }} messages:</p><ul>{% for line in skipped[:20] %}<li>{{ line }}</li>{% endfor %}{% if skipped|length > 20 %}<li>and {{ skipped|length - 20 }} more.</li>{% endif %}</ul></div>{% endif %}
+</section>
+{% endblock %}
