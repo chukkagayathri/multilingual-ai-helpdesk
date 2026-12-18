@@ -61,3 +61,46 @@ Per-language tables are in `ACCURACY.md`. On 100 fresh tickets, language is 100%
 - Corrections are recorded and exportable; the models do not retrain from them.
 - Runs on one computer with Flask's development server; not for public internet use. Rate limits reset on restart. Timers update when a page is reloaded.
 - The model-draft path was only tested against a fake local server.
+# Final summary for reviewers: Multilingual Helpdesk 1.1.0
+
+**Project:** Hindi, Bangla and English helpdesk with automatic routing
+**Release:** helpdesk-1.1.0.zip (source, README and CHANGELOG included)
+
+## What it does
+Customers send a ticket through a web form, or an agent imports email-style JSON. Each ticket gets a number (HD-00001) and is analysed for language form (English, Hindi, Bangla, Hinglish, Banglish), category (billing, technical, security incident, account, other) and urgency, each with a confidence score. It is routed to a queue by editable rules. Tickets below the confidence threshold go to a triage queue. Hacked-account and ransomware tickets are always urgent and go to the security queue.
+
+Agents work tickets in a workspace with queues, search, assignment, a ticket thread, internal notes, statuses and SLA timers. A reply draft in the customer's language is written for them. The agent edits it before sending. Every reroute is saved in the ticket history and feeds the routing-accuracy report. Customers can look up a ticket by number and email and send a follow-up.
+
+## How to run it
+`python run.py` (Python 3.10+). It installs the packages in a private folder, loads the 600 sample tickets, creates three staff accounts and prints the passwords. Details for install, configure, use, troubleshoot and uninstall are in README.md.
+
+## Checks against the brief
+| Brief item | Where to see it |
+|---|---|
+| 600 labelled sample tickets, five language forms, with urgency | `data/tickets.json`; all load by default |
+| Language detection of at least 95% | 100% on 100 fresh tickets (ACCURACY.md) |
+| Hack or ransomware ticket gives urgent and security queue | Send "my account was hacked" (also in Hindi, Bangla, Hinglish) |
+| Reroute shows in ticket history and routing-accuracy report | Change a ticket's queue, then open its history and /reports |
+| Works on new data | Import any JSON of messages at /import; common field names accepted |
+| Logins, roles, rate limit, input validation | Admin and agent roles; 5 tickets a minute on the public form |
+| Logs and health view | `helpdesk.log`, `/health`, staff Status page |
+| Tests | 59 automated tests |
+
+## Accuracy
+| Test | Language | Category | Urgency |
+|---|---|---|---|
+| 100 fresh tickets | 100% | 95-100% | 65-85% |
+| Cross-validation, new kinds of issue | 100% | 62-71% | 51-57% |
+
+Per-language tables are in ACCURACY.md.
+
+## Known limits
+- All data is synthetic and template-based, so real tickets may score lower. Urgency is the weakest part.
+- The Hindi and Bangla text and reply templates have not been checked by a native speaker (review sheet prepared).
+- Reply drafts use fixed templates unless a model endpoint is set in settings.json. The model path was tested only against a fake local server.
+- Corrections are recorded and exportable, but the models do not retrain from them.
+- Runs on Flask's development server on one computer. Timers update on page reload. "Send reply" saves the reply in the ticket and sends no email.
+- The clean-machine install from the README has been tested by the author on: [fill in your machine and Python version and how long it took].
+
+## Version history
+See CHANGELOG.md (0.2.0 through 1.1.0).
